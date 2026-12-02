@@ -1,0 +1,421 @@
+# yaml-language-server: $schema=https://docs.maplibre-yaml.org/schema/latest/map.schema.json
+#
+# Essex County, NJ: population change in each of today's 22 municipalities
+# since the previous census, one layer per census year (pop-1940 = change
+# from 1930 to 1940, ... pop-2020 = 2010 to 2020). Only one layer is visible
+# at a time; the decade buttons on essex-population.html switch them.
+#
+# Measure: percent change in total population from the previous census.
+# Whole municipalities (not tracts), so every decade compares the same places.
+#
+# Data (all checked: the 22 towns add up to the county total every year):
+#   1930, 1940, 1950: 1950 Census Vol. II Part 30, New Jersey, Table 6
+#   https://www2.census.gov/library/publications/decennial/1950/population-volume-2/23024255v2p30ch1.pdf
+#   1960: 1960 Census Vol. I Part 32, New Jersey, Table 7 (p. 32-14)
+#   https://www2.census.gov/library/publications/decennial/1960/population-volume-1/21260894v1p32ch2.pdf
+#   1970-2020: IPUMS NHGIS time series AV0 (county subdivisions)
+# All years in data/essex-towns-population-1930-2020.csv.
+# Each feature has: town, year, prev_year, pop, prev_pop, change, pct_change,
+# label / display / detail (ready-made pop-up text).
+# Fairfield was called Caldwell Township until 1964.
+type: map
+id: essex-population
+config:
+  mapStyle: "https://tiles.openfreemap.org/styles/positron"
+  center: [-74.245, 40.792]
+  zoom: 10.6
+
+controls:
+  navigation:
+    enabled: true
+    position: bottom-right
+
+layers:
+  - id: pop-1940
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-1940.geojson?v=20261202b"
+    layout:
+      visibility: visible
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-1950
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-1950.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-1960
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-1960.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-1970
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-1970.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-1980
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-1980.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-1990
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-1990.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-2000
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-2000.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-2010
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-2010.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: pop-2020
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-2020.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  # Today's 22 municipal borders, for reference in every decade.
+  - id: municipalities-line
+    type: line
+    source:
+      type: geojson
+      url: "data/essex-municipalities.geojson"
+    paint:
+      line-color: "#333333"
+      line-width: 1
+      line-opacity: 0.7
+
+  - id: county-outline
+    type: line
+    source:
+      type: geojson
+      url: "data/essex-county.geojson"
+    paint:
+      line-color: "#b2182b"
+      line-width: 2.5
