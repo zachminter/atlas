@@ -460,3 +460,8 @@ html ml-scrollytelling {
   cursor: pointer;
 }
 .view-buttons button:hover { border-color: #045a8d; }
+
+/* Population page: Towns / Census tracts switch, and year buttons with no data in the chosen view. */
+.view-buttons button[aria-pressed="true"] { background: #045a8d; border-color: #045a8d; color: #fff; font-weight: 600; }
+.decade-buttons button:disabled { opacity: 0.35; cursor: not-allowed; }
+.decade-buttons button:disabled:hover { border-color: #c7c7c7; }

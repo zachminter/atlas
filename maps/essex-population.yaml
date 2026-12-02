@@ -400,6 +400,272 @@ layers:
           - p:
               - property: detail
 
+  # Census-tract layers (the "Census tracts" switch on the page), 1970-2020.
+  # 1970, 1980, 1990: drawn on that year's tracts; the earlier year's
+  # population in each tract is ESTIMATED by area overlap with the earlier
+  # tracts (assumes people were spread evenly within each earlier tract).
+  # 2000, 2010, 2020: NHGIS time series CL8, 1990-2020 populations already
+  # standardized to 2010 tract boundaries, drawn on the 2010 tracts.
+  # pct_change -999 = fewer than 100 people in the earlier year (grey).
+
+  - id: tract-1970
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-tracts-1970.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#bdbdbd"      # -999: too few people in the earlier year to compare
+        - -900
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: tract-1980
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-tracts-1980.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#bdbdbd"      # -999: too few people in the earlier year to compare
+        - -900
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: tract-1990
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-tracts-1990.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#bdbdbd"      # -999: too few people in the earlier year to compare
+        - -900
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: tract-2000
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-tracts-2000.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#bdbdbd"      # -999: too few people in the earlier year to compare
+        - -900
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: tract-2010
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-tracts-2010.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#bdbdbd"      # -999: too few people in the earlier year to compare
+        - -900
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
+  - id: tract-2020
+    type: fill
+    source:
+      type: geojson
+      url: "data/essex-population-tracts-2020.geojson?v=20261202b"
+    layout:
+      visibility: none
+    paint:
+      # Diverging colours around 0: reds = lost people, blues = gained.
+      # Change the colours or class breaks here (keep the legend in step).
+      fill-color:
+        - step
+        - [get, pct_change]
+        - "#bdbdbd"      # -999: too few people in the earlier year to compare
+        - -900
+        - "#b2182b"      # lost more than 15 %
+        - -15
+        - "#ef8a62"      # lost 5-15 %
+        - -5
+        - "#fddbc7"      # lost 1-5 %
+        - -1
+        - "#f7f7f7"      # about the same (-1 to +1 %)
+        - 1
+        - "#d1e5f0"      # gained 1-10 %
+        - 10
+        - "#92c5de"      # gained 10-25 %
+        - 25
+        - "#4393c3"      # gained 25-50 %
+        - 50
+        - "#2166ac"      # gained more than 50 %
+      fill-opacity: 0.85
+      fill-outline-color: "rgba(120,120,120,0.35)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
+
   # Today's 22 municipal borders, for reference in every decade.
   - id: municipalities-line
     type: line
