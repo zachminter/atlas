@@ -10,6 +10,16 @@
 # (pct_white is -1 where there is no data).
 # Tract shapes were trimmed/snapped to the municipal borders in
 # data/essex-municipalities.geojson so they line up; population counts are unchanged.
+#
+# 1940 and 1950: NHGIS has tracts for Newark only (1940) or no race counts at
+# all (1950). The rest is whole towns, typed in from the printed census volumes
+# (scanned PDFs on census.gov); every figure was checked against printed totals:
+#   1940 Vol. II Part 4, New Jersey, Table 28 (p. 857), all 22 municipalities
+#   https://www2.census.gov/library/publications/decennial/1940/population-volume-2/33973538v2p4ch8.pdf
+#   1950 Vol. II Part 30, New Jersey, Tables 33, 38 and 40
+#   https://www2.census.gov/library/publications/decennial/1950/population-volume-2/23024255v2p30ch1.pdf
+# The 1950 layer is whole towns only (Newark included); towns the census did not
+# publish are grey (pct_white -1). Same figures in data/essex-towns-race-1940-1950.csv.
 type: map
 id: essex-race
 config:
@@ -49,21 +59,19 @@ layers:
         - "#045a8d"      # 80-100 %
       fill-opacity: 0.8
       fill-outline-color: "rgba(255,255,255,0.6)"
+    # 1940 and 1950 mix Newark census tracts with whole suburbs (kind: town),
+    # hand-transcribed from the printed census volumes; each feature carries
+    # ready-made popup text (label, display, detail).
     interactive:
       hover:
         cursor: pointer
         popup:
           - strong:
-              - str: "Tract "
-              - property: tract
+              - property: label
           - p:
-              - property: pct_white
-              - str: "% white"
+              - property: display
           - p:
-              - property: white
-              - str: " white of "
-              - property: total
-              - str: " people"
+              - property: detail
 
   - id: tracts-1950
     type: fill
@@ -91,6 +99,16 @@ layers:
         - "#045a8d"      # 80-100 %
       fill-opacity: 0.8
       fill-outline-color: "rgba(255,255,255,0.6)"
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
 
   - id: tracts-1960
     type: fill

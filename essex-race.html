@@ -73,6 +73,10 @@
           Lines are today&rsquo;s municipal borders. Hover a tract for its numbers;
           use the &larr; &rarr; keys to step through years.
           Data: <a href="https://www.nhgis.org/">IPUMS NHGIS</a>, US Census Bureau.
+          1940/1950 towns: printed census volumes
+          (<a href="https://www2.census.gov/library/publications/decennial/1940/population-volume-2/33973538v2p4ch8.pdf">1940</a>,
+          <a href="https://www2.census.gov/library/publications/decennial/1950/population-volume-2/23024255v2p30ch1.pdf">1950</a>;
+          <a href="data/essex-towns-race-1940-1950.csv">data as CSV</a>).
         </p>
       </div>
     </ml-map>
@@ -80,12 +84,13 @@
 
   <script type="module">
     // What the panel says for each year. pct = percent white across all mapped
-    // tracts, summed from data/essex-tracts-YEAR.geojson (1940 is Newark only).
+    // tracts and towns, summed from data/essex-tracts-YEAR.geojson. 1940/1950 suburbs (and 1950 Newark)
+    // are whole towns from the printed census volumes; see maps/essex-race.yaml.
     const YEARS = {
-      1940: { pct: 89.2, label: "white in Newark",
-        note: "Only Newark was divided into census tracts in 1940, so the rest of the county isn’t mapped." },
-      1950: { pct: null, label: "",
-        note: "Newark’s 1950 tract boundaries survive, but NHGIS has no tract-level race counts for Essex County that year." },
+      1940: { pct: 91.7, label: "white, countywide",
+        note: "Only Newark had census tracts in 1940; the suburbs are shown as whole towns, from the printed census (Vol. II, Table 28)." },
+      1950: { pct: 87.6, label: "white in the 17 towns with data",
+        note: "No tract-level race data survives for 1950, so Newark and the suburbs are whole towns, from the printed census (Vol. II, Tables 33, 38, 40). Maplewood, Millburn, Cedar Grove, Livingston and Fairfield were not reported." },
       1960: { pct: 80.2, label: "white, countywide",
         note: "1960 is the first census that divided the whole county into tracts." },
       1970: { pct: 68.9, label: "white, countywide", note: "" },
