@@ -58,7 +58,7 @@ layers:
     type: fill
     source:
       type: geojson
-      url: "data/essex-income-1940.geojson"
+      url: "data/essex-income-1940.geojson?v=20261202b"
     layout:
       visibility: visible
     paint:
@@ -100,7 +100,7 @@ layers:
     type: fill
     source:
       type: geojson
-      url: "data/essex-income-1950.geojson"
+      url: "data/essex-income-1950.geojson?v=20261202b"
     layout:
       visibility: none
     paint:

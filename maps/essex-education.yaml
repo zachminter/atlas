@@ -37,7 +37,7 @@ layers:
     type: fill
     source:
       type: geojson
-      url: "data/essex-edu-1940.geojson"
+      url: "data/essex-edu-1940.geojson?v=20261202b"
     layout:
       visibility: visible
     paint:
@@ -77,7 +77,7 @@ layers:
     type: fill
     source:
       type: geojson
-      url: "data/essex-edu-1950.geojson"
+      url: "data/essex-edu-1950.geojson?v=20261202b"
     layout:
       visibility: none
     paint:
