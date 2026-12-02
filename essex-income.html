@@ -5,7 +5,7 @@
   <!-- Without this line, phones lay the page out at desktop width and the map looks tiny. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Essex County income by decade | atlas</title>
-  <meta name="description" content="Median income by census tract in Essex County, New Jersey, compared with the US median, 1950 to 2020">
+  <meta name="description" content="Median income by census tract in Essex County, New Jersey, compared with the US median, 1940 to 2020">
 
   <!-- MapLibre's stylesheet. Keep it on the same major version (6) as the import map below. -->
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6/dist/maplibre-gl.css">
@@ -39,13 +39,14 @@
   <main>
     <!--
       The map is maps/essex-income.yaml: one layer per census year
-      (income-1950 ... income-2020). The buttons below show one at a time.
+      (income-1940 ... income-2020). The buttons below show one at a time.
     -->
     <ml-map src="maps/essex-income.yaml" class="full-page-map">
       <div slot="top-left" class="decade-panel">
         <h1>Essex County, NJ: median income vs the US</h1>
         <div class="decade-buttons" role="group" aria-label="Census year">
           <!-- One button per layer in maps/essex-income.yaml (1940 and 1950 have no income data) -->
+          <button type="button" data-year="1940">1940</button>
           <button type="button" data-year="1950">1950</button>
           <button type="button" data-year="1960">1960</button>
           <button type="button" data-year="1970">1970</button>
@@ -74,6 +75,8 @@
           Lines are today&rsquo;s municipal borders. Hover a tract for its numbers;
           use the &larr; &rarr; keys to step through years.
           Data: <a href="https://www.nhgis.org/">IPUMS NHGIS</a>, US Census Bureau.
+          1940 Newark wages:
+          <a href="https://www2.census.gov/library/publications/decennial/1940/population-volume-3/33973538v3p4ch02.pdf">Vol. III, NJ Table 15</a>.
           1950 towns: printed census volume
           (<a href="https://www2.census.gov/library/publications/decennial/1950/population-volume-2/23024255v2p30ch1.pdf">New Jersey</a>,
           <a href="https://www2.census.gov/library/publications/decennial/1950/population-volume-2/21983999v2p1ch3.pdf">US median</a>;
@@ -87,8 +90,8 @@
     // What the panel says for each year. pct = share of tracts whose median
     // income is at or above the US median (from data/essex-income-YEAR.geojson).
     const YEARS = {
-      1940: { pct: null, label: "",
-        note: "The 1940 census only asked about wages and salaries, and published them for big cities only, so there’s no comparable median for Essex towns." },
+      1940: { pct: 143, label: "of the US median: Newark’s median wage",
+        note: "1940 is wages and salaries only (the census didn’t ask about other income), for everyone 14+ in the labor force, and was published only for cities of 100,000+, so only Newark is shown: $814 vs the US $570. The US figure includes many self-employed farmers with no wages, so read this year as rough. Source: 1940 Census, Vol. III, Table 15." },
       1950: { pct: 100, label: "of the 14 reported towns above the US median",
         note: "No tract data for 1950, so whole towns, from the printed census (Vol. II, Tables 37 and 39). Median 1949 income of families and unrelated individuals vs the US median of $2,619. Grey towns were not reported." },
       1960: { pct: 70, label: "of tracts above the US median",
@@ -103,10 +106,10 @@
       2020: { pct: 37, label: "of tracts above the US median",
         note: "American Community Survey 2016–2020 (2020 dollars). US median: $64,994." },
     };
-    const years = Object.keys(YEARS).map(Number).filter((y) => y >= 1950);
+    const years = Object.keys(YEARS).map(Number).filter((y) => y >= 1940);
     const el = document.querySelector("ml-map");
     const buttons = [...document.querySelectorAll(".decade-buttons button")];
-    let current = 1950;   // first year with income data
+    let current = 1940;   // first year with income data
 
     let map = null;   // the MapLibre map inside <ml-map>, once it has loaded
 

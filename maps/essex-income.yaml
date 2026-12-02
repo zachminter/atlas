@@ -23,8 +23,19 @@
 #       the 11 larger towns. Same figures in data/essex-towns-income-1950.csv.
 #       Not published: Maplewood, Millburn, Cedar Grove, Livingston, Fairfield,
 #       Essex Fells, North Caldwell, Roseland.
-# 1940: no comparable data (the census asked only wage/salary income and
-#       published it for big cities only).
+# 1940: a stand-in, because the 1940 census asked only about WAGES AND
+#       SALARIES (not total income) and published them only for cities of
+#       100,000+, so only Newark has data. Measure: median wage or salary
+#       income received in 1939 by everyone 14+ in the experienced labor force
+#       (people with no wages, e.g. the self-employed, count in the $0-99
+#       group). Newark $814 vs US $570 = 1.43x. Both medians are calculated the
+#       same way from the published income brackets:
+#       Newark: Vol. III Part 4, New Jersey, Table 15 (p. 226)
+#       https://www2.census.gov/library/publications/decennial/1940/population-volume-3/33973538v3p4ch02.pdf
+#       US: Vol. III Part 1, text table VII (p. 12), "no wages" + "$1-99" combined
+#       https://www2.census.gov/library/publications/decennial/1940/population-volume-3/33973538v3p1ch1.pdf
+#       The US figure includes millions of farmers and other self-employed
+#       people with no wages, which pulls it down; read 1940 as rough.
 #
 # Data: IPUMS NHGIS. Tract shapes are the same snapped shapes as the race map.
 # Each tract has: tract, year, median, national, ratio, pct_of_national, note,
@@ -49,7 +60,7 @@ layers:
       type: geojson
       url: "data/essex-income-1940.geojson"
     layout:
-      visibility: none
+      visibility: visible
     paint:
       # Diverging colours around 1.0 (the US median): browns below, teals above.
       # Grey = no data (-1). Change the colours or class breaks here.
@@ -73,6 +84,17 @@ layers:
         - "#01665e"      # 2x or more
       fill-opacity: 0.85
       fill-outline-color: "rgba(120,120,120,0.35)"
+    # 1940: Newark only (city total); see the note at the top of this file.
+    interactive:
+      hover:
+        cursor: pointer
+        popup:
+          - strong:
+              - property: label
+          - p:
+              - property: display
+          - p:
+              - property: detail
 
   - id: income-1950
     type: fill
@@ -80,7 +102,7 @@ layers:
       type: geojson
       url: "data/essex-income-1950.geojson"
     layout:
-      visibility: visible
+      visibility: none
     paint:
       # Diverging colours around 1.0 (the US median): browns below, teals above.
       # Grey = no data (-1). Change the colours or class breaks here.
