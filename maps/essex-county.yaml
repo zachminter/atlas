@@ -23,28 +23,19 @@ legend:
   position: bottom-left
 
 layers:
-  # Clips the basemap to New Jersey: covers everything outside the state
-  # (including bays, rivers and the ocean) with the basemap's water colour
-  # (positron water, rgb 194,200,202), so the shoreline reads clearly.
-  # The shoreline comes from NJDEP's Coastline (2012) of New Jersey.
-  # It sits above the basemap and below the map's own layers.
-  - id: outside-nj-mask
+  # Mutes everything outside New Jersey (neighbouring states, their roads and
+  # labels) under a see-through grey layer, so New Jersey stands out without
+  # being cut out of the basemap. Boundary: Census 2020 cartographic boundary
+  # (cb_2020_us_state_500k). It sits above the basemap and below the map's own
+  # layers.
+  - id: outside-nj-mute
     type: fill
     source:
       type: geojson
-      url: "data/nj-mask.geojson?v=20261203a"
+      url: "data/nj-mask.geojson?v=20261203c"
     paint:
-      fill-color: "rgb(194,200,202)"
-      fill-opacity: 1
-
-  - id: nj-outline
-    type: line
-    source:
-      type: geojson
-      url: "data/nj-outline.geojson?v=20261203a"
-    paint:
-      line-color: "#9a9a9a"
-      line-width: 1
+      fill-color: "#b4b6b4"
+      fill-opacity: 0.55
 
   # The 22 municipalities: a light fill so you can hover each one for its name.
   - id: municipalities-fill
