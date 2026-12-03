@@ -39,12 +39,13 @@ controls:
 layers:
   # Clips the basemap to New Jersey: covers everything outside the state with
   # the basemap's own background colour (positron background, rgb 242,243,240).
+  # The shoreline comes from NJDEP's Coastline (2012) of New Jersey.
   # It sits above the basemap and below the map's own layers.
   - id: outside-nj-mask
     type: fill
     source:
       type: geojson
-      url: "data/nj-mask.geojson?v=20261202d"
+      url: "data/nj-mask.geojson?v=20261203a"
     paint:
       fill-color: "rgb(242,243,240)"
       fill-opacity: 1
@@ -53,7 +54,7 @@ layers:
     type: line
     source:
       type: geojson
-      url: "data/nj-outline.geojson?v=20261202d"
+      url: "data/nj-outline.geojson?v=20261203a"
     paint:
       line-color: "#9a9a9a"
       line-width: 1
