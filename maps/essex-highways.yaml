@@ -27,20 +27,6 @@ controls:
     position: bottom-right
 
 layers:
-  # Mutes everything outside New Jersey (neighbouring states, their roads and
-  # labels) under a see-through grey layer, so New Jersey stands out without
-  # being cut out of the basemap. Boundary: Census 2020 cartographic boundary
-  # (cb_2020_us_state_500k). It sits above the basemap and below the map's own
-  # layers.
-  - id: outside-nj-mute
-    type: fill
-    source:
-      type: geojson
-      url: "data/nj-mask.geojson?v=20261203c"
-    paint:
-      fill-color: "#b4b6b4"
-      fill-opacity: 0.55
-
   # Essex County's 22 municipal borders and outline, for reference.
   - id: municipalities-line
     type: line
