@@ -33,7 +33,7 @@ from shapely.geometry import Point
 SITE, BC, COUSUB = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
 D = SITE / "data"
 FT = 3424
-V = "20261220a"
+V = "20261220b"
 
 # The walk around the seam, in order.
 STOPS = [("Irvington", "Newark"), ("Irvington", "Maplewood"), ("Maplewood", "Newark"),
@@ -351,28 +351,6 @@ for n in range(1, 9):
       circle-stroke-width: 3
 
 """)
-    # One label layer per point: the schema takes only a fixed text-anchor.
-    for i, pt in enumerate(P[P.stop == n].itertuples()):
-        w(f"""  - id: svl-{n}-{i}
-    type: symbol
-    source:
-      type: geojson
-      url: "data/part4-streetview.geojson?v={V}"
-    filter: ["all", ["==", ["get", "stop"], {n}], ["==", ["get", "town"], "{pt.town}"]]
-    layout:
-      visibility: none
-      text-field: ["get", "label"]
-      text-font: ["Noto Sans Bold"]
-      text-size: 13
-      text-anchor: {pt.anchor}
-      text-radial-offset: 0.9
-      text-allow-overlap: true
-    paint:
-      text-color: "#111111"
-      text-halo-color: "rgba(255,255,255,0.95)"
-      text-halo-width: 2
-
-""")
 w("chapters:\n")
 LEGEND = ("      <ul class=\"story-legend one-col\">\n"
           "        <li><span style=\"background:#6a4ce2\"></span>translucent: people cross, the gap stays</li>\n"
@@ -419,7 +397,7 @@ w(f"""  - id: intro
     zoom: {SEAM_Z}
     alignment: left
     layers:
-      hide: [glow-1, sv-1, svl-1-0, svl-1-1]
+      hide: [glow-1, sv-1]
 
 """)
 for r in R.itertuples():
@@ -439,7 +417,7 @@ for r in R.itertuples():
     geom = L[L.stop == r.stop].to_crs(FT).geometry.iloc[0]
     zoom = fit_zoom(geom)
     hide = [h for m in range(1, 9) if m != r.stop
-            for h in (f"glow-{m}", f"sv-{m}", f"svl-{m}-0", f"svl-{m}-1")]
+            for h in (f"glow-{m}", f"sv-{m}")]
     w(f"""  - id: stop-{r.stop}
     title: "Stop {r.stop}: {r.a} – {r.b}"
     description: >-
@@ -462,7 +440,7 @@ for r in R.itertuples():
     zoom: {zoom}
     alignment: left
     layers:
-      show: [glow-{r.stop}, sv-{r.stop}, svl-{r.stop}-0, svl-{r.stop}-1]
+      show: [glow-{r.stop}, sv-{r.stop}]
       hide: [{', '.join(hide)}]
 
 """)
@@ -491,7 +469,7 @@ w(f"""  - id: pattern
     zoom: {SEAM_Z}
     alignment: left
     layers:
-      hide: [glow-8, sv-8, svl-8-0, svl-8-1]
+      hide: [glow-8, sv-8]
 
   - id: limits
     title: "What this shows, and what comes next"
