@@ -1,0 +1,1477 @@
+bid,side,band,canopy,area_m2,canopy_yards,area_yards_m2,town_a,town_b,town
+1,a,0,0.3473,150453.5994,0.3649,134445.6712,Glen Ridge,Bloomfield,Glen Ridge
+1,a,25,0.3556,141468.7573,0.3642,126127.8262,Glen Ridge,Bloomfield,Glen Ridge
+1,a,50,0.3967,139376.2177,0.4112,123525.23,Glen Ridge,Bloomfield,Glen Ridge
+1,a,75,0.3581,132287.7397,0.3581,116829.1032,Glen Ridge,Bloomfield,Glen Ridge
+1,a,100,0.3862,131503.0373,0.3872,115325.0903,Glen Ridge,Bloomfield,Glen Ridge
+1,a,125,0.3672,122060.4523,0.3739,109034.3931,Glen Ridge,Bloomfield,Glen Ridge
+1,a,150,0.4597,114671.1717,0.4669,109779.8603,Glen Ridge,Bloomfield,Glen Ridge
+1,a,175,0.3383,101605.8774,0.341,98074.7168,Glen Ridge,Bloomfield,Glen Ridge
+1,a,200,0.3559,93706.5403,0.3568,90423.8687,Glen Ridge,Bloomfield,Glen Ridge
+1,a,225,0.3683,83662.3501,0.3706,80850.4999,Glen Ridge,Bloomfield,Glen Ridge
+1,a,250,0.4664,76979.3016,0.4655,74965.2322,Glen Ridge,Bloomfield,Glen Ridge
+1,a,275,0.3966,73081.9466,0.3877,71617.1688,Glen Ridge,Bloomfield,Glen Ridge
+1,a,300,0.3781,70191.6262,0.3766,69694.648,Glen Ridge,Bloomfield,Glen Ridge
+1,a,325,0.3765,68543.7512,0.3716,67706.7354,Glen Ridge,Bloomfield,Glen Ridge
+1,a,350,0.3745,63874.7722,0.3646,62697.7186,Glen Ridge,Bloomfield,Glen Ridge
+1,a,375,0.3621,52365.8042,0.3474,51044.8886,Glen Ridge,Bloomfield,Glen Ridge
+1,b,0,0.2567,151735.2799,0.2617,136132.7813,Glen Ridge,Bloomfield,Bloomfield
+1,b,25,0.2898,145902.3257,0.2945,131333.0185,Glen Ridge,Bloomfield,Bloomfield
+1,b,50,0.2668,146673.9496,0.2678,132758.5611,Glen Ridge,Bloomfield,Bloomfield
+1,b,75,0.2438,142148.8327,0.2355,131529.1941,Glen Ridge,Bloomfield,Bloomfield
+1,b,100,0.2593,144175.9805,0.2567,136708.2297,Glen Ridge,Bloomfield,Bloomfield
+1,b,125,0.3336,140108.6066,0.3333,132549.3072,Glen Ridge,Bloomfield,Bloomfield
+1,b,150,0.3104,141507.9924,0.3114,132326.9748,Glen Ridge,Bloomfield,Bloomfield
+1,b,175,0.2452,137165.9727,0.2447,127017.1555,Glen Ridge,Bloomfield,Bloomfield
+1,b,200,0.2116,139833.9607,0.2123,127278.723,Glen Ridge,Bloomfield,Bloomfield
+1,b,225,0.222,139180.0421,0.2024,121563.4741,Glen Ridge,Bloomfield,Bloomfield
+1,b,250,0.2952,137819.8913,0.2841,114265.7421,Glen Ridge,Bloomfield,Bloomfield
+1,b,275,0.2872,136917.4836,0.2917,118947.7996,Glen Ridge,Bloomfield,Bloomfield
+1,b,300,0.2403,137218.2862,0.2446,122779.7628,Glen Ridge,Bloomfield,Bloomfield
+1,b,325,0.2116,137872.2048,0.2078,125892.4155,Glen Ridge,Bloomfield,Bloomfield
+1,b,350,0.2096,134994.9628,0.2041,123067.487,Glen Ridge,Bloomfield,Bloomfield
+1,b,375,0.2431,137126.7376,0.2495,121720.4146,Glen Ridge,Bloomfield,Bloomfield
+2,a,0,0.4459,16308.7307,0.4459,16308.7307,Glen Ridge,East Orange,Glen Ridge
+2,a,25,0.3089,13758.4481,0.3089,13758.4481,Glen Ridge,East Orange,Glen Ridge
+2,a,50,0.361,13549.1941,0.361,13549.1941,Glen Ridge,East Orange,Glen Ridge
+2,a,75,0.3122,11770.5354,0.3122,11770.5354,Glen Ridge,East Orange,Glen Ridge
+2,a,100,0.3872,11482.8112,0.3872,11482.8112,Glen Ridge,East Orange,Glen Ridge
+2,a,125,0.3311,9795.7011,0.3311,9795.7011,Glen Ridge,East Orange,Glen Ridge
+2,a,150,0.3782,9337.9581,0.3782,9337.9581,Glen Ridge,East Orange,Glen Ridge
+2,a,175,0.3876,7794.7101,0.3871,7703.1615,Glen Ridge,East Orange,Glen Ridge
+2,a,200,0.4073,7193.105,0.543,5322.8977,Glen Ridge,East Orange,Glen Ridge
+2,a,225,0.4159,5754.484,0.6036,3661.9444,Glen Ridge,East Orange,Glen Ridge
+2,a,250,0.385,4891.3114,0.5291,2694.1448,Glen Ridge,East Orange,Glen Ridge
+2,a,275,0.3144,3452.6904,0.336,1634.7966,Glen Ridge,East Orange,Glen Ridge
+2,a,300,0.4111,2354.1071,0.3218,1137.8184,Glen Ridge,East Orange,Glen Ridge
+2,a,325,0.9588,1268.6022,0.954,1137.8184,Glen Ridge,East Orange,Glen Ridge
+2,a,350,1.0,170.0188,1.0,170.0188,Glen Ridge,East Orange,Glen Ridge
+2,b,0,0.365,16086.3984,0.365,16086.3984,Glen Ridge,East Orange,East Orange
+2,b,25,0.4366,14020.0155,0.4366,14020.0155,Glen Ridge,East Orange,East Orange
+2,b,50,0.2625,14098.4858,0.2625,14098.4858,Glen Ridge,East Orange,East Orange
+2,b,75,0.261,12476.7675,0.261,12476.7675,Glen Ridge,East Orange,East Orange
+2,b,100,0.3914,12463.6892,0.3914,12463.6892,Glen Ridge,East Orange,East Orange
+2,b,125,0.4552,10946.5979,0.4552,10946.5979,Glen Ridge,East Orange,East Orange
+2,b,150,0.4505,10828.8926,0.4505,10828.8926,Glen Ridge,East Orange,East Orange
+2,b,175,0.2913,9429.5067,0.2913,9429.5067,Glen Ridge,East Orange,East Orange
+2,b,200,0.483,9233.3311,0.483,9233.3311,Glen Ridge,East Orange,East Orange
+2,b,225,0.5331,7899.3371,0.5331,7899.3371,Glen Ridge,East Orange,East Orange
+2,b,250,0.4168,7624.6913,0.4168,7624.6913,Glen Ridge,East Orange,East Orange
+2,b,275,0.4467,6382.2459,0.4467,6382.2459,Glen Ridge,East Orange,East Orange
+2,b,300,0.4642,5662.9354,0.4642,5662.9354,Glen Ridge,East Orange,East Orange
+2,b,325,0.4236,5218.2707,0.4236,5218.2707,Glen Ridge,East Orange,East Orange
+2,b,350,0.6266,4132.7658,0.6266,4132.7658,Glen Ridge,East Orange,East Orange
+2,b,375,0.6895,3622.7092,0.6895,3622.7092,Glen Ridge,East Orange,East Orange
+3,a,0,0.3494,133242.4609,0.3485,132823.953,Glen Ridge,Montclair,Glen Ridge
+3,a,25,0.3163,121694.2578,0.3163,121694.2578,Glen Ridge,Montclair,Glen Ridge
+3,a,50,0.3166,125630.848,0.3166,125630.848,Glen Ridge,Montclair,Glen Ridge
+3,a,75,0.3366,119000.1131,0.3355,117875.373,Glen Ridge,Montclair,Glen Ridge
+3,a,100,0.3705,123132.8788,0.3774,117339.1597,Glen Ridge,Montclair,Glen Ridge
+3,a,125,0.3662,112892.513,0.3816,106824.1481,Glen Ridge,Montclair,Glen Ridge
+3,a,150,0.4218,107674.2423,0.4233,106902.6183,Glen Ridge,Montclair,Glen Ridge
+3,a,175,0.4155,94674.3399,0.4155,94674.3399,Glen Ridge,Montclair,Glen Ridge
+3,a,200,0.4365,88213.6238,0.4365,88213.6238,Glen Ridge,Montclair,Glen Ridge
+3,a,225,0.3935,77607.0635,0.3912,77188.5556,Glen Ridge,Montclair,Glen Ridge
+3,a,250,0.4985,71891.8146,0.4843,69380.7671,Glen Ridge,Montclair,Glen Ridge
+3,a,275,0.4239,68517.5945,0.4061,64057.8694,Glen Ridge,Montclair,Glen Ridge
+3,a,300,0.3832,65875.7632,0.3829,59637.3794,Glen Ridge,Montclair,Glen Ridge
+3,a,325,0.3626,66581.9953,0.3621,59598.1443,Glen Ridge,Montclair,Glen Ridge
+3,a,350,0.3564,61533.7435,0.3603,54667.5978,Glen Ridge,Montclair,Glen Ridge
+3,a,375,0.3588,51254.1425,0.3667,45368.8748,Glen Ridge,Montclair,Glen Ridge
+3,b,0,0.4107,132837.0313,0.3915,128063.4253,Glen Ridge,Montclair,Montclair
+3,b,25,0.3559,120922.6338,0.3335,112787.886,Glen Ridge,Montclair,Montclair
+3,b,50,0.3579,125160.0266,0.3479,114553.4663,Glen Ridge,Montclair,Montclair
+3,b,75,0.3667,118555.4484,0.3558,106366.405,Glen Ridge,Montclair,Montclair
+3,b,100,0.3657,123015.1735,0.3516,112343.2214,Glen Ridge,Montclair,Montclair
+3,b,125,0.3557,116619.8492,0.3512,108184.2988,Glen Ridge,Montclair,Montclair
+3,b,150,0.3082,119536.3263,0.3091,113180.2372,Glen Ridge,Montclair,Montclair
+3,b,175,0.2446,114815.0338,0.2364,108785.904,Glen Ridge,Montclair,Montclair
+3,b,200,0.2843,117626.8839,0.2796,111362.3434,Glen Ridge,Montclair,Montclair
+3,b,225,0.2738,114540.388,0.261,108288.9258,Glen Ridge,Montclair,Montclair
+3,b,250,0.2408,114252.6638,0.217,109492.1361,Glen Ridge,Montclair,Montclair
+3,b,275,0.2526,112735.5725,0.2451,110289.9168,Glen Ridge,Montclair,Montclair
+3,b,300,0.2801,110276.8385,0.2795,109923.7224,Glen Ridge,Montclair,Montclair
+3,b,325,0.3602,114422.6826,0.3602,114422.6826,Glen Ridge,Montclair,Montclair
+3,b,350,0.3041,108432.7879,0.3041,108432.7879,Glen Ridge,Montclair,Montclair
+3,b,375,0.3141,111100.7759,0.3141,111100.7759,Glen Ridge,Montclair,Montclair
+4,a,0,0.1535,63116.2266,0.1535,63116.2266,Irvington,Maplewood,Irvington
+4,a,25,0.122,57662.5452,0.122,57662.5452,Irvington,Maplewood,Irvington
+4,a,50,0.123,56890.9212,0.123,56890.9212,Irvington,Maplewood,Irvington
+4,a,75,0.1463,54458.3439,0.1463,54458.3439,Irvington,Maplewood,Irvington
+4,a,100,0.1414,54471.4222,0.1414,54471.4222,Irvington,Maplewood,Irvington
+4,a,125,0.1436,52993.5661,0.1436,52993.5661,Irvington,Maplewood,Irvington
+4,a,150,0.1694,52797.3905,0.1694,52797.3905,Irvington,Maplewood,Irvington
+4,a,175,0.2363,50704.8509,0.2363,50704.8509,Irvington,Maplewood,Irvington
+4,a,200,0.2147,50874.8697,0.2147,50874.8697,Irvington,Maplewood,Irvington
+4,a,225,0.171,50312.4997,0.171,50312.4997,Irvington,Maplewood,Irvington
+4,a,250,0.1694,49174.6813,0.1694,49174.6813,Irvington,Maplewood,Irvington
+4,a,275,0.1721,48494.6059,0.1721,48494.6059,Irvington,Maplewood,Irvington
+4,a,300,0.1928,48023.7845,0.1928,48023.7845,Irvington,Maplewood,Irvington
+4,a,325,0.1514,47775.2954,0.1514,47775.2954,Irvington,Maplewood,Irvington
+4,a,350,0.1477,46650.5554,0.1477,46650.5554,Irvington,Maplewood,Irvington
+4,a,375,0.1341,47003.6714,0.1341,47003.6714,Irvington,Maplewood,Irvington
+4,b,0,0.3107,63600.1264,0.3107,63600.1264,Irvington,Maplewood,Maplewood
+4,b,25,0.2131,58067.9747,0.2131,58067.9747,Irvington,Maplewood,Maplewood
+4,b,50,0.1823,58237.9936,0.1823,58237.9936,Irvington,Maplewood,Maplewood
+4,b,75,0.1744,56380.8646,0.1744,56380.8646,Irvington,Maplewood,Maplewood
+4,b,100,0.2605,57244.0372,0.2605,57244.0372,Irvington,Maplewood,Maplewood
+4,b,125,0.3371,56367.7863,0.3371,56367.7863,Irvington,Maplewood,Maplewood
+4,b,150,0.2832,57165.567,0.2832,57165.567,Irvington,Maplewood,Maplewood
+4,b,175,0.1894,55661.5541,0.1894,55661.5541,Irvington,Maplewood,Maplewood
+4,b,200,0.2126,56472.4132,0.2126,56472.4132,Irvington,Maplewood,Maplewood
+4,b,225,0.2396,56393.943,0.2406,55282.2813,Irvington,Maplewood,Maplewood
+4,b,250,0.278,55426.1434,0.2894,49488.5622,Irvington,Maplewood,Maplewood
+4,b,275,0.2492,54680.6762,0.2423,45277.3262,Irvington,Maplewood,Maplewood
+4,b,300,0.2185,53869.8171,0.228,43995.6457,Irvington,Maplewood,Maplewood
+4,b,325,0.2337,53725.955,0.2422,44270.2915,Irvington,Maplewood,Maplewood
+4,b,350,0.3376,52418.1177,0.3199,49344.7001,Irvington,Maplewood,Maplewood
+4,b,375,0.3076,52640.4501,0.3122,49305.465,Irvington,Maplewood,Maplewood
+5,a,0,0.1774,226543.5716,0.171,217715.6701,Irvington,Newark,Irvington
+5,a,25,0.1278,206141.3102,0.1311,200896.8828,Irvington,Newark,Irvington
+5,a,50,0.1322,198294.2866,0.1339,195783.2391,Irvington,Newark,Irvington
+5,a,75,0.1594,186850.7105,0.1594,186850.7105,Irvington,Newark,Irvington
+5,a,100,0.153,184496.6035,0.153,184496.6035,Irvington,Newark,Irvington
+5,a,125,0.1413,177486.5957,0.1413,177486.5957,Irvington,Newark,Irvington
+5,a,150,0.1502,175668.7019,0.1502,175668.7019,Irvington,Newark,Irvington
+5,a,175,0.1576,167847.835,0.1576,167847.835,Irvington,Newark,Irvington
+5,a,200,0.1263,166618.468,0.1263,166618.468,Irvington,Newark,Irvington
+5,a,225,0.1247,163662.7558,0.1247,163662.7558,Irvington,Newark,Irvington
+5,a,250,0.1353,160131.5951,0.1353,160131.5951,Irvington,Newark,Irvington
+5,a,275,0.1208,156626.5913,0.1188,156090.378,Irvington,Newark,Irvington
+5,a,300,0.1316,153932.4465,0.13,152049.1608,Irvington,Newark,Irvington
+5,a,325,0.1526,149943.5428,0.1478,145693.0717,Irvington,Newark,Irvington
+5,a,350,0.1412,144620.6451,0.133,138094.5372,Irvington,Newark,Irvington
+5,a,375,0.1293,143862.0995,0.1211,136328.9569,Irvington,Newark,Irvington
+5,b,0,0.1928,227524.4496,0.1896,217375.6324,Irvington,Newark,Newark
+5,b,25,0.1669,209358.5899,0.158,201433.0961,Irvington,Newark,Newark
+5,b,50,0.1676,205016.5702,0.1531,197823.4652,Irvington,Newark,Newark
+5,b,75,0.1807,196973.371,0.1621,188001.6073,Irvington,Newark,Newark
+5,b,100,0.1829,198529.6973,0.1646,188773.2313,Irvington,Newark,Newark
+5,b,125,0.1851,195534.75,0.1742,185882.911,Irvington,Newark,Newark
+5,b,150,0.1979,196646.4117,0.1893,187046.8861,Irvington,Newark,Newark
+5,b,175,0.2095,193298.3483,0.2094,182652.5529,Irvington,Newark,Newark
+5,b,200,0.1886,196450.2361,0.1841,182050.9478,Irvington,Newark,Newark
+5,b,225,0.1959,196921.0575,0.1941,178075.1225,Irvington,Newark,Newark
+5,b,250,0.1868,196162.5119,0.1809,167939.3836,Irvington,Newark,Newark
+5,b,275,0.1929,194449.2451,0.1839,162250.2915,Irvington,Newark,Newark
+5,b,300,0.2,189074.0339,0.1873,153749.3493,Irvington,Newark,Newark
+5,b,325,0.1918,181488.5777,0.1675,149590.4268,Irvington,Newark,Newark
+5,b,350,0.1992,169430.3181,0.1703,140095.5282,Irvington,Newark,Newark
+5,b,375,0.1996,156482.7292,0.1975,127579.5255,Irvington,Newark,Newark
+6,a,0,0.5824,81543.6537,0.6073,71434.0716,Roseland,Essex Fells,Roseland
+6,a,25,0.3866,76717.7342,0.4182,70649.3692,Roseland,Essex Fells,Roseland
+6,a,50,0.3475,72454.1847,0.3678,67811.3624,Roseland,Essex Fells,Roseland
+6,a,75,0.4293,68151.4001,0.4472,64306.3585,Roseland,Essex Fells,Roseland
+6,a,100,0.4302,66085.0172,0.4499,61389.8814,Roseland,Essex Fells,Roseland
+6,a,125,0.4648,64685.6313,0.4853,59964.3388,Roseland,Essex Fells,Roseland
+6,a,150,0.4702,63116.2266,0.4844,59349.6552,Roseland,Essex Fells,Roseland
+6,a,175,0.4846,60775.1979,0.4855,59637.3794,Roseland,Essex Fells,Roseland
+6,a,200,0.5195,58957.3041,0.5187,58852.6771,Roseland,Essex Fells,Roseland
+6,a,225,0.5218,58146.445,0.5218,58146.445,Roseland,Essex Fells,Roseland
+6,a,250,0.465,56537.8051,0.465,56537.8051,Roseland,Essex Fells,Roseland
+6,a,275,0.4704,54523.7357,0.4704,54523.7357,Roseland,Essex Fells,Roseland
+6,a,300,0.4839,53490.5443,0.4839,53490.5443,Roseland,Essex Fells,Roseland
+6,a,325,0.5201,52457.3528,0.5201,52457.3528,Roseland,Essex Fells,Roseland
+6,a,350,0.512,51110.2804,0.512,51110.2804,Roseland,Essex Fells,Roseland
+6,a,375,0.4585,50312.4997,0.4585,50312.4997,Roseland,Essex Fells,Roseland
+6,b,0,0.725,80693.5595,0.7569,69877.7452,Roseland,Essex Fells,Essex Fells
+6,b,25,0.5594,76456.1667,0.6341,65274.1581,Roseland,Essex Fells,Essex Fells
+6,b,50,0.628,74769.0566,0.7076,64358.672,Roseland,Essex Fells,Essex Fells
+6,b,75,0.63,71682.5607,0.7129,62409.9944,Roseland,Essex Fells,Essex Fells
+6,b,100,0.6681,69066.8861,0.7227,60644.4141,Roseland,Essex Fells,Essex Fells
+6,b,125,0.6578,67615.1868,0.7263,60343.6116,Roseland,Essex Fells,Essex Fells
+6,b,150,0.5884,64881.8069,0.6475,58538.7961,Roseland,Essex Fells,Essex Fells
+6,b,175,0.5701,61690.6839,0.6124,56354.7079,Roseland,Essex Fells,Essex Fells
+6,b,200,0.6674,58434.1692,0.6997,54183.698,Roseland,Essex Fells,Essex Fells
+6,b,225,0.6167,56237.0025,0.644,51803.4342,Roseland,Essex Fells,Essex Fells
+6,b,250,0.555,53425.1524,0.6053,48507.6843,Roseland,Essex Fells,Essex Fells
+6,b,275,0.6025,50142.4809,0.64,46062.0286,Roseland,Essex Fells,Essex Fells
+6,b,300,0.5375,47369.8659,0.5626,43027.8461,Roseland,Essex Fells,Essex Fells
+6,b,325,0.5311,45604.2855,0.5689,41288.4226,Roseland,Essex Fells,Essex Fells
+6,b,350,0.5711,43237.1001,0.6243,39261.2748,Roseland,Essex Fells,Essex Fells
+6,b,375,0.485,41013.7767,0.5083,38672.748,Roseland,Essex Fells,Essex Fells
+7,a,0,0.6248,91496.2953,0.535,65535.7255,Roseland,West Caldwell,Roseland
+7,a,25,0.519,85375.6169,0.4376,62017.6433,Roseland,West Caldwell,Roseland
+7,a,50,0.5068,83793.1338,0.4533,59571.9876,Roseland,West Caldwell,Roseland
+7,a,75,0.484,79738.8383,0.46,57257.1156,Roseland,West Caldwell,Roseland
+7,a,100,0.4895,80641.246,0.4483,57322.5075,Roseland,West Caldwell,Roseland
+7,a,125,0.5388,79424.9573,0.4871,57780.2505,Roseland,West Caldwell,Roseland
+7,a,150,0.6185,80497.3839,0.5035,58211.8368,Roseland,West Caldwell,Roseland
+7,a,175,0.6449,78862.5873,0.5343,57911.0342,Roseland,West Caldwell,Roseland
+7,a,200,0.7058,80288.1299,0.5978,58630.3447,Roseland,West Caldwell,Roseland
+7,a,225,0.6625,79359.5654,0.5486,58761.1285,Roseland,West Caldwell,Roseland
+7,a,250,0.6578,80248.8948,0.5351,58904.9906,Roseland,West Caldwell,Roseland
+7,a,275,0.6314,79189.5466,0.5024,58290.3071,Roseland,West Caldwell,Roseland
+7,a,300,0.6002,78875.6657,0.4608,57989.5045,Roseland,West Caldwell,Roseland
+7,a,325,0.6283,80706.6378,0.4942,58852.6771,Roseland,West Caldwell,Roseland
+7,a,350,0.5689,79019.5278,0.4187,58604.188,Roseland,West Caldwell,Roseland
+7,a,375,0.5567,80667.4027,0.4058,59585.0659,Roseland,West Caldwell,Roseland
+7,b,0,0.5925,90606.966,0.5041,64188.6531,Roseland,West Caldwell,West Caldwell
+7,b,25,0.4892,83675.4284,0.3856,59088.0878,Roseland,West Caldwell,West Caldwell
+7,b,50,0.4704,83387.7042,0.3815,57217.8805,Roseland,West Caldwell,West Caldwell
+7,b,75,0.5062,78875.6657,0.4087,53856.7387,Roseland,West Caldwell,West Caldwell
+7,b,100,0.561,78417.9226,0.4811,51842.6693,Roseland,West Caldwell,West Caldwell
+7,b,125,0.4795,75174.4862,0.3944,49671.6595,Roseland,West Caldwell,West Caldwell
+7,b,150,0.5043,74481.3324,0.4192,47513.728,Roseland,West Caldwell,West Caldwell
+7,b,175,0.5201,71094.0339,0.4474,45041.9155,Roseland,West Caldwell,West Caldwell
+7,b,200,0.5048,70623.2125,0.4236,42883.984,Roseland,West Caldwell,West Caldwell
+7,b,225,0.549,65300.3148,0.4117,37992.6726,Roseland,West Caldwell,West Caldwell
+7,b,250,0.6091,63063.9131,0.4387,34435.3553,Roseland,West Caldwell,West Caldwell
+7,b,275,0.6351,59990.4955,0.4252,31401.1728,Roseland,West Caldwell,West Caldwell
+7,b,300,0.6447,59035.7743,0.4611,31741.2105,Roseland,West Caldwell,West Caldwell
+7,b,325,0.618,58303.3854,0.42,31048.0568,Roseland,West Caldwell,West Caldwell
+7,b,350,0.6069,53634.4064,0.435,28353.912,Roseland,West Caldwell,West Caldwell
+7,b,375,0.6719,53686.7199,0.4722,27333.7989,Roseland,West Caldwell,West Caldwell
+8,a,0,0.6709,153605.4872,0.55,103057.5767,Roseland,Livingston,Roseland
+8,a,25,0.7178,147367.1034,0.5955,91470.1386,Roseland,Livingston,Roseland
+8,a,50,0.6474,146399.3038,0.5039,91522.452,Roseland,Livingston,Roseland
+8,a,75,0.5939,140893.3089,0.4368,88409.7993,Roseland,Livingston,Roseland
+8,a,100,0.5786,141246.425,0.4379,89063.718,Roseland,Livingston,Roseland
+8,a,125,0.5399,136982.8755,0.3981,90672.3578,Roseland,Livingston,Roseland
+8,a,150,0.4993,136668.9945,0.4018,99369.4757,Roseland,Livingston,Roseland
+8,a,175,0.4766,132026.1722,0.3914,100167.2564,Roseland,Livingston,Roseland
+8,a,200,0.447,132287.7397,0.3765,105333.2136,Roseland,Livingston,Roseland
+8,a,225,0.4785,130064.4163,0.4148,106104.8376,Roseland,Livingston,Roseland
+8,a,250,0.4651,126585.5692,0.4048,105960.9755,Roseland,Livingston,Roseland
+8,a,275,0.444,123355.2112,0.4135,104888.5489,Roseland,Livingston,Roseland
+8,a,300,0.4391,122949.7816,0.4078,105137.038,Roseland,Livingston,Roseland
+8,a,325,0.4573,122308.9413,0.4148,104705.4517,Roseland,Livingston,Roseland
+8,a,350,0.4329,119209.367,0.3758,102076.6988,Roseland,Livingston,Roseland
+8,a,375,0.3949,119523.248,0.3338,100886.5669,Roseland,Livingston,Roseland
+8,b,0,0.3692,153840.8979,0.3134,136433.5838,Roseland,Livingston,Livingston
+8,b,25,0.3345,148099.4923,0.2949,133124.7555,Roseland,Livingston,Livingston
+8,b,50,0.3891,147301.7115,0.362,127854.1714,Roseland,Livingston,Livingston
+8,b,75,0.4048,142004.9706,0.3638,122818.9979,Roseland,Livingston,Livingston
+8,b,100,0.4225,141978.8139,0.3726,122701.2925,Roseland,Livingston,Livingston
+8,b,125,0.3483,135740.4301,0.3084,118660.0754,Roseland,Livingston,Livingston
+8,b,150,0.385,135008.0412,0.3664,119954.8343,Roseland,Livingston,Livingston
+8,b,175,0.4432,131293.7834,0.4281,115652.0496,Roseland,Livingston,Livingston
+8,b,200,0.4396,131856.1534,0.4108,114527.3096,Roseland,Livingston,Livingston
+8,b,225,0.4551,130509.081,0.4129,110760.7383,Roseland,Livingston,Livingston
+8,b,250,0.4948,128050.3469,0.457,107268.8128,Roseland,Livingston,Livingston
+8,b,275,0.496,126546.3341,0.4696,103959.9845,Roseland,Livingston,Livingston
+8,b,300,0.5242,126703.2746,0.5058,101867.4448,Roseland,Livingston,Livingston
+8,b,325,0.5449,126127.8262,0.5077,99984.1592,Roseland,Livingston,Livingston
+8,b,350,0.5871,124283.7756,0.552,97172.309,Roseland,Livingston,Livingston
+8,b,375,0.5945,125408.5157,0.535,97015.3686,Roseland,Livingston,Livingston
+9,a,0,0.4343,23998.8139,0.4635,20598.437,Roseland,West Orange,Roseland
+9,a,25,0.3898,21003.8665,0.4229,18649.7594,Roseland,West Orange,Roseland
+9,a,50,0.4587,20127.6156,0.4451,18571.2892,Roseland,West Orange,Roseland
+9,a,75,0.6103,18257.4083,0.5987,17629.6464,Roseland,West Orange,Roseland
+9,a,100,0.6495,17498.8627,0.649,17472.7059,Roseland,West Orange,Roseland
+9,a,125,0.4165,15890.2228,0.4165,15890.2228,Roseland,West Orange,Roseland
+9,a,150,0.4325,14817.7963,0.4325,14817.7963,Roseland,West Orange,Roseland
+9,a,175,0.4909,13693.0562,0.4909,13693.0562,Roseland,West Orange,Roseland
+9,a,200,0.5425,12607.5513,0.5425,12607.5513,Roseland,West Orange,Roseland
+9,a,225,0.4794,11757.457,0.4794,11757.457,Roseland,West Orange,Roseland
+9,a,250,0.4463,10344.9928,0.4463,10344.9928,Roseland,West Orange,Roseland
+9,a,275,0.4292,9324.8797,0.4292,9324.8797,Roseland,West Orange,Roseland
+9,a,300,0.7673,8317.845,0.7673,8317.845,Roseland,West Orange,Roseland
+9,a,325,0.8062,7559.2994,0.8062,7559.2994,Roseland,West Orange,Roseland
+9,a,350,0.6351,6486.8729,0.6351,6486.8729,Roseland,West Orange,Roseland
+9,a,375,0.5545,5636.7786,0.5545,5636.7786,Roseland,West Orange,Roseland
+9,b,0,0.3711,24809.673,0.4214,20546.1235,Roseland,West Orange,West Orange
+9,b,25,0.3168,23240.2683,0.3728,18348.9569,Roseland,West Orange,West Orange
+9,b,50,0.2253,23972.6571,0.2779,16517.9847,Roseland,West Orange,West Orange
+9,b,75,0.1919,23174.8764,0.2524,12489.8459,Roseland,West Orange,West Orange
+9,b,100,0.2057,22377.0957,0.345,8566.3341,Roseland,West Orange,West Orange
+9,b,125,0.2242,22050.1363,0.4046,7402.3589,Roseland,West Orange,West Orange
+9,b,150,0.1453,23305.6601,0.2972,6513.0296,Roseland,West Orange,West Orange
+9,b,175,0.1378,23344.8952,0.3034,5689.0921,Roseland,West Orange,West Orange
+9,b,200,0.1102,23384.1304,0.272,4904.3898,Roseland,West Orange,West Orange
+9,b,225,0.1096,23985.7355,0.3676,4198.1576,Roseland,West Orange,West Orange
+9,b,250,0.1506,23357.9736,0.5775,3374.2202,Roseland,West Orange,West Orange
+9,b,275,0.1682,23410.2871,0.6009,2851.0852,Roseland,West Orange,West Orange
+9,b,300,0.0907,23371.052,0.1908,2262.5585,Roseland,West Orange,West Orange
+9,b,325,0.1182,24011.8922,0.0977,1739.4236,Roseland,West Orange,West Orange
+9,b,350,0.075,23371.052,0.0706,1111.6617,Roseland,West Orange,West Orange
+9,b,375,0.0833,23397.2087,0.2456,745.4672,Roseland,West Orange,West Orange
+10,a,0,0.1314,102848.3228,0.0802,70270.0964,Belleville,Bloomfield,Belleville
+10,a,25,0.1318,99631.0431,0.0939,68216.7919,Belleville,Bloomfield,Belleville
+10,a,50,0.1245,97577.7386,0.1084,69877.7452,Belleville,Bloomfield,Belleville
+10,a,75,0.1385,92934.9163,0.0999,69524.6292,Belleville,Bloomfield,Belleville
+10,a,100,0.1241,92215.6058,0.1057,71172.5041,Belleville,Bloomfield,Belleville
+10,a,125,0.1179,86866.5514,0.1151,68962.2592,Belleville,Bloomfield,Belleville
+10,a,150,0.1392,85663.3411,0.1245,69746.9615,Belleville,Bloomfield,Belleville
+10,a,175,0.1427,81857.5346,0.1136,67811.3624,Belleville,Bloomfield,Belleville
+10,a,200,0.1459,81648.2807,0.1136,70113.156,Belleville,Bloomfield,Belleville
+10,a,225,0.1473,78221.747,0.1249,69210.7482,Belleville,Bloomfield,Belleville
+10,a,250,0.1691,65810.3713,0.146,58303.3854,Belleville,Bloomfield,Belleville
+10,a,275,0.1868,58878.8338,0.1823,53529.7794,Belleville,Bloomfield,Belleville
+10,a,300,0.1707,56629.3537,0.1695,55334.5948,Belleville,Bloomfield,Belleville
+10,a,325,0.205,49880.9134,0.205,49880.9134,Belleville,Bloomfield,Belleville
+10,a,350,0.1991,46114.3421,0.1991,46114.3421,Belleville,Bloomfield,Belleville
+10,a,375,0.2084,44374.9185,0.2084,44374.9185,Belleville,Bloomfield,Belleville
+10,b,0,0.1398,102966.0281,0.0942,70518.5855,Belleville,Bloomfield,Bloomfield
+10,b,25,0.157,100298.0401,0.1337,67902.911,Belleville,Bloomfield,Bloomfield
+10,b,50,0.1488,98964.0461,0.1029,67092.0519,Belleville,Bloomfield,Bloomfield
+10,b,75,0.1351,95956.0204,0.0963,64672.5529,Belleville,Bloomfield,Bloomfield
+10,b,100,0.1698,98349.3626,0.1443,65901.92,Belleville,Bloomfield,Bloomfield
+10,b,125,0.1989,95223.6315,0.1829,63076.9915,Belleville,Bloomfield,Bloomfield
+10,b,150,0.1727,95197.4748,0.15,63312.4022,Belleville,Bloomfield,Bloomfield
+10,b,175,0.1965,89534.5394,0.1768,63534.7345,Belleville,Bloomfield,Bloomfield
+10,b,200,0.1743,94909.7506,0.1813,67536.7165,Belleville,Bloomfield,Bloomfield
+10,b,225,0.1839,94295.0671,0.1811,69093.0429,Belleville,Bloomfield,Bloomfield
+10,b,250,0.1811,92241.7625,0.1702,69694.648,Belleville,Bloomfield,Bloomfield
+10,b,275,0.2043,91679.3925,0.1634,71774.1093,Belleville,Bloomfield,Bloomfield
+10,b,300,0.2341,93405.7377,0.1887,75187.5646,Belleville,Bloomfield,Bloomfield
+10,b,325,0.1667,91574.7655,0.1364,75946.1102,Belleville,Bloomfield,Bloomfield
+10,b,350,0.1979,89351.4422,0.1888,76416.9316,Belleville,Bloomfield,Bloomfield
+10,b,375,0.2148,89979.2041,0.2039,81661.359,Belleville,Bloomfield,Bloomfield
+11,a,0,0.0755,74991.389,0.0718,73212.7303,Belleville,Nutley,Belleville
+11,a,25,0.0431,75776.0913,0.0426,74873.6836,Belleville,Nutley,Belleville
+11,a,50,0.0758,75252.9564,0.076,75043.7025,Belleville,Nutley,Belleville
+11,a,75,0.1321,73186.5735,0.1321,73186.5735,Belleville,Nutley,Belleville
+11,a,100,0.1011,74272.0785,0.1011,74272.0785,Belleville,Nutley,Belleville
+11,a,125,0.0942,72231.8523,0.0942,72231.8523,Belleville,Nutley,Belleville
+11,a,150,0.0904,71865.6579,0.0904,71865.6579,Belleville,Nutley,Belleville
+11,a,175,0.1026,69969.2939,0.1026,69969.2939,Belleville,Nutley,Belleville
+11,a,200,0.1155,71473.3067,0.1126,70610.1341,Belleville,Nutley,Belleville
+11,a,225,0.1183,70727.8395,0.1187,70427.0369,Belleville,Nutley,Belleville
+11,a,250,0.1592,70335.4883,0.1592,70335.4883,Belleville,Nutley,Belleville
+11,a,275,0.123,69969.2939,0.123,69969.2939,Belleville,Nutley,Belleville
+11,a,300,0.193,69733.8832,0.193,69733.8832,Belleville,Nutley,Belleville
+11,a,325,0.193,69406.9238,0.193,69406.9238,Belleville,Nutley,Belleville
+11,a,350,0.2216,67929.0677,0.2216,67929.0677,Belleville,Nutley,Belleville
+11,a,375,0.2663,68753.0052,0.2663,68753.0052,Belleville,Nutley,Belleville
+11,b,0,0.169,75135.2511,0.1345,67366.6977,Belleville,Nutley,Nutley
+11,b,25,0.134,76508.4802,0.1161,68125.2433,Belleville,Nutley,Nutley
+11,b,50,0.1336,76469.2451,0.14,69603.0994,Belleville,Nutley,Nutley
+11,b,75,0.1488,74886.762,0.1539,68988.4159,Belleville,Nutley,Nutley
+11,b,100,0.15,76626.1856,0.1419,67536.7165,Belleville,Nutley,Nutley
+11,b,125,0.1526,75174.4862,0.1562,64646.3962,Belleville,Nutley,Nutley
+11,b,150,0.1447,75279.1132,0.1457,65444.1769,Belleville,Nutley,Nutley
+11,b,175,0.1505,73801.2571,0.1378,65091.0608,Belleville,Nutley,Nutley
+11,b,200,0.114,75815.3264,0.1003,70126.2343,Belleville,Nutley,Nutley
+11,b,225,0.1171,75305.2699,0.112,71695.6391,Belleville,Nutley,Nutley
+11,b,250,0.1598,75226.7997,0.1545,73997.4326,Belleville,Nutley,Nutley
+11,b,275,0.1683,75135.2511,0.1671,73801.2571,Belleville,Nutley,Nutley
+11,b,300,0.1551,75056.7808,0.1554,71460.2283,Belleville,Nutley,Nutley
+11,b,325,0.1528,74965.2322,0.1582,69838.5101,Belleville,Nutley,Nutley
+11,b,350,0.1513,73670.4733,0.1614,64581.0043,Belleville,Nutley,Nutley
+11,b,375,0.1642,74795.2134,0.1724,64031.7127,Belleville,Nutley,Nutley
+12,a,0,0.3789,126101.6694,0.2062,89482.2259,Belleville,Newark,Belleville
+12,a,25,0.2827,117430.7083,0.1314,82001.3967,Belleville,Newark,Belleville
+12,a,50,0.2772,115638.9713,0.1272,82576.8451,Belleville,Newark,Belleville
+12,a,75,0.2794,109570.6063,0.1123,78038.6498,Belleville,Newark,Belleville
+12,a,100,0.2744,108288.9258,0.1188,80013.4841,Belleville,Newark,Belleville
+12,a,125,0.2392,104169.2384,0.0913,78797.1954,Belleville,Newark,Belleville
+12,a,150,0.1792,102691.3823,0.057,78993.371,Belleville,Newark,Belleville
+12,a,175,0.1668,98637.0868,0.0802,72728.8305,Belleville,Newark,Belleville
+12,a,200,0.1623,96832.2714,0.0947,70871.7016,Belleville,Newark,Belleville
+12,a,225,0.1863,93981.1861,0.0978,69786.1966,Belleville,Newark,Belleville
+12,a,250,0.1998,82877.6477,0.0904,58734.9717,Belleville,Newark,Belleville
+12,a,275,0.2472,75069.8592,0.1497,52418.1177,Belleville,Newark,Belleville
+12,a,300,0.2198,72532.6549,0.1364,49671.6595,Belleville,Newark,Belleville
+12,a,325,0.2887,68988.4159,0.188,44322.605,Belleville,Newark,Belleville
+12,a,350,0.268,65980.3902,0.1383,43119.3947,Belleville,Newark,Belleville
+12,a,375,0.2455,65744.9795,0.1474,48089.1764,Belleville,Newark,Belleville
+12,b,0,0.3938,126585.5692,0.2922,92333.3111,Belleville,Newark,Newark
+12,b,25,0.2851,117613.8055,0.164,91770.9411,Belleville,Newark,Newark
+12,b,50,0.2603,116475.9871,0.1079,94517.3994,Belleville,Newark,Newark
+12,b,75,0.206,110760.7383,0.1099,94595.8696,Belleville,Newark,Newark
+12,b,100,0.1583,110682.268,0.1116,96649.1741,Belleville,Newark,Newark
+12,b,125,0.1318,107373.4397,0.0946,93628.07,Belleville,Newark,Newark
+12,b,150,0.1492,107138.029,0.0997,86055.6923,Belleville,Newark,Newark
+12,b,175,0.2323,103122.9686,0.1416,74350.5487,Belleville,Newark,Newark
+12,b,200,0.1759,102652.1472,0.0756,72650.3603,Belleville,Newark,Newark
+12,b,225,0.2129,102037.4637,0.0824,71538.6986,Belleville,Newark,Newark
+12,b,250,0.1852,100860.4101,0.1074,70884.7799,Belleville,Newark,Newark
+12,b,275,0.2327,98937.8894,0.151,70309.3315,Belleville,Newark,Newark
+12,b,300,0.2422,97891.6195,0.1362,71944.1281,Belleville,Newark,Newark
+12,b,325,0.1854,97865.4628,0.1173,77593.9851,Belleville,Newark,Newark
+12,b,350,0.2174,95158.2396,0.1397,75475.2888,Belleville,Newark,Newark
+12,b,375,0.1754,95615.9827,0.0879,76900.8314,Belleville,Newark,Newark
+13,a,0,0.2101,72074.9119,0.2087,69982.3722,Bloomfield,East Orange,Bloomfield
+13,a,25,0.2039,66307.3495,0.1993,64437.1422,Bloomfield,East Orange,Bloomfield
+13,a,50,0.1996,65967.3118,0.2007,64057.8694,Bloomfield,East Orange,Bloomfield
+13,a,75,0.1735,62409.9944,0.175,60448.2385,Bloomfield,East Orange,Bloomfield
+13,a,100,0.1971,62109.1919,0.1993,59715.8497,Bloomfield,East Orange,Bloomfield
+13,a,125,0.1632,58891.9122,0.1672,55229.9678,Bloomfield,East Orange,Bloomfield
+13,a,150,0.1675,58251.0719,0.1799,52195.7854,Bloomfield,East Orange,Bloomfield
+13,a,175,0.1173,55399.9867,0.1122,48599.2329,Bloomfield,East Orange,Bloomfield
+13,a,200,0.1436,54824.5383,0.1316,50482.5186,Bloomfield,East Orange,Bloomfield
+13,a,225,0.1842,52051.9233,0.1589,48546.9194,Bloomfield,East Orange,Bloomfield
+13,a,250,0.1542,51489.5533,0.1401,46402.0663,Bloomfield,East Orange,Bloomfield
+13,a,275,0.1303,48677.7031,0.0906,43158.6299,Bloomfield,East Orange,Bloomfield
+13,a,300,0.1046,46245.1258,0.0687,42099.2817,Bloomfield,East Orange,Bloomfield
+13,a,325,0.1125,46375.9095,0.0847,42910.1408,Bloomfield,East Orange,Bloomfield
+13,a,350,0.1497,43956.4106,0.1163,41275.3442,Bloomfield,East Orange,Bloomfield
+13,a,375,0.1709,43171.7082,0.1069,38293.4752,Bloomfield,East Orange,Bloomfield
+13,b,0,0.2365,73095.0249,0.2374,70910.9367,Bloomfield,East Orange,East Orange
+13,b,25,0.2617,67105.1302,0.261,65195.6878,Bloomfield,East Orange,East Orange
+13,b,50,0.2806,68046.7731,0.2817,66071.9388,Bloomfield,East Orange,East Orange
+13,b,75,0.2715,65601.1174,0.2663,63796.302,Bloomfield,East Orange,East Orange
+13,b,100,0.3199,66673.5439,0.3034,64790.2583,Bloomfield,East Orange,East Orange
+13,b,125,0.3667,64450.2206,0.3499,61402.9598,Bloomfield,East Orange,East Orange
+13,b,150,0.3147,65195.6878,0.3177,62893.8942,Bloomfield,East Orange,East Orange
+13,b,175,0.3066,63129.3049,0.3048,61533.7435,Bloomfield,East Orange,East Orange
+13,b,200,0.2857,63953.2424,0.2769,62305.3675,Bloomfield,East Orange,East Orange
+13,b,225,0.3175,61703.7623,0.3191,60199.7495,Bloomfield,East Orange,East Orange
+13,b,250,0.2977,62606.17,0.2973,60971.3735,Bloomfield,East Orange,East Orange
+13,b,275,0.3117,60343.6116,0.3081,58669.5799,Bloomfield,East Orange,East Orange
+13,b,300,0.3443,58656.5015,0.3422,58290.3071,Bloomfield,East Orange,East Orange
+13,b,325,0.36,60565.9439,0.3594,60513.6304,Bloomfield,East Orange,East Orange
+13,b,350,0.3686,58551.8745,0.358,57178.6454,Bloomfield,East Orange,East Orange
+13,b,375,0.3323,59310.4201,0.3378,56053.9053,Bloomfield,East Orange,East Orange
+14,a,0,0.473,64097.1045,0.4837,60840.5897,Bloomfield,Montclair,Bloomfield
+14,a,25,0.3782,58368.7773,0.3847,50377.8916,Bloomfield,Montclair,Bloomfield
+14,a,50,0.369,60068.9657,0.3812,48376.9006,Bloomfield,Montclair,Bloomfield
+14,a,75,0.3768,56197.7674,0.4223,41811.5575,Bloomfield,Montclair,Bloomfield
+14,a,100,0.3595,57479.4479,0.3796,40582.1904,Bloomfield,Montclair,Bloomfield
+14,a,125,0.3086,53699.7982,0.3115,37116.4217,Bloomfield,Montclair,Bloomfield
+14,a,150,0.2814,54196.7764,0.2726,34396.1202,Bloomfield,Montclair,Bloomfield
+14,a,175,0.3924,51528.7884,0.4327,31858.9159,Bloomfield,Montclair,Bloomfield
+14,a,200,0.293,52313.4907,0.3227,33310.6152,Bloomfield,Montclair,Bloomfield
+14,a,225,0.2333,50626.3807,0.2509,33886.0636,Bloomfield,Montclair,Bloomfield
+14,a,250,0.244,50116.3241,0.2127,35298.5279,Bloomfield,Montclair,Bloomfield
+14,a,275,0.1851,49253.1515,0.1398,36567.13,Bloomfield,Montclair,Bloomfield
+14,a,300,0.2362,47958.3926,0.1758,37338.754,Bloomfield,Montclair,Bloomfield
+14,a,325,0.1909,49527.7974,0.1419,39732.0962,Bloomfield,Montclair,Bloomfield
+14,a,350,0.2273,46768.2607,0.1756,36802.5407,Bloomfield,Montclair,Bloomfield
+14,a,375,0.227,47709.9036,0.1556,36894.0893,Bloomfield,Montclair,Bloomfield
+14,b,0,0.6041,64881.8069,0.6081,61769.1542,Bloomfield,Montclair,Montclair
+14,b,25,0.5819,60029.7306,0.561,55439.2218,Bloomfield,Montclair,Montclair
+14,b,50,0.5297,62959.2861,0.5168,56537.8051,Bloomfield,Montclair,Montclair
+14,b,75,0.5116,60382.8467,0.5361,54157.5413,Bloomfield,Montclair,Montclair
+14,b,100,0.4453,63286.2454,0.4616,57178.6454,Bloomfield,Montclair,Montclair
+14,b,125,0.4234,60670.5709,0.4369,54301.4034,Bloomfield,Montclair,Montclair
+14,b,150,0.4103,62736.9538,0.3959,56027.7486,Bloomfield,Montclair,Montclair
+14,b,175,0.4818,60853.6681,0.4658,55007.6355,Bloomfield,Montclair,Montclair
+14,b,200,0.3908,61376.803,0.3685,55583.0839,Bloomfield,Montclair,Montclair
+14,b,225,0.4739,60552.8655,0.4487,53398.9957,Bloomfield,Montclair,Montclair
+14,b,250,0.4619,61978.4081,0.4246,53843.6603,Bloomfield,Montclair,Montclair
+14,b,275,0.484,62344.6026,0.4561,51293.3777,Bloomfield,Montclair,Montclair
+14,b,300,0.4653,61612.2137,0.4534,51057.967,Bloomfield,Montclair,Montclair
+14,b,325,0.4613,64607.1611,0.4431,56877.8428,Bloomfield,Montclair,Montclair
+14,b,350,0.4894,61939.173,0.4576,55726.946,Bloomfield,Montclair,Montclair
+14,b,375,0.4771,64031.7127,0.4528,61180.6274,Bloomfield,Montclair,Montclair
+15,a,0,0.3518,113389.4912,0.3518,113389.4912,Bloomfield,Nutley,Bloomfield
+15,a,25,0.3026,107124.9507,0.3026,107124.9507,Bloomfield,Nutley,Bloomfield
+15,a,50,0.2247,109949.8792,0.2239,109413.6659,Bloomfield,Nutley,Bloomfield
+15,a,75,0.2215,107281.8911,0.2228,105594.781,Bloomfield,Nutley,Bloomfield
+15,a,100,0.2327,110198.3682,0.2388,102364.423,Bloomfield,Nutley,Bloomfield
+15,a,125,0.2248,108262.7691,0.2257,98571.6949,Bloomfield,Nutley,Bloomfield
+15,a,150,0.241,110708.4248,0.2485,101370.4667,Bloomfield,Nutley,Bloomfield
+15,a,175,0.2443,108838.2175,0.2337,100468.059,Bloomfield,Nutley,Bloomfield
+15,a,200,0.2238,110616.8762,0.2256,102455.9716,Bloomfield,Nutley,Bloomfield
+15,a,225,0.215,111623.9109,0.2151,104626.9815,Bloomfield,Nutley,Bloomfield
+15,a,250,0.2164,111140.0111,0.2145,103999.2196,Bloomfield,Nutley,Bloomfield
+15,a,275,0.2042,111715.4595,0.2055,104679.295,Bloomfield,Nutley,Bloomfield
+15,a,300,0.2282,111480.0488,0.2249,105908.662,Bloomfield,Nutley,Bloomfield
+15,a,325,0.2292,114501.1528,0.2099,109178.2552,Bloomfield,Nutley,Bloomfield
+15,a,350,0.2657,112827.1211,0.2553,106654.1292,Bloomfield,Nutley,Bloomfield
+15,a,375,0.2917,114828.1122,0.2942,107726.5558,Bloomfield,Nutley,Bloomfield
+15,b,0,0.273,112016.262,0.273,112016.262,Bloomfield,Nutley,Nutley
+15,b,25,0.2286,103515.3198,0.2286,103515.3198,Bloomfield,Nutley,Nutley
+15,b,50,0.2121,104025.3763,0.2121,104025.3763,Bloomfield,Nutley,Nutley
+15,b,75,0.2724,99330.2405,0.2724,99330.2405,Bloomfield,Nutley,Nutley
+15,b,100,0.2383,99840.2971,0.2383,99840.2971,Bloomfield,Nutley,Nutley
+15,b,125,0.2208,95877.5501,0.2208,95877.5501,Bloomfield,Nutley,Nutley
+15,b,150,0.2235,95890.6285,0.2235,95890.6285,Bloomfield,Nutley,Nutley
+15,b,175,0.2172,92202.5274,0.2172,92202.5274,Bloomfield,Nutley,Nutley
+15,b,200,0.2135,91130.1009,0.2135,91130.1009,Bloomfield,Nutley,Nutley
+15,b,225,0.1871,90162.3013,0.1871,90162.3013,Bloomfield,Nutley,Nutley
+15,b,250,0.2308,87324.2944,0.2308,87324.2944,Bloomfield,Nutley,Nutley
+15,b,275,0.215,85781.0464,0.2139,85663.3411,Bloomfield,Nutley,Nutley
+15,b,300,0.2158,83505.4096,0.2153,81805.2211,Bloomfield,Nutley,Nutley
+15,b,325,0.1907,83753.8987,0.1958,80693.5595,Bloomfield,Nutley,Nutley
+15,b,350,0.222,80288.1299,0.2158,72611.1251,Bloomfield,Nutley,Nutley
+15,b,375,0.225,79359.5654,0.232,69956.2155,Bloomfield,Nutley,Nutley
+16,a,0,0.0582,20441.4965,0.0582,20441.4965,Bloomfield,Newark,Bloomfield
+16,a,25,0.1129,17498.8627,0.1129,17498.8627,Bloomfield,Newark,Bloomfield
+16,a,50,0.1285,16177.947,0.1285,16177.947,Bloomfield,Newark,Bloomfield
+16,a,75,0.0724,14634.699,0.0724,14634.699,Bloomfield,Newark,Bloomfield
+16,a,100,0.1365,13509.959,0.1365,13509.959,Bloomfield,Newark,Bloomfield
+16,a,125,0.1568,12097.4947,0.1568,12097.4947,Bloomfield,Newark,Bloomfield
+16,a,150,0.1729,10894.2844,0.1729,10894.2844,Bloomfield,Newark,Bloomfield
+16,a,175,0.098,9207.1744,0.098,9207.1744,Bloomfield,Newark,Bloomfield
+16,a,200,0.127,8344.0018,0.127,8344.0018,Bloomfield,Newark,Bloomfield
+16,a,225,0.0654,6996.9294,0.0654,6996.9294,Bloomfield,Newark,Bloomfield
+16,a,250,0.014,5623.7003,0.014,5623.7003,Bloomfield,Newark,Bloomfield
+16,a,275,0.0299,4368.1765,0.0299,4368.1765,Bloomfield,Newark,Bloomfield
+16,a,300,0.0598,3060.3392,0.0598,3060.3392,Bloomfield,Newark,Bloomfield
+16,a,325,0.1343,1752.5019,0.1343,1752.5019,Bloomfield,Newark,Bloomfield
+16,a,350,0.0,510.0565,0.0,510.0565,Bloomfield,Newark,Bloomfield
+16,b,0,0.0715,21226.1989,0.0715,21226.1989,Bloomfield,Newark,Newark
+16,b,25,0.068,19617.559,0.068,19617.559,Bloomfield,Newark,Newark
+16,b,50,0.0609,19329.8348,0.0609,19329.8348,Bloomfield,Newark,Newark
+16,b,75,0.197,18924.4053,0.197,18924.4053,Bloomfield,Newark,Newark
+16,b,100,0.0687,19042.1106,0.0687,19042.1106,Bloomfield,Newark,Newark
+16,b,125,0.0909,18845.935,0.0909,18845.935,Bloomfield,Newark,Newark
+16,b,150,0.1834,18963.6404,0.1834,18963.6404,Bloomfield,Newark,Newark
+16,b,175,0.0825,18231.2515,0.0825,18231.2515,Bloomfield,Newark,Newark
+16,b,200,0.0481,18780.5432,0.0481,18780.5432,Bloomfield,Newark,Newark
+16,b,225,0.1585,18649.7594,0.1585,18649.7594,Bloomfield,Newark,Newark
+16,b,250,0.1521,18231.2515,0.1521,18231.2515,Bloomfield,Newark,Newark
+16,b,275,0.0559,18021.9976,0.0559,18021.9976,Bloomfield,Newark,Newark
+16,b,300,0.109,17878.1355,0.109,17878.1355,Bloomfield,Newark,Newark
+16,b,325,0.0311,17642.7248,0.0311,17642.7248,Bloomfield,Newark,Newark
+16,b,350,0.0076,17132.6682,0.0076,17132.6682,Bloomfield,Newark,Newark
+16,b,375,0.0158,17433.4708,0.0158,17433.4708,Bloomfield,Newark,Newark
+17,a,0,0.642,78980.2926,0.5941,61926.0947,Caldwell,Essex Fells,Caldwell
+17,a,25,0.4384,73003.4763,0.4095,57544.8398,Caldwell,Essex Fells,Caldwell
+17,a,50,0.486,72231.8523,0.4181,56773.2158,Caldwell,Essex Fells,Caldwell
+17,a,75,0.4509,66189.6442,0.3906,57453.2912,Caldwell,Essex Fells,Caldwell
+17,a,100,0.4872,63351.6373,0.4501,58839.5987,Caldwell,Essex Fells,Caldwell
+17,a,125,0.4459,62096.1135,0.4136,57518.6831,Caldwell,Essex Fells,Caldwell
+17,a,150,0.4561,61023.6869,0.4279,56603.197,Caldwell,Essex Fells,Caldwell
+17,a,175,0.4222,58447.2475,0.3917,54183.698,Caldwell,Essex Fells,Caldwell
+17,a,200,0.3941,57244.0372,0.3778,52902.0175,Caldwell,Essex Fells,Caldwell
+17,a,225,0.3847,56393.943,0.3642,50626.3807,Caldwell,Essex Fells,Caldwell
+17,a,250,0.428,54458.3439,0.4056,49527.7974,Caldwell,Essex Fells,Caldwell
+17,a,275,0.3757,52221.9421,0.3583,50116.3241,Caldwell,Essex Fells,Caldwell
+17,a,300,0.3844,49475.4839,0.3683,48076.098,Caldwell,Essex Fells,Caldwell
+17,a,325,0.3327,45761.226,0.3152,44361.8401,Caldwell,Essex Fells,Caldwell
+17,a,350,0.3784,43237.1001,0.3629,42164.6735,Caldwell,Essex Fells,Caldwell
+17,a,375,0.425,41301.5009,0.425,41301.5009,Caldwell,Essex Fells,Caldwell
+17,b,0,0.7081,79163.3899,0.6454,62187.6621,Caldwell,Essex Fells,Essex Fells
+17,b,25,0.6454,76560.7937,0.6209,61572.9786,Caldwell,Essex Fells,Essex Fells
+17,b,50,0.6341,77672.4554,0.6096,65692.666,Caldwell,Essex Fells,Essex Fells
+17,b,75,0.6597,74991.389,0.6503,68020.6163,Caldwell,Essex Fells,Essex Fells
+17,b,100,0.7054,73971.2759,0.6908,70165.4694,Caldwell,Essex Fells,Essex Fells
+17,b,125,0.5873,73526.6112,0.5763,71460.2283,Caldwell,Essex Fells,Essex Fells
+17,b,150,0.6107,72598.0468,0.6053,71564.8553,Caldwell,Essex Fells,Essex Fells
+17,b,175,0.5656,65535.7255,0.5656,65457.2553,Caldwell,Essex Fells,Essex Fells
+17,b,200,0.6444,54876.8518,0.6444,54876.8518,Caldwell,Essex Fells,Essex Fells
+17,b,225,0.5994,48442.2924,0.5994,48442.2924,Caldwell,Essex Fells,Essex Fells
+17,b,250,0.546,43524.8243,0.5369,42478.5545,Caldwell,Essex Fells,Essex Fells
+17,b,275,0.5259,41955.4196,0.5056,38515.8076,Caldwell,Essex Fells,Essex Fells
+17,b,300,0.5799,41066.0902,0.577,36671.757,Caldwell,Essex Fells,Essex Fells
+17,b,325,0.4592,39300.5099,0.4477,35023.882,Caldwell,Essex Fells,Essex Fells
+17,b,350,0.5188,38594.2778,0.5192,33729.1232,Caldwell,Essex Fells,Essex Fells
+17,b,375,0.5462,37901.124,0.5231,33127.518,Caldwell,Essex Fells,Essex Fells
+18,a,0,0.5106,17851.9787,0.5345,17054.198,Caldwell,North Caldwell,Caldwell
+18,a,25,0.5004,15759.4391,0.5004,15759.4391,Caldwell,North Caldwell,Caldwell
+18,a,50,0.4206,14242.3479,0.4206,14242.3479,Caldwell,North Caldwell,Caldwell
+18,a,75,0.3937,12123.6515,0.3937,12123.6515,Caldwell,North Caldwell,Caldwell
+18,a,100,0.5239,10658.8737,0.5239,10658.8737,Caldwell,North Caldwell,Caldwell
+18,a,125,0.4095,8814.8232,0.4095,8814.8232,Caldwell,North Caldwell,Caldwell
+18,a,150,0.3167,7598.5345,0.3167,7598.5345,Caldwell,North Caldwell,Caldwell
+18,a,175,0.2276,6264.5405,0.2276,6264.5405,Caldwell,North Caldwell,Caldwell
+18,a,200,0.2788,5113.6437,0.2788,5113.6437,Caldwell,North Caldwell,Caldwell
+18,a,225,0.3215,4067.3739,0.3215,4067.3739,Caldwell,North Caldwell,Caldwell
+18,a,250,0.5297,3086.496,0.5297,3086.496,Caldwell,North Caldwell,Caldwell
+18,a,275,0.3392,2236.4017,0.3392,2236.4017,Caldwell,North Caldwell,Caldwell
+18,a,300,0.2719,1490.9345,0.2719,1490.9345,Caldwell,North Caldwell,Caldwell
+18,a,325,0.2344,837.0159,0.2344,837.0159,Caldwell,North Caldwell,Caldwell
+18,a,350,0.3125,209.254,0.3125,209.254,Caldwell,North Caldwell,Caldwell
+18,b,0,0.3149,18728.2297,0.3449,16988.8061,Caldwell,North Caldwell,North Caldwell
+18,b,25,0.2814,17472.7059,0.3084,15733.2823,Caldwell,North Caldwell,North Caldwell
+18,b,50,0.2852,16648.7684,0.3094,14961.6584,Caldwell,North Caldwell,North Caldwell
+18,b,75,0.2582,13876.1534,0.2886,12280.592,Caldwell,North Caldwell,North Caldwell
+18,b,100,0.3097,12921.4322,0.3246,12005.9461,Caldwell,North Caldwell,North Caldwell
+18,b,125,0.2892,11849.0057,0.2892,11849.0057,Caldwell,North Caldwell,North Caldwell
+18,b,150,0.3004,10580.4035,0.3004,10580.4035,Caldwell,North Caldwell,North Caldwell
+18,b,175,0.2238,8474.7855,0.2238,8474.7855,Caldwell,North Caldwell,North Caldwell
+18,b,200,0.2053,6879.224,0.2053,6879.224,Caldwell,North Caldwell,North Caldwell
+18,b,225,0.221,4734.3709,0.221,4734.3709,Caldwell,North Caldwell,North Caldwell
+18,b,250,0.2958,928.5645,0.2958,928.5645,Caldwell,North Caldwell,North Caldwell
+19,a,0,0.477,133020.1286,0.4763,131882.3101,Caldwell,West Caldwell,Caldwell
+19,a,25,0.3978,124244.5405,0.3975,120556.4394,Caldwell,West Caldwell,Caldwell
+19,a,50,0.4199,121354.2201,0.4074,116528.3006,Caldwell,West Caldwell,Caldwell
+19,a,75,0.3699,115220.4633,0.3663,110930.7571,Caldwell,West Caldwell,Caldwell
+19,a,100,0.4528,108929.7661,0.4634,104613.9031,Caldwell,West Caldwell,Caldwell
+19,a,125,0.4205,98506.3031,0.4246,93327.2675,Caldwell,West Caldwell,Caldwell
+19,a,150,0.3822,92424.8598,0.3898,86121.0841,Caldwell,West Caldwell,Caldwell
+19,a,175,0.3821,82393.7479,0.3945,75789.1697,Caldwell,West Caldwell,Caldwell
+19,a,200,0.4053,78221.747,0.4224,70871.7016,Caldwell,West Caldwell,Caldwell
+19,a,225,0.4137,75396.8185,0.4246,67235.914,Caldwell,West Caldwell,Caldwell
+19,a,250,0.3777,71499.4635,0.3682,63822.4587,Caldwell,West Caldwell,Caldwell
+19,a,275,0.35,68007.538,0.3356,62854.6591,Caldwell,West Caldwell,Caldwell
+19,a,300,0.3049,63914.0073,0.2933,61232.9409,Caldwell,West Caldwell,Caldwell
+19,a,325,0.3459,59480.439,0.3467,58813.442,Caldwell,West Caldwell,Caldwell
+19,a,350,0.4099,56289.316,0.4099,56289.316,Caldwell,West Caldwell,Caldwell
+19,a,375,0.3758,53425.1524,0.3758,53425.1524,Caldwell,West Caldwell,Caldwell
+19,b,0,0.3919,132993.9718,0.3919,132993.9718,Caldwell,West Caldwell,West Caldwell
+19,b,25,0.3082,116737.5546,0.3082,116737.5546,Caldwell,West Caldwell,West Caldwell
+19,b,50,0.3379,111009.2273,0.3379,111009.2273,Caldwell,West Caldwell,West Caldwell
+19,b,75,0.3366,107438.8316,0.3366,107438.8316,Caldwell,West Caldwell,West Caldwell
+19,b,100,0.3681,107072.6372,0.3681,107072.6372,Caldwell,West Caldwell,West Caldwell
+19,b,125,0.3401,105359.3703,0.3401,105359.3703,Caldwell,West Caldwell,West Caldwell
+19,b,150,0.3677,104326.1789,0.3682,104182.3168,Caldwell,West Caldwell,West Caldwell
+19,b,175,0.3913,100899.6453,0.3964,99016.3596,Caldwell,West Caldwell,West Caldwell
+19,b,200,0.3884,100703.4697,0.3949,98087.7951,Caldwell,West Caldwell,West Caldwell
+19,b,225,0.389,100860.4101,0.3972,97630.0521,Caldwell,West Caldwell,West Caldwell
+19,b,250,0.2993,99905.6889,0.3107,95223.6315,Caldwell,West Caldwell,West Caldwell
+19,b,275,0.3101,99735.6701,0.3345,91679.3925,Caldwell,West Caldwell,West Caldwell
+19,b,300,0.3356,99578.7296,0.3666,90894.6902,Caldwell,West Caldwell,West Caldwell
+19,b,325,0.3847,100494.2157,0.4209,90306.1634,Caldwell,West Caldwell,West Caldwell
+19,b,350,0.3245,99500.2594,0.342,87023.4918,Caldwell,West Caldwell,West Caldwell
+19,b,375,0.3078,92464.0949,0.3048,78993.371,Caldwell,West Caldwell,West Caldwell
+20,a,0,0.5439,115272.7768,0.5031,97669.2872,Cedar Grove,Verona,Cedar Grove
+20,a,25,0.4637,107464.9883,0.4102,94778.9668,Cedar Grove,Verona,Cedar Grove
+20,a,50,0.4782,107098.7939,0.4269,94962.0641,Cedar Grove,Verona,Cedar Grove
+20,a,75,0.5261,103463.0063,0.4862,92137.1356,Cedar Grove,Verona,Cedar Grove
+20,a,100,0.5365,103410.6928,0.5067,92634.1137,Cedar Grove,Verona,Cedar Grove
+20,a,125,0.4606,99722.5917,0.4224,89874.5771,Cedar Grove,Verona,Cedar Grove
+20,a,150,0.4388,98650.1652,0.4075,89900.7338,Cedar Grove,Verona,Cedar Grove
+20,a,175,0.4674,93955.0294,0.4368,86565.7488,Cedar Grove,Verona,Cedar Grove
+20,a,200,0.4524,94739.7317,0.4236,88396.721,Cedar Grove,Verona,Cedar Grove
+20,a,225,0.3742,93131.0919,0.3545,86840.3946,Cedar Grove,Verona,Cedar Grove
+20,a,250,0.2962,90816.2199,0.2708,85244.8332,Cedar Grove,Verona,Cedar Grove
+20,a,275,0.318,88671.3668,0.2929,83936.9959,Cedar Grove,Verona,Cedar Grove
+20,a,300,0.3246,86788.0811,0.3096,83008.4314,Cedar Grove,Verona,Cedar Grove
+20,a,325,0.2729,85270.9899,0.2729,81334.3997,Cedar Grove,Verona,Cedar Grove
+20,a,350,0.2486,82014.4751,0.2626,76796.2044,Cedar Grove,Verona,Cedar Grove
+20,a,375,0.2189,80968.2053,0.2368,73827.4138,Cedar Grove,Verona,Cedar Grove
+20,b,0,0.4216,115652.0496,0.3668,93850.4024,Cedar Grove,Verona,Verona
+20,b,25,0.2724,107543.4586,0.2054,87821.2726,Cedar Grove,Verona,Verona
+20,b,50,0.2563,106954.9318,0.2014,88069.7617,Cedar Grove,Verona,Verona
+20,b,75,0.3451,102168.2474,0.2846,90214.6148,Cedar Grove,Verona,Verona
+20,b,100,0.4051,100494.2157,0.3515,90894.6902,Cedar Grove,Verona,Verona
+20,b,125,0.3485,97734.6791,0.3047,88815.2289,Cedar Grove,Verona,Verona
+20,b,150,0.3988,98192.4221,0.3671,89809.1852,Cedar Grove,Verona,Verona
+20,b,175,0.3941,93889.6375,0.3701,86251.8679,Cedar Grove,Verona,Verona
+20,b,200,0.4945,94687.4182,0.4733,87376.6079,Cedar Grove,Verona,Verona
+20,b,225,0.3965,93549.5998,0.3684,86722.6893,Cedar Grove,Verona,Verona
+20,b,250,0.3505,86761.9244,0.323,80536.619,Cedar Grove,Verona,Verona
+20,b,275,0.3301,81530.5753,0.2997,75449.132,Cedar Grove,Verona,Verona
+20,b,300,0.3671,79490.3492,0.3184,73238.887,Cedar Grove,Verona,Verona
+20,b,325,0.4006,77607.0635,0.3637,73042.7114,Cedar Grove,Verona,Verona
+20,b,350,0.3757,74664.4297,0.3569,72480.3414,Cedar Grove,Verona,Verona
+20,b,375,0.347,73618.1598,0.3341,72192.6172,Cedar Grove,Verona,Verona
+21,a,0,0.7134,91090.8657,0.5225,47762.217,Cedar Grove,Montclair,Cedar Grove
+21,a,25,0.7241,87075.8053,0.5788,45578.1288,Cedar Grove,Montclair,Cedar Grove
+21,a,50,0.7062,87795.1158,0.5477,46349.7528,Cedar Grove,Montclair,Cedar Grove
+21,a,75,0.6945,84930.9522,0.5199,45107.3074,Cedar Grove,Montclair,Cedar Grove
+21,a,100,0.6935,85048.6576,0.5157,45264.2479,Cedar Grove,Montclair,Cedar Grove
+21,a,125,0.6911,83374.6259,0.4938,46402.0663,Cedar Grove,Montclair,Cedar Grove
+21,a,150,0.6728,83897.7608,0.4426,48102.2547,Cedar Grove,Montclair,Cedar Grove
+21,a,175,0.65,81269.0079,0.4214,47984.5494,Cedar Grove,Montclair,Cedar Grove
+21,a,200,0.5742,81491.3402,0.299,48730.0166,Cedar Grove,Montclair,Cedar Grove
+21,a,225,0.6057,80758.9513,0.3482,48716.9382,Cedar Grove,Montclair,Cedar Grove
+21,a,250,0.6838,80157.3462,0.4897,48743.095,Cedar Grove,Montclair,Cedar Grove
+21,a,275,0.7811,78679.4901,0.6441,48063.0196,Cedar Grove,Montclair,Cedar Grove
+21,a,300,0.726,78130.1984,0.5606,47984.5494,Cedar Grove,Montclair,Cedar Grove
+21,a,325,0.7022,78221.747,0.5333,49540.8757,Cedar Grove,Montclair,Cedar Grove
+21,a,350,0.7166,74978.3106,0.5787,49357.7785,Cedar Grove,Montclair,Cedar Grove
+21,a,375,0.6968,68059.8514,0.5623,46885.9661,Cedar Grove,Montclair,Cedar Grove
+21,b,0,0.7255,91365.5116,0.583,50678.6941,Cedar Grove,Montclair,Montclair
+21,b,25,0.8031,86748.846,0.7548,56799.3726,Cedar Grove,Montclair,Montclair
+21,b,50,0.6784,87468.1565,0.6169,72205.6956,Cedar Grove,Montclair,Montclair
+21,b,75,0.6449,84590.9145,0.5827,70518.5855,Cedar Grove,Montclair,Montclair
+21,b,100,0.6038,84970.1873,0.5496,71813.3444,Cedar Grove,Montclair,Montclair
+21,b,125,0.5894,83296.1556,0.5603,70636.2909,Cedar Grove,Montclair,Montclair
+21,b,150,0.4828,83727.7419,0.4628,71577.9337,Cedar Grove,Montclair,Montclair
+21,b,175,0.4046,81321.3213,0.403,70034.6857,Cedar Grove,Montclair,Montclair
+21,b,200,0.3436,81713.6725,0.3337,72781.144,Cedar Grove,Montclair,Montclair
+21,b,225,0.383,81138.2241,0.3712,75645.3076,Cedar Grove,Montclair,Montclair
+21,b,250,0.4229,81020.5188,0.4283,76220.756,Cedar Grove,Montclair,Montclair
+21,b,275,0.4251,79738.8383,0.4381,73435.0626,Cedar Grove,Montclair,Montclair
+21,b,300,0.3619,82537.61,0.3756,75802.2481,Cedar Grove,Montclair,Montclair
+21,b,325,0.332,83793.1338,0.3245,78156.3552,Cedar Grove,Montclair,Montclair
+21,b,350,0.3908,82799.1775,0.3883,81282.0862,Cedar Grove,Montclair,Montclair
+21,b,375,0.3829,84368.5822,0.3829,83348.4691,Cedar Grove,Montclair,Montclair
+22,a,0,0.6973,112722.4942,0.6309,90489.2606,Cedar Grove,North Caldwell,Cedar Grove
+22,a,25,0.6692,107883.4963,0.5748,83440.0177,Cedar Grove,North Caldwell,Cedar Grove
+22,a,50,0.6329,107988.1233,0.5324,84277.0336,Cedar Grove,North Caldwell,Cedar Grove
+22,a,75,0.6182,104260.787,0.5177,82079.867,Cedar Grove,North Caldwell,Cedar Grove
+22,a,100,0.594,105110.8813,0.4893,83557.7231,Cedar Grove,North Caldwell,Cedar Grove
+22,a,125,0.5245,102403.6581,0.4053,81857.5346,Cedar Grove,North Caldwell,Cedar Grove
+22,a,150,0.5144,102102.8555,0.397,82184.4939,Cedar Grove,North Caldwell,Cedar Grove
+22,a,175,0.5776,99395.6324,0.4838,80615.0892,Cedar Grove,North Caldwell,Cedar Grove
+22,a,200,0.5667,100232.6482,0.4887,81831.3779,Cedar Grove,North Caldwell,Cedar Grove
+22,a,225,0.5482,98192.4221,0.4613,80602.0109,Cedar Grove,North Caldwell,Cedar Grove
+22,a,250,0.4572,96662.2525,0.3476,79908.8571,Cedar Grove,North Caldwell,Cedar Grove
+22,a,275,0.4756,96387.6067,0.372,80366.6001,Cedar Grove,North Caldwell,Cedar Grove
+22,a,300,0.5297,95445.9638,0.4407,80157.3462,Cedar Grove,North Caldwell,Cedar Grove
+22,a,325,0.5408,95380.572,0.4733,80628.1676,Cedar Grove,North Caldwell,Cedar Grove
+22,a,350,0.5407,92764.8974,0.5022,81465.1834,Cedar Grove,North Caldwell,Cedar Grove
+22,a,375,0.4881,93575.7566,0.5127,81373.6348,Cedar Grove,North Caldwell,Cedar Grove
+22,b,0,0.6556,112944.8265,0.6485,110146.0547,Cedar Grove,North Caldwell,North Caldwell
+22,b,25,0.4881,108498.1798,0.4773,106144.0727,Cedar Grove,North Caldwell,North Caldwell
+22,b,50,0.4506,108171.2205,0.4394,105882.5052,Cedar Grove,North Caldwell,North Caldwell
+22,b,75,0.4171,103005.2633,0.4043,100795.0183,Cedar Grove,North Caldwell,North Caldwell
+22,b,100,0.4973,103829.2007,0.4866,101671.2692,Cedar Grove,North Caldwell,North Caldwell
+22,b,125,0.5094,104705.4517,0.5044,103096.8119,Cedar Grove,North Caldwell,North Caldwell
+22,b,150,0.4397,105019.3327,0.4398,104967.0192,Cedar Grove,North Caldwell,North Caldwell
+22,b,175,0.4276,102639.0688,0.4276,102639.0688,Cedar Grove,North Caldwell,North Caldwell
+22,b,200,0.4659,104286.9438,0.4659,104286.9438,Cedar Grove,North Caldwell,North Caldwell
+22,b,225,0.4581,103070.6551,0.4581,103070.6551,Cedar Grove,North Caldwell,North Caldwell
+22,b,250,0.4166,102142.0907,0.4166,102142.0907,Cedar Grove,North Caldwell,North Caldwell
+22,b,275,0.4238,102508.2851,0.4238,102508.2851,Cedar Grove,North Caldwell,North Caldwell
+22,b,300,0.5086,102155.169,0.5086,102155.169,Cedar Grove,North Caldwell,North Caldwell
+22,b,325,0.4672,102612.9121,0.4672,102612.9121,Cedar Grove,North Caldwell,North Caldwell
+22,b,350,0.418,96714.566,0.418,96714.566,Cedar Grove,North Caldwell,North Caldwell
+22,b,375,0.3919,94831.2803,0.3919,94831.2803,Cedar Grove,North Caldwell,North Caldwell
+23,a,0,0.2324,121550.3957,0.2195,117443.7867,City of Orange,East Orange,City of Orange
+23,a,25,0.1935,117142.9841,0.1712,111401.5785,City of Orange,East Orange,City of Orange
+23,a,50,0.2417,116005.1657,0.218,102220.5609,City of Orange,East Orange,City of Orange
+23,a,75,0.222,112500.1618,0.1935,86121.0841,City of Orange,East Orange,City of Orange
+23,a,100,0.2223,110721.5031,0.1984,79019.5278,City of Orange,East Orange,City of Orange
+23,a,125,0.1924,109845.2522,0.1722,77541.6716,City of Orange,East Orange,City of Orange
+23,a,150,0.1849,107464.9883,0.1718,76874.6746,City of Orange,East Orange,City of Orange
+23,a,175,0.2006,102351.3446,0.1566,74978.3106,City of Orange,East Orange,City of Orange
+23,a,200,0.2196,100821.175,0.1698,75723.7778,City of Orange,East Orange,City of Orange
+23,a,225,0.2524,98924.811,0.2323,77960.1796,City of Orange,East Orange,City of Orange
+23,a,250,0.2091,95249.7883,0.1769,77463.2014,City of Orange,East Orange,City of Orange
+23,a,275,0.2235,91993.2735,0.1976,77162.3988,City of Orange,East Orange,City of Orange
+23,a,300,0.2108,88605.9749,0.1968,78810.2738,City of Orange,East Orange,City of Orange
+23,a,325,0.2249,86775.0028,0.2205,81857.5346,City of Orange,East Orange,City of Orange
+23,a,350,0.2407,83897.7608,0.2388,82524.5316,City of Orange,East Orange,City of Orange
+23,a,375,0.2196,81700.5942,0.2194,80772.0297,City of Orange,East Orange,City of Orange
+23,b,0,0.2019,122086.609,0.1982,119719.4235,City of Orange,East Orange,East Orange
+23,b,25,0.1802,117522.2569,0.1791,117064.5139,City of Orange,East Orange,East Orange
+23,b,50,0.1644,116319.0467,0.1644,116319.0467,City of Orange,East Orange,East Orange
+23,b,75,0.1735,112866.3563,0.1735,112866.3563,City of Orange,East Orange,East Orange
+23,b,100,0.1498,111388.5001,0.1498,111388.5001,City of Orange,East Orange,East Orange
+23,b,125,0.1529,111192.3246,0.1529,111100.7759,City of Orange,East Orange,East Orange
+23,b,150,0.1826,110093.7413,0.1773,108197.3772,City of Orange,East Orange,East Orange
+23,b,175,0.1626,106196.3862,0.1425,101958.9934,City of Orange,East Orange,East Orange
+23,b,200,0.1988,104313.1005,0.1889,99434.8675,City of Orange,East Orange,East Orange
+23,b,225,0.1913,102743.6958,0.1793,98205.5005,City of Orange,East Orange,East Orange
+23,b,250,0.1961,100049.551,0.1937,95066.691,City of Orange,East Orange,East Orange
+23,b,275,0.1748,98218.5789,0.1752,92660.2705,City of Orange,East Orange,East Orange
+23,b,300,0.2047,96662.2525,0.1997,89874.5771,City of Orange,East Orange,East Orange
+23,b,325,0.2144,95354.4152,0.206,87991.2914,City of Orange,East Orange,East Orange
+23,b,350,0.1619,93052.6216,0.1365,86513.4353,City of Orange,East Orange,East Orange
+23,b,375,0.1675,92032.5086,0.165,91718.6276,City of Orange,East Orange,East Orange
+24,a,0,0.5477,5754.484,0.2961,2341.0287,City of Orange,Montclair,City of Orange
+24,a,25,0.6686,4616.6656,0.2677,1660.9533,City of Orange,Montclair,City of Orange
+24,a,50,0.4572,3518.0823,0.2017,1556.3263,City of Orange,Montclair,City of Orange
+24,a,75,0.3743,2445.6557,0.1786,1830.9722,City of Orange,Montclair,City of Orange
+24,a,100,0.33,1307.8373,0.33,1307.8373,City of Orange,Montclair,City of Orange
+24,a,125,0.8889,470.8214,0.8889,470.8214,City of Orange,Montclair,City of Orange
+24,b,0,0.4316,5636.7786,0.1096,1909.4424,City of Orange,Montclair,Montclair
+24,b,25,0.3343,4616.6656,0.189,1660.9533,City of Orange,Montclair,Montclair
+24,b,50,0.3201,3635.7876,0.2797,1543.248,City of Orange,Montclair,Montclair
+24,b,75,0.2892,2667.988,0.0769,1360.1508,City of Orange,Montclair,Montclair
+24,b,100,0.3583,1569.4047,0.1429,1007.0347,City of Orange,Montclair,Montclair
+24,b,125,0.1562,837.0159,0.1,784.7024,City of Orange,Montclair,Montclair
+24,b,150,0.0,65.3919,0.0,65.3919,City of Orange,Montclair,Montclair
+25,a,0,0.4273,45264.2479,0.4273,45264.2479,City of Orange,South Orange,City of Orange
+25,a,25,0.3791,40294.4662,0.3791,40294.4662,City of Orange,South Orange,City of Orange
+25,a,50,0.3634,40412.1716,0.3634,40412.1716,City of Orange,South Orange,City of Orange
+25,a,75,0.3817,37377.9891,0.3817,37377.9891,City of Orange,South Orange,City of Orange
+25,a,100,0.4359,37561.0863,0.4359,37561.0863,City of Orange,South Orange,City of Orange
+25,a,125,0.5094,34762.3146,0.5094,34762.3146,City of Orange,South Orange,City of Orange
+25,a,150,0.3484,34762.3146,0.3484,34762.3146,City of Orange,South Orange,City of Orange
+25,a,175,0.3404,31623.5051,0.3404,31623.5051,City of Orange,South Orange,City of Orange
+25,a,200,0.3755,31309.6242,0.3755,31309.6242,City of Orange,South Orange,City of Orange
+25,a,225,0.4042,28863.9685,0.4042,28863.9685,City of Orange,South Orange,City of Orange
+25,a,250,0.4351,28432.3822,0.4351,28432.3822,City of Orange,South Orange,City of Orange
+25,a,275,0.3049,26078.2751,0.3049,26078.2751,City of Orange,South Orange,City of Orange
+25,a,300,0.3684,24848.9081,0.3684,24848.9081,City of Orange,South Orange,City of Orange
+25,a,325,0.4331,24548.1055,0.4331,24548.1055,City of Orange,South Orange,City of Orange
+25,a,350,0.5138,22246.3119,0.5138,22246.3119,City of Orange,South Orange,City of Orange
+25,a,375,0.3619,21827.804,0.3619,21827.804,City of Orange,South Orange,City of Orange
+25,b,0,0.435,45303.483,0.435,45303.483,City of Orange,South Orange,South Orange
+25,b,25,0.3813,41026.8551,0.3813,41026.8551,City of Orange,South Orange,South Orange
+25,b,50,0.4631,41824.6358,0.4631,41824.6358,City of Orange,South Orange,South Orange
+25,b,75,0.5031,39640.5476,0.5031,39640.5476,City of Orange,South Orange,South Orange
+25,b,100,0.4528,41301.5009,0.4528,41301.5009,City of Orange,South Orange,South Orange
+25,b,125,0.4652,39862.8799,0.4652,39862.8799,City of Orange,South Orange,South Orange
+25,b,150,0.4624,41693.8521,0.4624,41693.8521,City of Orange,South Orange,South Orange
+25,b,175,0.3954,40320.623,0.3954,40320.623,City of Orange,South Orange,South Orange
+25,b,200,0.4964,42099.2817,0.4964,42099.2817,City of Orange,South Orange,South Orange
+25,b,225,0.5328,41013.7767,0.5328,41013.7767,City of Orange,South Orange,South Orange
+25,b,250,0.4836,42347.7708,0.4836,42347.7708,City of Orange,South Orange,South Orange
+25,b,275,0.5304,40830.6795,0.5304,40830.6795,City of Orange,South Orange,South Orange
+25,b,300,0.4365,40032.8988,0.4365,40032.8988,City of Orange,South Orange,South Orange
+25,b,325,0.4675,41288.4226,0.4675,41288.4226,City of Orange,South Orange,South Orange
+25,b,350,0.5105,39065.0992,0.5105,39065.0992,City of Orange,South Orange,South Orange
+25,b,375,0.5109,40085.2123,0.5109,40085.2123,City of Orange,South Orange,South Orange
+26,a,0,0.1765,129907.4759,0.1527,111924.7134,City of Orange,West Orange,City of Orange
+26,a,25,0.1552,122086.609,0.1351,107098.7939,City of Orange,West Orange,City of Orange
+26,a,50,0.173,121511.1606,0.1594,108851.2958,City of Orange,West Orange,City of Orange
+26,a,75,0.2032,117025.2788,0.1859,108825.1391,City of Orange,West Orange,City of Orange
+26,a,100,0.1681,115612.8145,0.1596,111087.6976,City of Orange,West Orange,City of Orange
+26,a,125,0.1981,114553.4663,0.1705,101618.9558,City of Orange,West Orange,City of Orange
+26,a,150,0.1981,112094.7323,0.1742,98297.0491,City of Orange,West Orange,City of Orange
+26,a,175,0.1838,106824.1481,0.1653,92150.2139,City of Orange,West Orange,City of Orange
+26,a,200,0.19,103999.2196,0.1771,90881.6118,City of Orange,West Orange,City of Orange
+26,a,225,0.1608,100546.5292,0.1463,92097.9004,City of Orange,West Orange,City of Orange
+26,a,250,0.156,96936.8983,0.153,92516.4084,City of Orange,West Orange,City of Orange
+26,a,275,0.1661,92673.3488,0.1547,90698.5146,City of Orange,West Orange,City of Orange
+26,a,300,0.1524,88579.8182,0.1523,88514.4263,City of Orange,West Orange,City of Orange
+26,a,325,0.1142,86578.8272,0.1142,86578.8272,City of Orange,West Orange,City of Orange
+26,a,350,0.1554,82838.4126,0.1532,82276.0426,City of Orange,West Orange,City of Orange
+26,a,375,0.1455,80693.5595,0.1458,79908.8571,City of Orange,West Orange,City of Orange
+26,b,0,0.2342,129959.7894,0.2198,115442.7957,City of Orange,West Orange,West Orange
+26,b,25,0.1967,122923.6249,0.1813,110420.7006,City of Orange,West Orange,West Orange
+26,b,50,0.1617,122975.9383,0.1307,110342.2303,City of Orange,West Orange,West Orange
+26,b,75,0.1866,118882.4077,0.1599,106837.2265,City of Orange,West Orange,West Orange
+26,b,100,0.1956,118123.8621,0.184,106902.6183,City of Orange,West Orange,West Orange
+26,b,125,0.1981,117051.4355,0.1882,104927.784,City of Orange,West Orange,West Orange
+26,b,150,0.2176,116345.2034,0.2138,106758.7562,City of Orange,West Orange,West Orange
+26,b,175,0.2386,113297.9426,0.2311,109060.5498,City of Orange,West Orange,West Orange
+26,b,200,0.2129,112670.1807,0.206,111153.0894,City of Orange,West Orange,West Orange
+26,b,225,0.2375,111715.4595,0.2382,110459.9357,City of Orange,West Orange,West Orange
+26,b,250,0.2109,110198.3682,0.2156,106889.5399,City of Orange,West Orange,West Orange
+26,b,275,0.2399,108602.8068,0.2446,104522.3545,City of Orange,West Orange,West Orange
+26,b,300,0.2688,106876.4616,0.2722,102285.9528,City of Orange,West Orange,West Orange
+26,b,325,0.2389,106549.5023,0.2355,102416.7365,City of Orange,West Orange,West Orange
+26,b,350,0.262,104561.5896,0.259,100742.7048,City of Orange,West Orange,West Orange
+26,b,375,0.3292,104483.1194,0.3271,99997.2375,City of Orange,West Orange,West Orange
+27,a,0,0.0747,8749.4313,0.0747,8749.4313,East Orange,South Orange,East Orange
+27,a,25,0.1663,6839.9889,0.1663,6839.9889,East Orange,South Orange,East Orange
+27,a,50,0.0268,5846.0326,0.0268,5846.0326,East Orange,South Orange,East Orange
+27,a,75,0.0059,4420.49,0.0059,4420.49,East Orange,South Orange,East Orange
+27,a,100,0.0,3387.2985,0.0,3387.2985,East Orange,South Orange,East Orange
+27,a,125,0.0185,2118.6964,0.0185,2118.6964,East Orange,South Orange,East Orange
+27,a,150,0.0,941.6428,0.0,941.6428,East Orange,South Orange,East Orange
+27,a,175,0.0,39.2351,0.0,39.2351,East Orange,South Orange,East Orange
+27,b,0,0.1456,9429.5067,0.1456,9429.5067,East Orange,South Orange,South Orange
+27,b,25,0.407,8226.2964,0.407,8226.2964,East Orange,South Orange,South Orange
+27,b,50,0.1503,8003.9641,0.1503,8003.9641,East Orange,South Orange,South Orange
+27,b,75,0.242,6918.4591,0.242,6918.4591,East Orange,South Orange,South Orange
+27,b,100,0.387,6016.0514,0.387,6016.0514,East Orange,South Orange,South Orange
+27,b,125,0.622,4878.233,0.622,4878.233,East Orange,South Orange,South Orange
+27,b,150,0.6355,4054.2955,0.6355,4054.2955,East Orange,South Orange,South Orange
+27,b,175,0.6395,3047.2608,0.6395,3047.2608,East Orange,South Orange,South Orange
+27,b,200,0.6273,2105.618,0.6273,2105.618,East Orange,South Orange,South Orange
+27,b,225,0.7556,1177.0535,0.7556,1177.0535,East Orange,South Orange,South Orange
+27,b,250,0.1923,340.0377,0.1923,340.0377,East Orange,South Orange,South Orange
+28,a,0,0.1408,165572.1982,0.1476,148858.0379,East Orange,Newark,East Orange
+28,a,25,0.1748,158209.0744,0.1849,142972.7702,East Orange,Newark,East Orange
+28,a,50,0.1542,157424.372,0.1625,143378.1997,East Orange,Newark,East Orange
+28,a,75,0.1785,151852.9852,0.1897,140108.6066,East Orange,Newark,East Orange
+28,a,100,0.2173,152297.6499,0.2326,141128.7196,East Orange,Newark,East Orange
+28,a,125,0.1959,147615.5925,0.2102,136394.3487,East Orange,Newark,East Orange
+28,a,150,0.2452,146307.7552,0.2617,134968.8061,East Orange,Newark,East Orange
+28,a,175,0.1768,141324.8952,0.1897,129737.457,East Orange,Newark,East Orange
+28,a,200,0.1629,138617.6721,0.1734,126951.7636,East Orange,Newark,East Orange
+28,a,225,0.224,135871.2138,0.2287,125957.8073,East Orange,Newark,East Orange
+28,a,250,0.2054,131228.3915,0.2034,121864.2767,East Orange,Newark,East Orange
+28,a,275,0.206,122727.4493,0.2119,114945.8175,East Orange,Newark,East Orange
+28,a,300,0.176,111977.0269,0.1757,104862.3922,East Orange,Newark,East Orange
+28,a,325,0.1491,109191.3335,0.1476,103227.5956,East Orange,Newark,East Orange
+28,a,350,0.1669,104679.295,0.1591,98780.9489,East Orange,Newark,East Orange
+28,a,375,0.1993,102652.1472,0.1799,96623.0174,East Orange,Newark,East Orange
+28,b,0,0.1209,165480.6496,0.1335,144882.2126,East Orange,Newark,Newark
+28,b,25,0.1356,158653.739,0.1457,136695.1513,East Orange,Newark,Newark
+28,b,50,0.1625,158915.3065,0.1723,135439.6275,East Orange,Newark,Newark
+28,b,75,0.1762,154468.6598,0.1943,128495.0116,East Orange,Newark,Newark
+28,b,100,0.1809,156129.6131,0.1995,126899.4502,East Orange,Newark,Newark
+28,b,125,0.1722,152873.0983,0.1875,123996.0514,East Orange,Newark,Newark
+28,b,150,0.1803,152703.0795,0.1986,123982.973,East Orange,Newark,Newark
+28,b,175,0.1965,149982.7779,0.2111,121655.0227,East Orange,Newark,Newark
+28,b,200,0.19,151055.2045,0.2045,121615.7876,East Orange,Newark,Newark
+28,b,225,0.2179,151185.9882,0.2365,121027.2608,East Orange,Newark,Newark
+28,b,250,0.1771,148858.0379,0.1863,117953.8432,East Orange,Newark,Newark
+28,b,275,0.1778,144659.8803,0.188,115076.6012,East Orange,Newark,Newark
+28,b,300,0.1687,137061.3457,0.1832,107582.6937,East Orange,Newark,Newark
+28,b,325,0.2101,122753.606,0.2199,96714.566,East Orange,Newark,Newark
+28,b,350,0.1781,109243.647,0.1554,88684.4452,East Orange,Newark,Newark
+28,b,375,0.1929,99866.4538,0.1667,82537.61,East Orange,Newark,Newark
+29,a,0,0.695,31126.527,0.695,31126.527,Essex Fells,Verona,Essex Fells
+29,a,25,0.5358,26849.8991,0.5358,26849.8991,Essex Fells,Verona,Essex Fells
+29,a,50,0.4571,26235.2156,0.4571,26235.2156,Essex Fells,Verona,Essex Fells
+29,a,75,0.5488,23828.795,0.5488,23828.795,Essex Fells,Verona,Essex Fells
+29,a,100,0.5982,23109.4845,0.5982,23109.4845,Essex Fells,Verona,Essex Fells
+29,a,125,0.6451,20820.7693,0.6451,20820.7693,Essex Fells,Verona,Essex Fells
+29,a,150,0.733,19591.4023,0.733,19591.4023,Essex Fells,Verona,Essex Fells
+29,a,175,0.6229,16544.1414,0.6229,16544.1414,Essex Fells,Verona,Essex Fells
+29,a,200,0.4505,8448.6288,0.4505,8448.6288,Essex Fells,Verona,Essex Fells
+29,a,225,0.2788,2955.7122,0.2788,2955.7122,Essex Fells,Verona,Essex Fells
+29,a,250,0.0357,366.1944,0.0357,366.1944,Essex Fells,Verona,Essex Fells
+29,b,0,0.5961,32251.267,0.5961,32251.267,Essex Fells,Verona,Verona
+29,b,25,0.5101,29792.533,0.5101,29792.533,Essex Fells,Verona,Verona
+29,b,50,0.4419,30485.6867,0.4416,30472.6084,Essex Fells,Verona,Verona
+29,b,75,0.4296,28890.1253,0.4391,28118.5013,Essex Fells,Verona,Verona
+29,b,100,0.5065,29204.0062,0.5353,27608.4447,Essex Fells,Verona,Verona
+29,b,125,0.5043,27412.2691,0.5282,25973.6482,Essex Fells,Verona,Verona
+29,b,150,0.5744,26980.6828,0.5819,26522.9398,Essex Fells,Verona,Verona
+29,b,175,0.4144,25659.7672,0.4144,25659.7672,Essex Fells,Verona,Verona
+29,b,200,0.4575,25241.2593,0.4575,25241.2593,Essex Fells,Verona,Verona
+29,b,225,0.5252,24378.0867,0.5252,24378.0867,Essex Fells,Verona,Verona
+29,b,250,0.5656,23031.0143,0.5656,23031.0143,Essex Fells,Verona,Verona
+29,b,275,0.5297,22442.4875,0.5297,22442.4875,Essex Fells,Verona,Verona
+29,b,300,0.6311,21304.6691,0.6311,21304.6691,Essex Fells,Verona,Verona
+29,b,325,0.5529,21030.0233,0.5529,21030.0233,Essex Fells,Verona,Verona
+29,b,350,0.6005,19447.5402,0.6005,19447.5402,Essex Fells,Verona,Verona
+29,b,375,0.6528,18832.8567,0.6528,18832.8567,Essex Fells,Verona,Verona
+30,a,0,0.0,8003.9641,0.0,8003.9641,Essex Fells,North Caldwell,Essex Fells
+30,a,25,0.2913,7990.8857,0.2913,7990.8857,Essex Fells,North Caldwell,Essex Fells
+30,a,50,0.9244,7088.478,0.9244,7088.478,Essex Fells,North Caldwell,Essex Fells
+30,a,75,0.6544,6055.2866,0.6544,6055.2866,Essex Fells,North Caldwell,Essex Fells
+30,a,100,0.597,5192.114,0.597,5192.114,Essex Fells,North Caldwell,Essex Fells
+30,a,125,0.6188,4185.0793,0.6188,4185.0793,Essex Fells,North Caldwell,Essex Fells
+30,a,150,0.7211,3282.6715,0.7211,3282.6715,Essex Fells,North Caldwell,Essex Fells
+30,a,175,0.7877,2341.0287,0.7877,2341.0287,Essex Fells,North Caldwell,Essex Fells
+30,a,200,1.0,1451.6994,1.0,1451.6994,Essex Fells,North Caldwell,Essex Fells
+30,a,225,0.9167,470.8214,0.9167,470.8214,Essex Fells,North Caldwell,Essex Fells
+30,b,0,0.0291,7193.105,0.0291,7193.105,Essex Fells,North Caldwell,North Caldwell
+30,b,25,0.2383,5872.1893,0.2383,5872.1893,Essex Fells,North Caldwell,North Caldwell
+30,b,50,0.1242,4315.863,0.1242,4315.863,Essex Fells,North Caldwell,North Caldwell
+30,b,75,0.16,2615.6745,0.1788,2341.0287,Essex Fells,North Caldwell,North Caldwell
+30,b,100,0.0,823.9375,0.0,640.8403,Essex Fells,North Caldwell,North Caldwell
+30,b,125,0.0,719.3105,0.0,719.3105,Essex Fells,North Caldwell,North Caldwell
+30,b,150,0.0,52.3135,0.0,52.3135,Essex Fells,North Caldwell,North Caldwell
+31,a,0,0.7202,31688.897,0.7221,30446.4516,Essex Fells,West Caldwell,Essex Fells
+31,a,25,0.8026,28680.8713,0.8173,27922.3257,Essex Fells,West Caldwell,Essex Fells
+31,a,50,0.9379,25712.0807,0.9397,25594.3753,Essex Fells,West Caldwell,Essex Fells
+31,a,75,0.9682,22599.428,0.9682,22599.428,Essex Fells,West Caldwell,Essex Fells
+31,a,100,0.963,20153.7723,0.963,20153.7723,Essex Fells,West Caldwell,Essex Fells
+31,a,125,0.9978,17511.941,0.9978,17511.941,Essex Fells,West Caldwell,Essex Fells
+31,a,150,1.0,16086.3984,1.0,16086.3984,Essex Fells,West Caldwell,Essex Fells
+31,a,175,0.9928,14451.6018,0.9928,14451.6018,Essex Fells,West Caldwell,Essex Fells
+31,a,200,0.857,13353.0185,0.857,13353.0185,Essex Fells,West Caldwell,Essex Fells
+31,a,225,0.8699,11862.084,0.8699,11862.084,Essex Fells,West Caldwell,Essex Fells
+31,a,250,0.9697,10371.1495,0.9697,10371.1495,Essex Fells,West Caldwell,Essex Fells
+31,a,275,0.717,8409.3936,0.7714,7781.6317,Essex Fells,West Caldwell,Essex Fells
+31,a,300,0.4767,7572.3778,0.6594,4799.7628,Essex Fells,West Caldwell,Essex Fells
+31,a,325,0.4047,6107.6,0.7039,1987.9126,Essex Fells,West Caldwell,Essex Fells
+31,a,350,0.1988,4538.1953,0.0,65.3919,Essex Fells,West Caldwell,Essex Fells
+31,a,375,0.1014,2707.2231,,,Essex Fells,West Caldwell,Essex Fells
+31,b,0,0.6112,32159.7184,0.6112,32159.7184,Essex Fells,West Caldwell,West Caldwell
+31,b,25,0.4853,24090.3625,0.4853,24090.3625,Essex Fells,West Caldwell,West Caldwell
+31,b,50,0.4551,20833.8477,0.4551,20833.8477,Essex Fells,West Caldwell,West Caldwell
+31,b,75,0.4164,20886.1612,0.4164,20886.1612,Essex Fells,West Caldwell,West Caldwell
+31,b,100,0.4824,21605.4717,0.4824,21605.4717,Essex Fells,West Caldwell,West Caldwell
+31,b,125,0.5104,21984.7445,0.5104,21984.7445,Essex Fells,West Caldwell,West Caldwell
+31,b,150,0.4954,22547.1145,0.4954,22547.1145,Essex Fells,West Caldwell,West Caldwell
+31,b,175,0.4706,22677.8982,0.4706,22677.8982,Essex Fells,West Caldwell,West Caldwell
+31,b,200,0.5389,23684.9329,0.5389,23684.9329,Essex Fells,West Caldwell,West Caldwell
+31,b,225,0.4692,24194.9895,0.4692,24194.9895,Essex Fells,West Caldwell,West Caldwell
+31,b,250,0.497,23998.8139,0.497,23998.8139,Essex Fells,West Caldwell,West Caldwell
+31,b,275,0.46,22207.0768,0.46,22207.0768,Essex Fells,West Caldwell,West Caldwell
+31,b,300,0.4027,21500.8447,0.4027,21500.8447,Essex Fells,West Caldwell,West Caldwell
+31,b,325,0.4631,20899.2395,0.4631,20899.2395,Essex Fells,West Caldwell,West Caldwell
+31,b,350,0.326,20258.3993,0.326,20258.3993,Essex Fells,West Caldwell,West Caldwell
+31,b,375,0.3828,19918.3616,0.3828,19918.3616,Essex Fells,West Caldwell,West Caldwell
+32,a,0,0.5231,50404.0483,0.702,36384.0328,Essex Fells,West Orange,Essex Fells
+32,a,25,0.4357,46140.4988,0.5561,33702.9664,Essex Fells,West Orange,Essex Fells
+32,a,50,0.4134,48272.2736,0.5347,35638.5656,Essex Fells,West Orange,Essex Fells
+32,a,75,0.4119,45721.9909,0.5169,34108.396,Essex Fells,West Orange,Essex Fells
+32,a,100,0.4069,47278.3173,0.4967,35939.3681,Essex Fells,West Orange,Essex Fells
+32,a,125,0.524,44074.1159,0.6439,34343.8067,Essex Fells,West Orange,Essex Fells
+32,a,150,0.5126,44165.6646,0.628,34906.1767,Essex Fells,West Orange,Essex Fells
+32,a,175,0.4164,37914.2024,0.495,30041.0221,Essex Fells,West Orange,Essex Fells
+32,a,200,0.5029,35677.8007,0.5944,29020.909,Essex Fells,West Orange,Essex Fells
+32,a,225,0.5587,30734.1758,0.6419,25855.9428,Essex Fells,West Orange,Essex Fells
+32,a,250,0.5014,28327.7552,0.5704,24718.1244,Essex Fells,West Orange,Essex Fells
+32,a,275,0.5974,25633.6105,0.6279,24391.1651,Essex Fells,West Orange,Essex Fells
+32,a,300,0.6295,23933.422,0.6311,23750.3248,Essex Fells,West Orange,Essex Fells
+32,a,325,0.5636,23763.4032,0.5636,23763.4032,Essex Fells,West Orange,Essex Fells
+32,a,350,0.7295,21173.8854,0.7295,21173.8854,Essex Fells,West Orange,Essex Fells
+32,a,375,0.6957,20716.1423,0.6957,20716.1423,Essex Fells,West Orange,Essex Fells
+32,b,0,0.7464,49920.1485,0.9761,35560.0953,Essex Fells,West Orange,West Orange
+32,b,25,0.7194,44322.605,0.9575,31388.0944,Essex Fells,West Orange,West Orange
+32,b,50,0.6504,43433.2757,0.8665,30276.4328,Essex Fells,West Orange,West Orange
+32,b,75,0.6185,39562.0774,0.8218,27294.5638,Essex Fells,West Orange,West Orange
+32,b,100,0.5744,40438.3283,0.7489,27922.3257,Essex Fells,West Orange,West Orange
+32,b,125,0.4976,38241.1617,0.6845,25659.7672,Essex Fells,West Orange,West Orange
+32,b,150,0.4518,39483.6071,0.6221,26889.1342,Essex Fells,West Orange,West Orange
+32,b,175,0.4389,36593.2868,0.5958,25594.3753,Essex Fells,West Orange,West Orange
+32,b,200,0.4013,36697.9138,0.5541,26130.5886,Essex Fells,West Orange,West Orange
+32,b,225,0.3627,34330.7283,0.4939,24652.7325,Essex Fells,West Orange,West Orange
+32,b,250,0.3607,33650.6529,0.4343,26287.5291,Essex Fells,West Orange,West Orange
+32,b,275,0.3577,31623.5051,0.4427,24875.0648,Essex Fells,West Orange,West Orange
+32,b,300,0.3383,30041.0221,0.4065,22808.682,Essex Fells,West Orange,West Orange
+32,b,325,0.327,30197.9625,0.4082,22651.7415,Essex Fells,West Orange,West Orange
+32,b,350,0.2797,27399.1908,0.3883,19669.8725,Essex Fells,West Orange,West Orange
+32,b,375,0.2458,27242.2503,0.3388,19303.6781,Essex Fells,West Orange,West Orange
+33,a,0,0.7061,102874.4795,0.3957,36881.011,Millburn,Maplewood,Millburn
+33,a,25,0.7075,102024.3853,0.3502,37534.9296,Millburn,Maplewood,Millburn
+33,a,50,0.7501,101645.1125,0.4229,38502.7292,Millburn,Maplewood,Millburn
+33,a,75,0.6834,98480.1463,0.3732,38201.9266,Millburn,Maplewood,Millburn
+33,a,100,0.6779,100546.5292,0.4043,38398.1022,Millburn,Maplewood,Millburn
+33,a,125,0.6768,97263.8576,0.4331,36083.2302,Millburn,Maplewood,Millburn
+33,a,150,0.672,96609.939,0.3922,34710.0011,Millburn,Maplewood,Millburn
+33,a,175,0.6744,93837.324,0.4336,32486.6777,Millburn,Maplewood,Millburn
+33,a,200,0.6348,95877.5501,0.3658,32852.8722,Millburn,Maplewood,Millburn
+33,a,225,0.659,93732.697,0.3994,33794.515,Millburn,Maplewood,Millburn
+33,a,250,0.6784,94595.8696,0.4444,36318.6409,Millburn,Maplewood,Millburn
+33,a,275,0.6777,94216.5968,0.4555,36776.384,Millburn,Maplewood,Millburn
+33,a,300,0.7074,96269.9013,0.5222,38267.3185,Millburn,Maplewood,Millburn
+33,a,325,0.7039,93719.6187,0.5456,38110.378,Millburn,Maplewood,Millburn
+33,a,350,0.6685,93065.7,0.4295,37273.3621,Millburn,Maplewood,Millburn
+33,a,375,0.679,92647.1921,0.4476,35468.5467,Millburn,Maplewood,Millburn
+33,b,0,0.7369,103999.2196,0.4823,35442.39,Millburn,Maplewood,Maplewood
+33,b,25,0.7485,103292.9875,0.5204,33598.3394,Millburn,Maplewood,Maplewood
+33,b,50,0.7188,102652.1472,0.4847,32002.778,Millburn,Maplewood,Maplewood
+33,b,75,0.698,99487.181,0.4294,30577.2353,Millburn,Maplewood,Maplewood
+33,b,100,0.6873,101344.3099,0.443,31531.9565,Millburn,Maplewood,Maplewood
+33,b,125,0.689,98244.7356,0.441,31021.9,Millburn,Maplewood,Maplewood
+33,b,150,0.6657,97800.0709,0.3787,32015.8563,Millburn,Maplewood,Maplewood
+33,b,175,0.6555,96884.5848,0.3984,33349.8503,Millburn,Maplewood,Maplewood
+33,b,200,0.6581,98911.7326,0.396,34710.0011,Millburn,Maplewood,Maplewood
+33,b,225,0.6803,95916.7853,0.4733,34513.8255,Millburn,Maplewood,Maplewood
+33,b,250,0.6672,95485.199,0.4495,37064.1082,Millburn,Maplewood,Maplewood
+33,b,275,0.6902,94896.6722,0.4872,37848.8105,Millburn,Maplewood,Maplewood
+33,b,300,0.6709,97473.1116,0.4529,40372.9365,Millburn,Maplewood,Maplewood
+33,b,325,0.6465,94896.6722,0.4397,40778.366,Millburn,Maplewood,Maplewood
+33,b,350,0.6269,92503.33,0.4212,41301.5009,Millburn,Maplewood,Maplewood
+33,b,375,0.5949,84904.7955,0.4268,42504.7112,Millburn,Maplewood,Maplewood
+34,a,0,0.797,135125.7466,0.797,135125.7466,Millburn,Livingston,Millburn
+34,a,25,0.7086,136590.5243,0.7086,136590.5243,Millburn,Livingston,Millburn
+34,a,50,0.6869,137623.7158,0.6869,137623.7158,Millburn,Livingston,Millburn
+34,a,75,0.6569,135962.7624,0.6569,135962.7624,Millburn,Livingston,Millburn
+34,a,100,0.6647,138578.437,0.6647,138578.437,Millburn,Livingston,Millburn
+34,a,125,0.6636,135701.195,0.6622,134641.8468,Millburn,Livingston,Millburn
+34,a,150,0.6279,133020.1286,0.638,130182.1217,Millburn,Livingston,Millburn
+34,a,175,0.6262,125931.6506,0.6411,121864.2767,Millburn,Livingston,Millburn
+34,a,200,0.6045,125879.3371,0.6228,120203.3233,Millburn,Livingston,Millburn
+34,a,225,0.5901,123564.4651,0.612,116789.8681,Millburn,Livingston,Millburn
+34,a,250,0.5978,120190.245,0.6229,112434.77,Millburn,Livingston,Millburn
+34,a,275,0.5983,112670.1807,0.6355,104522.3545,Millburn,Livingston,Millburn
+34,a,300,0.5775,113141.0021,0.6174,103672.2603,Millburn,Livingston,Millburn
+34,a,325,0.5895,108707.4337,0.6289,98741.7138,Millburn,Livingston,Millburn
+34,a,350,0.5814,107321.1262,0.6188,96989.2118,Millburn,Livingston,Millburn
+34,a,375,0.5625,107582.6937,0.6134,96675.3309,Millburn,Livingston,Millburn
+34,b,0,0.7312,136538.2108,0.7312,136538.2108,Millburn,Livingston,Livingston
+34,b,25,0.6854,138133.7723,0.6854,138133.7723,Millburn,Livingston,Livingston
+34,b,50,0.7277,138081.4588,0.7277,138081.4588,Millburn,Livingston,Livingston
+34,b,75,0.7414,134864.1791,0.7414,134864.1791,Millburn,Livingston,Livingston
+34,b,100,0.759,137192.1295,0.759,137192.1295,Millburn,Livingston,Livingston
+34,b,125,0.753,135766.5868,0.753,135766.5868,Millburn,Livingston,Livingston
+34,b,150,0.7235,138369.183,0.7235,138369.183,Millburn,Livingston,Livingston
+34,b,175,0.6884,137689.1076,0.6884,137689.1076,Millburn,Livingston,Livingston
+34,b,200,0.6828,141364.1303,0.6828,141364.1303,Millburn,Livingston,Livingston
+34,b,225,0.7091,141769.5599,0.7091,141769.5599,Millburn,Livingston,Livingston
+34,b,250,0.7304,140880.2306,0.7304,140880.2306,Millburn,Livingston,Livingston
+34,b,275,0.7034,137126.7376,0.7034,137126.7376,Millburn,Livingston,Livingston
+34,b,300,0.6749,141978.8139,0.6749,141978.8139,Millburn,Livingston,Livingston
+34,b,325,0.6339,141808.795,0.6339,141808.795,Millburn,Livingston,Livingston
+34,b,350,0.6327,138931.553,0.6327,138931.553,Millburn,Livingston,Livingston
+34,b,375,0.6609,141481.8357,0.6609,141481.8357,Millburn,Livingston,Livingston
+35,a,0,0.7487,27948.4824,0.6587,15864.0661,Millburn,West Orange,Millburn
+35,a,25,0.6984,27922.3257,0.5244,16334.8875,Millburn,West Orange,Millburn
+35,a,50,0.7063,26365.9993,0.5138,15654.8121,Millburn,West Orange,Millburn
+35,a,75,0.61,24678.8893,0.3836,14830.8746,Millburn,West Orange,Millburn
+35,a,100,0.6155,23606.4627,0.3497,13876.1534,Millburn,West Orange,Millburn
+35,a,125,0.6715,22494.801,0.4692,12738.335,Millburn,West Orange,Millburn
+35,a,150,0.5689,21631.6284,0.3517,11639.7517,Millburn,West Orange,Millburn
+35,a,175,0.5038,20768.4558,0.2141,10384.2279,Millburn,West Orange,Millburn
+35,a,200,0.6557,19944.5183,0.3989,9246.4095,Millburn,West Orange,Millburn
+35,a,225,0.7772,18963.6404,0.5401,7990.8857,Millburn,West Orange,Millburn
+35,a,250,0.737,18152.7813,0.3787,7010.0078,Millburn,West Orange,Millburn
+35,a,275,0.7384,15850.9877,0.3788,5558.3084,Millburn,West Orange,Millburn
+35,a,300,0.6927,16727.2387,0.3063,5636.7786,Millburn,West Orange,Millburn
+35,a,325,0.7104,15942.5363,0.224,4904.3898,Millburn,West Orange,Millburn
+35,a,350,0.7832,15079.3637,0.3817,4145.8441,Millburn,West Orange,Millburn
+35,a,375,0.7376,14451.6018,0.3702,3426.5336,Millburn,West Orange,Millburn
+35,b,0,0.4759,28720.1064,0.1638,16452.5928,Millburn,West Orange,West Orange
+35,b,25,0.4484,29544.0439,0.1511,17132.6682,Millburn,West Orange,West Orange
+35,b,50,0.503,28628.5578,0.1656,16818.7873,Millburn,West Orange,West Orange
+35,b,75,0.491,27543.0529,0.1473,16334.8875,Millburn,West Orange,West Orange
+35,b,100,0.4807,26745.2721,0.1385,15955.6147,Millburn,West Orange,West Orange
+35,b,125,0.4982,25620.5321,0.1594,15262.4609,Millburn,West Orange,West Orange
+35,b,150,0.4838,24678.8893,0.2099,14582.3855,Millburn,West Orange,West Orange
+35,b,175,0.4336,23554.1492,0.1632,13706.1346,Millburn,West Orange,West Orange
+35,b,200,0.4991,22690.9766,0.1667,12869.1187,Millburn,West Orange,West Orange
+35,b,225,0.5251,21618.55,0.1383,11914.3975,Millburn,West Orange,West Orange
+35,b,250,0.6,20598.437,0.2497,10946.5979,Millburn,West Orange,West Orange
+35,b,275,0.6252,18178.938,0.2676,9285.6446,Millburn,West Orange,West Orange
+35,b,300,0.5642,18937.4836,0.1113,9285.6446,Millburn,West Orange,West Orange
+35,b,325,0.6254,17943.5273,0.2185,8500.9422,Millburn,West Orange,West Orange
+35,b,350,0.6292,16858.0224,0.2044,7807.7885,Millburn,West Orange,West Orange
+35,b,375,0.6115,15955.6147,0.1551,7336.9671,Millburn,West Orange,West Orange
+36,a,0,0.5543,69485.3941,0.4556,44466.4671,Verona,Montclair,Verona
+36,a,25,0.5338,63600.1264,0.4162,40817.6011,Verona,Montclair,Verona
+36,a,50,0.5091,62841.5807,0.4058,42478.5545,Verona,Montclair,Verona
+36,a,75,0.5569,59833.555,0.4847,43197.865,Verona,Montclair,Verona
+36,a,100,0.5465,58748.0501,0.44,46101.2637,Verona,Montclair,Verona
+36,a,125,0.4593,56943.2347,0.3753,48821.5652,Verona,Montclair,Verona
+36,a,150,0.4754,55988.5135,0.4119,49946.3053,Verona,Montclair,Verona
+36,a,175,0.4956,53621.328,0.4411,48389.9789,Verona,Montclair,Verona
+36,a,200,0.4384,52352.7259,0.3853,47762.217,Verona,Montclair,Verona
+36,a,225,0.429,51280.2993,0.3813,47304.474,Verona,Montclair,Verona
+36,a,250,0.3619,45708.9125,0.3141,42517.7896,Verona,Montclair,Verona
+36,a,275,0.3164,40425.25,0.3044,39692.8611,Verona,Montclair,Verona
+36,a,300,0.3639,38201.9266,0.3639,38201.9266,Verona,Montclair,Verona
+36,a,325,0.2915,36567.13,0.2915,36567.13,Verona,Montclair,Verona
+36,a,350,0.222,34644.6092,0.222,34644.6092,Verona,Montclair,Verona
+36,a,375,0.2983,33271.3801,0.2983,33271.3801,Verona,Montclair,Verona
+36,b,0,0.6304,70492.4288,0.5142,44531.859,Verona,Montclair,Montclair
+36,b,25,0.7067,67065.8951,0.5523,41249.1874,Verona,Montclair,Montclair
+36,b,50,0.6188,67693.657,0.5254,52470.4312,Verona,Montclair,Montclair
+36,b,75,0.5363,65941.1551,0.5124,61664.5272,Verona,Montclair,Montclair
+36,b,100,0.4814,66608.1521,0.4759,65051.8257,Verona,Montclair,Montclair
+36,b,125,0.4249,65679.5876,0.4194,64515.6124,Verona,Montclair,Montclair
+36,b,150,0.3825,66098.0955,0.3735,64751.0232,Verona,Montclair,Montclair
+36,b,175,0.4003,64463.299,0.4014,63626.2831,Verona,Montclair,Montclair
+36,b,200,0.4394,64855.6501,0.4536,62710.797,Verona,Montclair,Montclair
+36,b,225,0.3883,65077.9825,0.4088,61742.9974,Verona,Montclair,Montclair
+36,b,250,0.3197,64424.0638,0.337,59532.7525,Verona,Montclair,Montclair
+36,b,275,0.3312,64201.7315,0.3274,60683.6493,Verona,Montclair,Montclair
+36,b,300,0.3352,63992.4775,0.3281,63103.1482,Verona,Montclair,Montclair
+36,b,325,0.2903,64240.9666,0.2903,64240.9666,Verona,Montclair,Montclair
+36,b,350,0.36,63534.7345,0.3587,62998.5212,Verona,Montclair,Montclair
+36,b,375,0.3604,64201.7315,0.3597,62109.1919,Verona,Montclair,Montclair
+37,a,0,0.3982,47095.22,0.1649,19905.2832,Verona,North Caldwell,Verona
+37,a,25,0.4652,42452.3977,0.0685,13549.1941,Verona,North Caldwell,Verona
+37,a,50,0.4954,41209.9523,0.0576,12725.2566,Verona,North Caldwell,Verona
+37,a,75,0.5087,40595.2688,0.1123,11992.8678,Verona,North Caldwell,Verona
+37,a,100,0.4619,40490.6418,0.049,12803.7269,Verona,North Caldwell,Verona
+37,a,125,0.3422,38868.9236,0.1046,13248.3915,Verona,North Caldwell,Verona
+37,a,150,0.371,38463.4941,0.1426,13026.0592,Verona,North Caldwell,Verona
+37,a,175,0.4152,37077.1866,0.1819,11286.6356,Verona,North Caldwell,Verona
+37,a,200,0.4677,36881.011,0.3681,9664.9174,Verona,North Caldwell,Verona
+37,a,225,0.4767,36462.503,0.4616,9377.1932,Verona,North Caldwell,Verona
+37,a,250,0.5201,35481.6251,0.2503,12856.0403,Verona,North Caldwell,Verona
+37,a,275,0.6706,34657.6876,0.6992,16871.1008,Verona,North Caldwell,Verona
+37,a,300,0.527,34095.3176,0.4306,19892.2049,Verona,North Caldwell,Verona
+37,a,325,0.5395,34134.5527,0.4007,22847.9171,Verona,North Caldwell,Verona
+37,a,350,0.58,32787.4803,0.4629,24691.9676,Verona,North Caldwell,Verona
+37,a,375,0.4785,32774.4019,0.3911,26483.7047,Verona,North Caldwell,Verona
+37,b,0,0.3151,47605.2766,0.2196,33702.9664,Verona,North Caldwell,North Caldwell
+37,b,25,0.328,44819.5832,0.247,34840.7848,Verona,North Caldwell,North Caldwell
+37,b,50,0.2808,45225.0127,0.1899,36148.6221,Verona,North Caldwell,North Caldwell
+37,b,75,0.3183,42478.5545,0.209,33480.6341,Verona,North Caldwell,North Caldwell
+37,b,100,0.3803,43197.865,0.2347,32983.6559,Verona,North Caldwell,North Caldwell
+37,b,125,0.3803,42713.9652,0.2345,33075.2045,Verona,North Caldwell,North Caldwell
+37,b,150,0.4651,41981.5763,0.2198,28380.0687,Verona,North Caldwell,North Caldwell
+37,b,175,0.4315,39222.0397,0.2658,28641.6362,Verona,North Caldwell,North Caldwell
+37,b,200,0.3769,38097.2996,0.2369,29923.3167,Verona,North Caldwell,North Caldwell
+37,b,225,0.3567,33807.5934,0.2175,26941.4477,Verona,North Caldwell,North Caldwell
+37,b,250,0.401,16504.9063,0.3412,14909.3449,Verona,North Caldwell,North Caldwell
+37,b,275,0.3949,10828.8926,0.3949,10828.8926,Verona,North Caldwell,North Caldwell
+37,b,300,0.2313,8932.5285,0.2313,8932.5285,Verona,North Caldwell,North Caldwell
+37,b,325,0.3387,7297.732,0.3387,7297.732,Verona,North Caldwell,North Caldwell
+37,b,350,0.2649,5283.6626,0.2649,5283.6626,Verona,North Caldwell,North Caldwell
+37,b,375,0.4251,4276.6279,0.4251,4276.6279,Verona,North Caldwell,North Caldwell
+38,a,0,0.48,77659.377,0.4099,35259.2928,Verona,West Orange,Verona
+38,a,25,0.449,76691.5774,0.3492,35206.9793,Verona,West Orange,Verona
+38,a,50,0.3815,75187.5646,0.3232,36214.014,Verona,West Orange,Verona
+38,a,75,0.3506,71499.4635,0.2536,36043.9951,Verona,West Orange,Verona
+38,a,100,0.4322,70963.2502,0.3378,39300.5099,Verona,West Orange,Verona
+38,a,125,0.4247,69380.7671,0.3534,42923.2191,Verona,West Orange,Verona
+38,a,150,0.3873,67405.9328,0.2984,42112.36,Verona,West Orange,Verona
+38,a,175,0.3898,66398.8981,0.3073,41628.4603,Verona,West Orange,Verona
+38,a,200,0.3928,65352.6283,0.3202,42517.7896,Verona,West Orange,Verona
+38,a,225,0.353,63129.3049,0.3063,43080.1596,Verona,West Orange,Verona
+38,a,250,0.343,61965.3298,0.3091,43616.3729,Verona,West Orange,Verona
+38,a,275,0.3262,59140.4013,0.335,43956.4106,Verona,West Orange,Verona
+38,a,300,0.3572,58290.3071,0.376,44558.0157,Verona,West Orange,Verona
+38,a,325,0.2562,58185.6801,0.2528,43354.8054,Verona,West Orange,Verona
+38,a,350,0.3304,57047.8616,0.3424,42164.6735,Verona,West Orange,Verona
+38,a,375,0.3294,55779.2595,0.3435,41419.2063,Verona,West Orange,Verona
+38,b,0,0.4311,78156.3552,0.3991,34474.5904,Verona,West Orange,West Orange
+38,b,25,0.3948,77554.75,0.3766,32368.9724,Verona,West Orange,West Orange
+38,b,50,0.4336,77123.1637,0.4942,31466.5647,Verona,West Orange,West Orange
+38,b,75,0.4532,75723.7778,0.5392,31165.7621,Verona,West Orange,West Orange
+38,b,100,0.4399,76325.383,0.5012,31623.5051,Verona,West Orange,West Orange
+38,b,125,0.4734,75252.9564,0.577,31688.897,Verona,West Orange,West Orange
+38,b,150,0.514,73330.4356,0.613,31531.9565,Verona,West Orange,West Orange
+38,b,175,0.5536,72768.0656,0.7347,30956.5081,Verona,West Orange,West Orange
+38,b,200,0.5621,72061.8335,0.7361,31270.3891,Verona,West Orange,West Orange
+38,b,225,0.6012,70152.3911,0.7384,31048.0568,Verona,West Orange,West Orange
+38,b,250,0.5713,69655.4129,0.7463,30878.0379,Verona,West Orange,West Orange
+38,b,275,0.5528,67327.4626,0.7566,29923.3167,Verona,West Orange,West Orange
+38,b,300,0.5205,68112.1649,0.7644,31531.9565,Verona,West Orange,West Orange
+38,b,325,0.5003,67549.7949,0.6723,31610.4268,Verona,West Orange,West Orange
+38,b,350,0.5009,67288.2275,0.6844,31414.2512,Verona,West Orange,West Orange
+38,b,375,0.4538,66804.3277,0.6371,31675.8186,Verona,West Orange,West Orange
+39,a,0,0.5914,128965.833,0.4379,77829.3958,Maplewood,South Orange,Maplewood
+39,a,25,0.5872,122230.4711,0.3629,67432.0896,Maplewood,South Orange,Maplewood
+39,a,50,0.6149,121681.1795,0.4116,65614.1958,Maplewood,South Orange,Maplewood
+39,a,75,0.5869,118660.0754,0.3891,64907.9636,Maplewood,South Orange,Maplewood
+39,a,100,0.5695,117574.5704,0.3712,66738.9358,Maplewood,South Orange,Maplewood
+39,a,125,0.5896,117613.8055,0.424,67615.1868,Maplewood,South Orange,Maplewood
+39,a,150,0.6254,116763.7113,0.4632,66215.8009,Maplewood,South Orange,Maplewood
+39,a,175,0.6124,114658.0933,0.4101,67392.8544,Maplewood,South Orange,Maplewood
+39,a,200,0.6229,114527.3096,0.4172,70217.7829,Maplewood,South Orange,Maplewood
+39,a,225,0.6023,114697.3284,0.3737,71460.2283,Maplewood,South Orange,Maplewood
+39,a,250,0.5949,113481.0398,0.37,71041.7204,Maplewood,South Orange,Maplewood
+39,a,275,0.5721,112133.9674,0.3304,70348.5667,Maplewood,South Orange,Maplewood
+39,a,300,0.5961,111807.0081,0.3732,70335.4883,Maplewood,South Orange,Maplewood
+39,a,325,0.6394,111558.519,0.4416,69982.3722,Maplewood,South Orange,Maplewood
+39,a,350,0.6167,108903.6093,0.4245,70243.9397,Maplewood,South Orange,Maplewood
+39,a,375,0.538,101579.7206,0.3626,70623.2125,Maplewood,South Orange,Maplewood
+39,b,0,0.4277,128743.5007,0.4193,123093.6437,Maplewood,South Orange,South Orange
+39,b,25,0.3924,121210.358,0.3917,119392.4642,Maplewood,South Orange,South Orange
+39,b,50,0.3767,119758.6587,0.372,118032.3135,Maplewood,South Orange,South Orange
+39,b,75,0.3989,115874.382,0.3956,114069.5665,Maplewood,South Orange,South Orange
+39,b,100,0.4201,113755.6856,0.4216,111244.638,Maplewood,South Orange,South Orange
+39,b,125,0.4291,112487.0835,0.4324,111009.2273,Maplewood,South Orange,South Orange
+39,b,150,0.435,110381.4655,0.4334,109845.2522,Maplewood,South Orange,South Orange
+39,b,175,0.4316,106837.2265,0.4316,106837.2265,Maplewood,South Orange,South Orange
+39,b,200,0.4349,104535.4329,0.4346,104326.1789,Maplewood,South Orange,South Orange
+39,b,225,0.4669,101932.8367,0.4701,100376.5103,Maplewood,South Orange,South Orange
+39,b,250,0.3913,98794.0273,0.3929,96374.5283,Maplewood,South Orange,South Orange
+39,b,275,0.4252,96296.0581,0.4359,93484.2079,Maplewood,South Orange,South Orange
+39,b,300,0.4676,94203.5184,0.4823,91090.8657,Maplewood,South Orange,South Orange
+39,b,325,0.4251,92385.6246,0.438,89181.4233,Maplewood,South Orange,South Orange
+39,b,350,0.4056,89547.6178,0.4195,85977.222,Maplewood,South Orange,South Orange
+39,b,375,0.3566,88802.1505,0.369,85127.1278,Maplewood,South Orange,South Orange
+40,a,0,0.1799,32055.0914,0.1799,32055.0914,Maplewood,Newark,Maplewood
+40,a,25,0.2252,28863.9685,0.2252,28863.9685,Maplewood,Newark,Maplewood
+40,a,50,0.2988,27752.3068,0.2988,27752.3068,Maplewood,Newark,Maplewood
+40,a,75,0.2613,26130.5886,0.2613,26130.5886,Maplewood,Newark,Maplewood
+40,a,100,0.3315,25489.7484,0.3315,25489.7484,Maplewood,Newark,Maplewood
+40,a,125,0.1858,24077.2841,0.1858,24077.2841,Maplewood,Newark,Maplewood
+40,a,150,0.2942,23070.2494,0.2942,23070.2494,Maplewood,Newark,Maplewood
+40,a,175,0.4395,21396.2177,0.4395,21396.2177,Maplewood,Newark,Maplewood
+40,a,200,0.2329,20781.5342,0.2329,20781.5342,Maplewood,Newark,Maplewood
+40,a,225,0.1734,19839.8914,0.1734,19839.8914,Maplewood,Newark,Maplewood
+40,a,250,0.3092,18950.562,0.3092,18950.562,Maplewood,Newark,Maplewood
+40,a,275,0.4097,17747.3517,0.4097,17747.3517,Maplewood,Newark,Maplewood
+40,a,300,0.322,16570.2982,0.322,16570.2982,Maplewood,Newark,Maplewood
+40,a,325,0.2803,15537.1067,0.2803,15537.1067,Maplewood,Newark,Maplewood
+40,a,350,0.2989,14438.5234,0.2989,14438.5234,Maplewood,Newark,Maplewood
+40,a,375,0.3801,13797.6832,0.3718,13614.586,Maplewood,Newark,Maplewood
+40,b,0,0.1802,31571.1917,0.1439,29988.7086,Maplewood,Newark,Newark
+40,b,25,0.1767,27752.3068,0.1258,25790.5509,Maplewood,Newark,Newark
+40,b,50,0.1891,25385.1214,0.1454,23384.1304,Maplewood,Newark,Newark
+40,b,75,0.1946,23789.5599,0.1193,21710.0987,Maplewood,Newark,Newark
+40,b,100,0.2857,22429.4092,0.2324,20258.3993,Maplewood,Newark,Newark
+40,b,125,0.4101,20794.6126,0.354,18545.1325,Maplewood,Newark,Newark
+40,b,150,0.3412,19512.932,0.2656,17184.9817,Maplewood,Newark,Newark
+40,b,175,0.3138,17878.1355,0.2538,16439.5145,Maplewood,Newark,Newark
+40,b,200,0.2254,17171.9033,0.2254,17171.9033,Maplewood,Newark,Newark
+40,b,225,0.2729,16295.6524,0.2729,16295.6524,Maplewood,Newark,Newark
+40,b,250,0.2373,14935.5016,0.2373,14935.5016,Maplewood,Newark,Newark
+40,b,275,0.1673,13601.5076,0.1673,13601.5076,Maplewood,Newark,Newark
+40,b,300,0.165,12123.6515,0.165,12123.6515,Maplewood,Newark,Newark
+40,b,325,0.2714,10554.2468,0.2714,10554.2468,Maplewood,Newark,Newark
+40,b,350,0.2383,8670.9611,0.2383,8670.9611,Maplewood,Newark,Newark
+40,b,375,0.2353,7114.6347,0.2353,7114.6347,Maplewood,Newark,Newark
+41,a,0,0.9338,30041.0221,,,Maplewood,West Orange,Maplewood
+41,a,25,0.984,27778.4636,,,Maplewood,West Orange,Maplewood
+41,a,50,1.0,26444.4696,,,Maplewood,West Orange,Maplewood
+41,a,75,1.0,24626.5758,,,Maplewood,West Orange,Maplewood
+41,a,100,0.9956,23763.4032,,,Maplewood,West Orange,Maplewood
+41,a,125,1.0,22023.9796,,,Maplewood,West Orange,Maplewood
+41,a,150,1.0,21095.4151,,,Maplewood,West Orange,Maplewood
+41,a,175,1.0,19029.0323,,,Maplewood,West Orange,Maplewood
+41,a,200,0.9965,18518.9757,,,Maplewood,West Orange,Maplewood
+41,a,225,1.0,17145.7466,,,Maplewood,West Orange,Maplewood
+41,a,250,1.0,15013.9718,,,Maplewood,West Orange,Maplewood
+41,a,275,1.0,13052.2159,,,Maplewood,West Orange,Maplewood
+41,a,300,1.0,11535.1247,,,Maplewood,West Orange,Maplewood
+41,a,325,1.0,9848.0146,,,Maplewood,West Orange,Maplewood
+41,a,350,1.0,8265.5315,,,Maplewood,West Orange,Maplewood
+41,a,375,1.0,6787.6754,,,Maplewood,West Orange,Maplewood
+41,b,0,0.9672,30694.9407,,,Maplewood,West Orange,West Orange
+41,b,25,0.9003,29374.025,,,Maplewood,West Orange,West Orange
+41,b,50,0.8953,28105.4229,,,Maplewood,West Orange,West Orange
+41,b,75,0.8986,25934.413,,,Maplewood,West Orange,West Orange
+41,b,100,0.9189,24822.7514,,,Maplewood,West Orange,West Orange
+41,b,125,0.9218,22926.3873,,,Maplewood,West Orange,West Orange
+41,b,150,0.9302,21932.431,,,Maplewood,West Orange,West Orange
+41,b,175,0.9472,19813.7346,,,Maplewood,West Orange,West Orange
+41,b,200,0.9209,19839.8914,,,Maplewood,West Orange,West Orange
+41,b,225,0.9639,19539.0888,,,Maplewood,West Orange,West Orange
+41,b,250,0.9724,18937.4836,,,Maplewood,West Orange,West Orange
+41,b,275,0.9617,18780.5432,,,Maplewood,West Orange,West Orange
+41,b,300,0.9779,18976.7188,,,Maplewood,West Orange,West Orange
+41,b,325,0.9647,18518.9757,,,Maplewood,West Orange,West Orange
+41,b,350,0.9815,18388.192,,,Maplewood,West Orange,West Orange
+41,b,375,0.9629,18675.9162,,,Maplewood,West Orange,West Orange
+42,a,0,0.5817,88605.9749,0.3958,43354.8054,Montclair,West Orange,Montclair
+42,a,25,0.5815,86094.9274,0.3701,42897.0624,Montclair,West Orange,Montclair
+42,a,50,0.6296,85767.9681,0.4482,44793.4264,Montclair,West Orange,Montclair
+42,a,75,0.5174,83583.8798,0.365,55151.4976,Montclair,West Orange,Montclair
+42,a,100,0.4954,79778.0734,0.3975,62514.6214,Montclair,West Orange,Montclair
+42,a,125,0.5461,82315.2777,0.4737,68059.8514,Montclair,West Orange,Montclair
+42,a,150,0.5378,81609.0455,0.4689,70335.4883,Montclair,West Orange,Montclair
+42,a,175,0.518,79228.7817,0.4759,72741.9089,Montclair,West Orange,Montclair
+42,a,200,0.509,74899.8404,0.4784,70100.0776,Montclair,West Orange,Montclair
+42,a,225,0.4195,76534.6369,0.3909,72728.8305,Montclair,West Orange,Montclair
+42,a,250,0.4144,74638.2729,0.3955,72048.7551,Montclair,West Orange,Montclair
+42,a,275,0.4282,72911.9277,0.4236,71342.523,Montclair,West Orange,Montclair
+42,a,300,0.453,70937.0934,0.4405,69171.5131,Montclair,West Orange,Montclair
+42,a,325,0.4112,67170.5221,0.41,65104.1392,Montclair,West Orange,Montclair
+42,a,350,0.3612,67785.2056,0.3611,67772.1272,Montclair,West Orange,Montclair
+42,a,375,0.3501,66425.0549,0.3501,66425.0549,Montclair,West Orange,Montclair
+42,b,0,0.54,88906.7775,0.348,43446.3541,Montclair,West Orange,West Orange
+42,b,25,0.5698,86801.1595,0.4069,43067.0812,Montclair,West Orange,West Orange
+42,b,50,0.4809,86918.8649,0.2737,43773.3134,Montclair,West Orange,West Orange
+42,b,75,0.4929,85009.4224,0.2652,44231.0564,Montclair,West Orange,West Orange
+42,b,100,0.544,81949.0832,0.2787,41013.7767,Montclair,West Orange,West Orange
+42,b,125,0.5752,84630.1496,0.3098,44584.1725,Montclair,West Orange,West Orange
+42,b,150,0.5144,84407.8173,0.2162,44401.0753,Montclair,West Orange,West Orange
+42,b,175,0.5199,83086.9017,0.1888,44479.5455,Montclair,West Orange,West Orange
+42,b,200,0.5493,80235.8164,0.2169,42635.4949,Montclair,West Orange,West Orange
+42,b,225,0.5112,83073.8233,0.1906,47134.4552,Montclair,West Orange,West Orange
+42,b,250,0.5487,82354.5128,0.2608,47330.6307,Montclair,West Orange,West Orange
+42,b,275,0.5432,81949.0832,0.2675,47526.8063,Montclair,West Orange,West Orange
+42,b,300,0.5115,81491.3402,0.1849,46977.5147,Montclair,West Orange,West Orange
+42,b,325,0.5424,78967.2143,0.2252,44361.8401,Montclair,West Orange,West Orange
+42,b,350,0.5313,80667.4027,0.2362,46572.0851,Montclair,West Orange,West Orange
+42,b,375,0.5036,80902.8134,0.1689,45290.4046,Montclair,West Orange,West Orange
+43,a,0,0.5038,73932.0408,0.5128,69681.5697,North Caldwell,West Caldwell,North Caldwell
+43,a,25,0.3207,70910.9367,0.3437,65561.8823,North Caldwell,West Caldwell,North Caldwell
+43,a,50,0.3338,70374.7234,0.3534,63757.0668,North Caldwell,West Caldwell,North Caldwell
+43,a,75,0.3657,66738.9358,0.3615,57662.5452,North Caldwell,West Caldwell,North Caldwell
+43,a,100,0.4047,67706.7354,0.4261,59388.8904,North Caldwell,West Caldwell,North Caldwell
+43,a,125,0.495,67366.6977,0.5201,61782.2326,North Caldwell,West Caldwell,North Caldwell
+43,a,150,0.4934,67405.9328,0.4999,60932.1383,North Caldwell,West Caldwell,North Caldwell
+43,a,175,0.4715,66241.9576,0.4618,58198.7584,North Caldwell,West Caldwell,North Caldwell
+43,a,200,0.4564,67144.3654,0.4281,58408.0124,North Caldwell,West Caldwell,North Caldwell
+43,a,225,0.4341,64450.2206,0.3853,57675.6235,North Caldwell,West Caldwell,North Caldwell
+43,a,250,0.4822,50613.3023,0.4705,49174.6813,North Caldwell,West Caldwell,North Caldwell
+43,a,275,0.4578,45421.1883,0.4578,45421.1883,North Caldwell,West Caldwell,North Caldwell
+43,a,300,0.4521,44231.0564,0.4521,44231.0564,North Caldwell,West Caldwell,North Caldwell
+43,a,325,0.4437,42125.4384,0.4437,42125.4384,North Caldwell,West Caldwell,North Caldwell
+43,a,350,0.384,40634.5039,0.384,40634.5039,North Caldwell,West Caldwell,North Caldwell
+43,a,375,0.3597,39705.9395,0.3597,39705.9395,North Caldwell,West Caldwell,North Caldwell
+43,b,0,0.5445,73304.2789,0.5445,73304.2789,North Caldwell,West Caldwell,West Caldwell
+43,b,25,0.5023,68766.0836,0.5023,68766.0836,North Caldwell,West Caldwell,West Caldwell
+43,b,50,0.5206,67078.9735,0.5258,66281.1928,North Caldwell,West Caldwell,West Caldwell
+43,b,75,0.4902,63076.9915,0.5084,60579.0223,North Caldwell,West Caldwell,West Caldwell
+43,b,100,0.4813,62148.427,0.4974,58787.2852,North Caldwell,West Caldwell,West Caldwell
+43,b,125,0.4995,59467.3606,0.504,56642.4321,North Caldwell,West Caldwell,West Caldwell
+43,b,150,0.444,57819.4856,0.4325,55674.6325,North Caldwell,West Caldwell,West Caldwell
+43,b,175,0.3745,55073.0274,0.3745,55073.0274,North Caldwell,West Caldwell,West Caldwell
+43,b,200,0.4273,54144.4629,0.4273,54144.4629,North Caldwell,West Caldwell,West Caldwell
+43,b,225,0.4516,51581.1019,0.4516,51581.1019,North Caldwell,West Caldwell,West Caldwell
+43,b,250,0.4788,49462.4055,0.4788,49462.4055,North Caldwell,West Caldwell,West Caldwell
+43,b,275,0.4542,47252.1605,0.4542,47252.1605,North Caldwell,West Caldwell,West Caldwell
+43,b,300,0.3819,46062.0286,0.3819,46062.0286,North Caldwell,West Caldwell,West Caldwell
+43,b,325,0.3666,43838.7052,0.3666,43838.7052,North Caldwell,West Caldwell,West Caldwell
+43,b,350,0.3172,41772.3224,0.3172,41772.3224,North Caldwell,West Caldwell,West Caldwell
+43,b,375,0.373,32957.4992,0.373,32957.4992,North Caldwell,West Caldwell,West Caldwell
+44,a,0,0.5197,89089.8747,0.6214,71721.7958,North Caldwell,Fairfield,North Caldwell
+44,a,25,0.3487,87768.9591,0.4396,67183.6005,North Caldwell,Fairfield,North Caldwell
+44,a,50,0.2884,87010.4135,0.3495,66673.5439,North Caldwell,Fairfield,North Caldwell
+44,a,75,0.3481,83740.8203,0.406,64999.5122,North Caldwell,Fairfield,North Caldwell
+44,a,100,0.3997,83296.1556,0.4758,65444.1769,North Caldwell,Fairfield,North Caldwell
+44,a,125,0.3896,82576.8451,0.457,67196.6788,North Caldwell,Fairfield,North Caldwell
+44,a,150,0.4072,81700.5942,0.4624,68164.4784,North Caldwell,Fairfield,North Caldwell
+44,a,175,0.4636,79856.5436,0.5539,64554.8476,North Caldwell,Fairfield,North Caldwell
+44,a,200,0.3596,80314.2867,0.4547,59964.3388,North Caldwell,Fairfield,North Caldwell
+44,a,225,0.315,79477.2708,0.4279,56577.0402,North Caldwell,Fairfield,North Caldwell
+44,a,250,0.3339,78457.1577,0.424,56563.9619,North Caldwell,Fairfield,North Caldwell
+44,a,275,0.3186,78156.3552,0.4245,56655.5105,North Caldwell,Fairfield,North Caldwell
+44,a,300,0.371,79137.2331,0.4936,57257.1156,North Caldwell,Fairfield,North Caldwell
+44,a,325,0.4437,78117.12,0.5819,58185.6801,North Caldwell,Fairfield,North Caldwell
+44,a,350,0.4041,73173.4952,0.5213,54968.4004,North Caldwell,Fairfield,North Caldwell
+44,a,375,0.3817,69590.0211,0.4969,51293.3777,North Caldwell,Fairfield,North Caldwell
+44,b,0,0.5945,88331.3291,0.7029,71787.1877,North Caldwell,Fairfield,Fairfield
+44,b,25,0.509,84669.3848,0.6149,66765.0926,North Caldwell,Fairfield,Fairfield
+44,b,50,0.4301,82550.6884,0.5376,64227.8883,North Caldwell,Fairfield,Fairfield
+44,b,75,0.4061,79189.5466,0.4977,62750.0321,North Caldwell,Fairfield,Fairfield
+44,b,100,0.3958,78483.3145,0.4724,62593.0917,North Caldwell,Fairfield,Fairfield
+44,b,125,0.3421,77947.1012,0.4044,62514.6214,North Caldwell,Fairfield,Fairfield
+44,b,150,0.3202,77358.5744,0.3808,61965.3298,North Caldwell,Fairfield,Fairfield
+44,b,175,0.286,75671.4643,0.3344,61520.6651,North Caldwell,Fairfield,Fairfield
+44,b,200,0.3091,75579.9157,0.3365,62344.6026,North Caldwell,Fairfield,Fairfield
+44,b,225,0.2774,74860.6052,0.2971,62645.4052,North Caldwell,Fairfield,Fairfield
+44,b,250,0.2516,73748.9436,0.2726,59768.1632,North Caldwell,Fairfield,Fairfield
+44,b,275,0.1752,73160.4168,0.1911,61049.8437,North Caldwell,Fairfield,Fairfield
+44,b,300,0.2275,73225.8087,0.2539,62697.7186,North Caldwell,Fairfield,Fairfield
+44,b,325,0.2766,71630.2472,0.2994,63560.8912,North Caldwell,Fairfield,Fairfield
+44,b,350,0.1991,70427.0369,0.2062,65901.92,North Caldwell,Fairfield,Fairfield
+44,b,375,0.2038,69812.3534,0.2054,68896.8673,North Caldwell,Fairfield,Fairfield
+45,a,0,0.719,165899.1575,0.5957,113193.3156,West Caldwell,Fairfield,West Caldwell
+45,a,25,0.6401,159883.1061,0.494,108131.9854,West Caldwell,Fairfield,West Caldwell
+45,a,50,0.5914,158784.5228,0.4185,103842.2791,West Caldwell,Fairfield,West Caldwell
+45,a,75,0.5434,155214.127,0.3292,99905.6889,West Caldwell,Fairfield,West Caldwell
+45,a,100,0.5227,150087.4049,0.2893,96923.82,West Caldwell,Fairfield,West Caldwell
+45,a,125,0.5303,154808.6975,0.293,98283.9707,West Caldwell,Fairfield,West Caldwell
+45,a,150,0.5128,151486.7908,0.2994,95956.0204,West Caldwell,Fairfield,West Caldwell
+45,a,175,0.4856,149355.016,0.2702,93431.8945,West Caldwell,Fairfield,West Caldwell
+45,a,200,0.4546,143705.1591,0.2881,91117.0225,West Caldwell,Fairfield,West Caldwell
+45,a,225,0.4648,145169.9368,0.3398,91940.96,West Caldwell,Fairfield,West Caldwell
+45,a,250,0.4484,143665.9239,0.314,90593.8876,West Caldwell,Fairfield,West Caldwell
+45,a,275,0.4498,142397.3218,0.3085,87795.1158,West Caldwell,Fairfield,West Caldwell
+45,a,300,0.4495,140684.055,0.2918,85166.3629,West Caldwell,Fairfield,West Caldwell
+45,a,325,0.452,137924.5183,0.2753,81844.4563,West Caldwell,Fairfield,West Caldwell
+45,a,350,0.407,138931.553,0.2476,79281.0952,West Caldwell,Fairfield,West Caldwell
+45,a,375,0.3994,139520.0798,0.276,78666.4117,West Caldwell,Fairfield,West Caldwell
+45,b,0,0.701,166016.8628,0.5643,112199.3593,West Caldwell,Fairfield,Fairfield
+45,b,25,0.6401,160131.5951,0.507,113585.6668,West Caldwell,Fairfield,Fairfield
+45,b,50,0.6336,159137.6388,0.5342,120726.4582,West Caldwell,Fairfield,Fairfield
+45,b,75,0.6315,155671.8701,0.5464,124571.4998,West Caldwell,Fairfield,Fairfield
+45,b,100,0.5937,150675.9317,0.5003,121301.9066,West Caldwell,Fairfield,Fairfield
+45,b,125,0.5752,155344.9107,0.4736,124597.6566,West Caldwell,Fairfield,Fairfield
+45,b,150,0.5232,153513.9386,0.4068,121498.0822,West Caldwell,Fairfield,Fairfield
+45,b,175,0.5164,152506.9039,0.3991,119863.2856,West Caldwell,Fairfield,Fairfield
+45,b,200,0.5285,149132.6837,0.4099,118856.251,West Caldwell,Fairfield,Fairfield
+45,b,225,0.5471,151970.6906,0.4315,117718.4325,West Caldwell,Fairfield,Fairfield
+45,b,250,0.5143,151146.7531,0.3967,115246.6201,West Caldwell,Fairfield,Fairfield
+45,b,275,0.4824,149289.6242,0.3571,117914.6081,West Caldwell,Fairfield,Fairfield
+45,b,300,0.4833,144463.7047,0.3663,117718.4325,West Caldwell,Fairfield,Fairfield
+45,b,325,0.4485,139180.0421,0.3284,113389.4912,West Caldwell,Fairfield,Fairfield
+45,b,350,0.412,137662.9509,0.275,110067.5845,West Caldwell,Fairfield,Fairfield
+45,b,375,0.4006,136616.6811,0.2707,111035.3841,West Caldwell,Fairfield,Fairfield
+46,a,0,0.3683,63521.6561,0.3685,63247.0103,South Orange,Newark,South Orange
+46,a,25,0.2635,58316.4638,0.2635,58316.4638,South Orange,Newark,South Orange
+46,a,50,0.2866,56315.4728,0.2866,56315.4728,South Orange,Newark,South Orange
+46,a,75,0.3297,52797.3905,0.3297,52797.3905,South Orange,Newark,South Orange
+46,a,100,0.3285,51358.7695,0.3285,51358.7695,South Orange,Newark,South Orange
+46,a,125,0.3815,49370.8569,0.3815,49370.8569,South Orange,Newark,South Orange
+46,a,150,0.3577,48337.6654,0.3577,48337.6654,South Orange,Newark,South Orange
+46,a,175,0.3679,45748.1476,0.3679,45748.1476,South Orange,Newark,South Orange
+46,a,200,0.34,44466.4671,0.34,44466.4671,South Orange,Newark,South Orange
+46,a,225,0.2672,43119.3947,0.2672,43119.3947,South Orange,Newark,South Orange
+46,a,250,0.3195,40974.5416,0.3195,40974.5416,South Orange,Newark,South Orange
+46,a,275,0.31,38934.3155,0.31,38934.3155,South Orange,Newark,South Orange
+46,a,300,0.2724,37155.6568,0.2724,37155.6568,South Orange,Newark,South Orange
+46,a,325,0.2067,35246.2144,0.207,35063.1172,South Orange,Newark,South Orange
+46,a,350,0.2111,33389.0855,0.2139,31728.1321,South Orange,Newark,South Orange
+46,a,375,0.3239,32264.3454,0.3287,30838.8028,South Orange,Newark,South Orange
+46,b,0,0.2627,64528.6908,0.2524,56681.6672,South Orange,Newark,Newark
+46,b,25,0.2122,60958.2951,0.2042,53673.6415,South Orange,Newark,Newark
+46,b,50,0.3504,60579.0223,0.3561,54105.2278,South Orange,Newark,Newark
+46,b,75,0.2479,58355.6989,0.2443,51777.2775,South Orange,Newark,Newark
+46,b,100,0.162,58211.8368,0.155,51384.9263,South Orange,Newark,Newark
+46,b,125,0.1897,57217.8805,0.1718,50168.6376,South Orange,Newark,Newark
+46,b,150,0.208,57100.1751,0.1798,49893.9918,South Orange,Newark,Newark
+46,b,175,0.2178,55491.5353,0.1835,48389.9789,South Orange,Newark,Newark
+46,b,200,0.2707,55308.4381,0.2316,49174.6813,South Orange,Newark,Newark
+46,b,225,0.2502,54785.3032,0.2173,50024.7755,South Orange,Newark,Newark
+46,b,250,0.2349,53438.2308,0.1958,49972.462,South Orange,Newark,Newark
+46,b,275,0.2217,52444.2745,0.2126,50129.4025,South Orange,Newark,Newark
+46,b,300,0.171,50011.6971,0.1671,49148.5245,South Orange,Newark,Newark
+46,b,325,0.1555,43054.0029,0.1555,43054.0029,South Orange,Newark,Newark
+46,b,350,0.149,38175.7699,0.149,38175.7699,South Orange,Newark,Newark
+46,b,375,0.2293,29544.0439,0.2293,29544.0439,South Orange,Newark,Newark
+47,a,0,0.5715,50482.5186,0.5714,50469.4402,South Orange,West Orange,South Orange
+47,a,25,0.4247,47055.9849,0.4247,47055.9849,South Orange,West Orange,South Orange
+47,a,50,0.4669,47474.4928,0.4669,47474.4928,South Orange,West Orange,South Orange
+47,a,75,0.4443,45041.9155,0.4443,45041.9155,South Orange,West Orange,South Orange
+47,a,100,0.4731,45748.1476,0.4731,45748.1476,South Orange,West Orange,South Orange
+47,a,125,0.4284,43498.6675,0.4284,43498.6675,South Orange,West Orange,South Orange
+47,a,150,0.4343,43877.9404,0.4343,43877.9404,South Orange,West Orange,South Orange
+47,a,175,0.4943,41641.5386,0.4943,41641.5386,South Orange,West Orange,South Orange
+47,a,200,0.4954,42347.7708,0.4954,42347.7708,South Orange,West Orange,South Orange
+47,a,225,0.5509,41092.247,0.5509,41092.247,South Orange,West Orange,South Orange
+47,a,250,0.5774,40229.0744,0.5774,40229.0744,South Orange,West Orange,South Orange
+47,a,275,0.4608,38999.7073,0.4608,38999.7073,South Orange,West Orange,South Orange
+47,a,300,0.5312,38385.0238,0.5312,38385.0238,South Orange,West Orange,South Orange
+47,a,325,0.5267,38411.1806,0.5267,38411.1806,South Orange,West Orange,South Orange
+47,a,350,0.4676,36554.0517,0.4676,36554.0517,South Orange,West Orange,South Orange
+47,a,375,0.4915,36750.2272,0.4915,36750.2272,South Orange,West Orange,South Orange
+47,b,0,0.4906,51371.8479,0.4863,50940.2616,South Orange,West Orange,West Orange
+47,b,25,0.4023,48180.725,0.3905,47252.1605,South Orange,West Orange,West Orange
+47,b,50,0.4137,49122.3678,0.3964,47709.9036,South Orange,West Orange,West Orange
+47,b,75,0.5079,47330.6307,0.5027,43917.1755,South Orange,West Orange,West Orange
+47,b,100,0.5298,48651.5464,0.5474,41693.8521,South Orange,West Orange,West Orange
+47,b,125,0.3766,46912.1228,0.3731,38450.4157,South Orange,West Orange,West Orange
+47,b,150,0.3995,47736.0603,0.3947,38241.1617,South Orange,West Orange,West Orange
+47,b,175,0.44,46009.7151,0.4236,35939.3681,South Orange,West Orange,West Orange
+47,b,200,0.4269,47121.3768,0.4083,36671.757,South Orange,West Orange,West Orange
+47,b,225,0.4256,46859.8093,0.3878,36527.8949,South Orange,West Orange,West Orange
+47,b,250,0.4411,46048.9502,0.3882,35978.6033,South Orange,West Orange,West Orange
+47,b,275,0.463,45957.4016,0.4166,35978.6033,South Orange,West Orange,West Orange
+47,b,300,0.498,46323.596,0.4401,35926.2898,South Orange,West Orange,West Orange
+47,b,325,0.4699,46676.7121,0.3972,36253.2491,South Orange,West Orange,West Orange
+47,b,350,0.4953,45839.6963,0.4255,35376.9981,South Orange,West Orange,West Orange
+47,b,375,0.4666,46663.6337,0.3555,35468.5467,South Orange,West Orange,West Orange
+48,a,0,0.475,153016.9604,0.4858,145274.5638,Livingston,West Orange,Livingston
+48,a,25,0.3352,143679.0023,0.3286,137715.2644,Livingston,West Orange,Livingston
+48,a,50,0.3507,145235.3287,0.3419,140121.6849,Livingston,West Orange,Livingston
+48,a,75,0.3324,142004.9706,0.3304,138146.8507,Livingston,West Orange,Livingston
+48,a,100,0.3144,143430.5132,0.3178,140670.9766,Livingston,West Orange,Livingston
+48,a,125,0.3695,140056.2931,0.3728,138107.6155,Livingston,West Orange,Livingston
+48,a,150,0.3711,139140.807,0.3708,138853.0828,Livingston,West Orange,Livingston
+48,a,175,0.354,135518.0978,0.354,135518.0978,Livingston,West Orange,Livingston
+48,a,200,0.3178,137100.5808,0.3162,136773.6215,Livingston,West Orange,Livingston
+48,a,225,0.3729,137571.4023,0.363,135361.1573,Livingston,West Orange,Livingston
+48,a,250,0.3979,133320.9311,0.38,129253.5572,Livingston,West Orange,Livingston
+48,a,275,0.3762,131359.1752,0.3485,125382.3589,Livingston,West Orange,Livingston
+48,a,300,0.4252,129436.6545,0.3876,121485.0039,Livingston,West Orange,Livingston
+48,a,325,0.4395,128795.8142,0.3941,118960.8779,Livingston,West Orange,Livingston
+48,a,350,0.4685,125434.6724,0.4156,113677.2154,Livingston,West Orange,Livingston
+48,a,375,0.446,125199.2617,0.3794,111493.1271,Livingston,West Orange,Livingston
+48,b,0,0.5732,153278.5279,0.5884,145967.7175,Livingston,West Orange,West Orange
+48,b,25,0.4098,143705.1591,0.4192,136747.4648,Livingston,West Orange,West Orange
+48,b,50,0.3019,145143.78,0.3023,138238.3993,Livingston,West Orange,West Orange
+48,b,75,0.3092,141717.2464,0.3097,135321.9222,Livingston,West Orange,West Orange
+48,b,100,0.3393,142410.4002,0.3423,136865.1701,Livingston,West Orange,West Orange
+48,b,125,0.3006,139441.6096,0.3044,133896.3795,Livingston,West Orange,West Orange
+48,b,150,0.3262,139245.434,0.3307,133203.2258,Livingston,West Orange,West Orange
+48,b,175,0.328,135884.2922,0.3295,129933.6326,Livingston,West Orange,West Orange
+48,b,200,0.4037,137453.6969,0.4117,131319.9401,Livingston,West Orange,West Orange
+48,b,225,0.4261,138683.0639,0.4369,130718.335,Livingston,West Orange,West Orange
+48,b,250,0.4453,135518.0978,0.4582,127736.466,Livingston,West Orange,West Orange
+48,b,275,0.4604,134746.4738,0.4736,126755.5881,Livingston,West Orange,West Orange
+48,b,300,0.4522,133765.5958,0.4537,125827.0236,Livingston,West Orange,West Orange
+48,b,325,0.4028,133961.7714,0.4002,126193.218,Livingston,West Orange,West Orange
+48,b,350,0.4003,131058.3727,0.4015,123433.6814,Livingston,West Orange,West Orange
+48,b,375,0.5301,131149.9213,0.5441,122923.6249,Livingston,West Orange,West Orange

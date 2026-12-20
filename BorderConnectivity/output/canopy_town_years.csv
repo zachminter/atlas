@@ -1,0 +1,903 @@
+year,town,canopy
+1985,Glen Ridge,47.86
+1985,Irvington,13.82
+1985,Roseland,50.21
+1985,Belleville,19.78
+1985,Bloomfield,24.7
+1985,Caldwell,49.48
+1985,Cedar Grove,48.62
+1985,City of Orange,25.3
+1985,East Orange,19.82
+1985,Essex Fells,71.63
+1985,Millburn,57.24
+1985,Verona,47.46
+1985,Maplewood,49.35
+1985,Montclair,50.37
+1985,North Caldwell,56.56
+1985,Nutley,31.78
+1985,West Caldwell,47.09
+1985,South Orange,44.75
+1985,Fairfield,39.87
+1985,Livingston,51.96
+1985,Newark,8.76
+1985,West Orange,49.71
+1986,Glen Ridge,47.79
+1986,Irvington,14.2
+1986,Roseland,50.32
+1986,Belleville,19.91
+1986,Bloomfield,24.83
+1986,Caldwell,49.02
+1986,Cedar Grove,48.25
+1986,City of Orange,25.39
+1986,East Orange,19.99
+1986,Essex Fells,71.52
+1986,Millburn,57.19
+1986,Verona,47.42
+1986,Maplewood,49.38
+1986,Montclair,50.21
+1986,North Caldwell,55.95
+1986,Nutley,31.74
+1986,West Caldwell,47.22
+1986,South Orange,44.63
+1986,Fairfield,40.45
+1986,Livingston,51.9
+1986,Newark,8.92
+1986,West Orange,49.69
+1987,Glen Ridge,48.16
+1987,Irvington,14.3
+1987,Roseland,50.58
+1987,Belleville,19.89
+1987,Bloomfield,24.8
+1987,Caldwell,48.74
+1987,Cedar Grove,48.34
+1987,City of Orange,25.48
+1987,East Orange,20.04
+1987,Essex Fells,71.52
+1987,Millburn,57.34
+1987,Verona,47.49
+1987,Maplewood,49.49
+1987,Montclair,50.31
+1987,North Caldwell,55.99
+1987,Nutley,31.73
+1987,West Caldwell,47.48
+1987,South Orange,44.89
+1987,Fairfield,41.21
+1987,Livingston,51.93
+1987,Newark,8.94
+1987,West Orange,49.67
+1988,Glen Ridge,48.71
+1988,Irvington,14.38
+1988,Roseland,50.62
+1988,Belleville,19.86
+1988,Bloomfield,24.88
+1988,Caldwell,48.75
+1988,Cedar Grove,48.38
+1988,City of Orange,25.65
+1988,East Orange,20.12
+1988,Essex Fells,71.76
+1988,Millburn,57.47
+1988,Verona,47.47
+1988,Maplewood,49.65
+1988,Montclair,50.38
+1988,North Caldwell,55.98
+1988,Nutley,31.72
+1988,West Caldwell,47.49
+1988,South Orange,45.15
+1988,Fairfield,41.85
+1988,Livingston,51.91
+1988,Newark,8.94
+1988,West Orange,49.56
+1989,Glen Ridge,49.28
+1989,Irvington,14.47
+1989,Roseland,49.92
+1989,Belleville,19.83
+1989,Bloomfield,25.0
+1989,Caldwell,48.7
+1989,Cedar Grove,48.41
+1989,City of Orange,25.86
+1989,East Orange,20.28
+1989,Essex Fells,71.94
+1989,Millburn,57.63
+1989,Verona,47.48
+1989,Maplewood,49.74
+1989,Montclair,50.44
+1989,North Caldwell,56.33
+1989,Nutley,31.61
+1989,West Caldwell,47.52
+1989,South Orange,45.7
+1989,Fairfield,42.37
+1989,Livingston,51.79
+1989,Newark,8.96
+1989,West Orange,49.53
+1990,Glen Ridge,49.28
+1990,Irvington,14.71
+1990,Roseland,50.1
+1990,Belleville,19.9
+1990,Bloomfield,25.11
+1990,Caldwell,48.27
+1990,Cedar Grove,48.43
+1990,City of Orange,25.91
+1990,East Orange,20.4
+1990,Essex Fells,72.0
+1990,Millburn,57.67
+1990,Verona,47.56
+1990,Maplewood,49.74
+1990,Montclair,50.37
+1990,North Caldwell,56.3
+1990,Nutley,31.51
+1990,West Caldwell,47.56
+1990,South Orange,45.66
+1990,Fairfield,42.89
+1990,Livingston,51.63
+1990,Newark,9.06
+1990,West Orange,49.49
+1991,Glen Ridge,49.06
+1991,Irvington,14.79
+1991,Roseland,50.38
+1991,Belleville,19.9
+1991,Bloomfield,25.13
+1991,Caldwell,48.03
+1991,Cedar Grove,48.56
+1991,City of Orange,25.9
+1991,East Orange,20.45
+1991,Essex Fells,72.21
+1991,Millburn,57.75
+1991,Verona,47.63
+1991,Maplewood,49.75
+1991,Montclair,50.2
+1991,North Caldwell,56.49
+1991,Nutley,31.32
+1991,West Caldwell,47.78
+1991,South Orange,45.58
+1991,Fairfield,43.25
+1991,Livingston,51.65
+1991,Newark,9.05
+1991,West Orange,49.46
+1992,Glen Ridge,47.97
+1992,Irvington,14.61
+1992,Roseland,50.51
+1992,Belleville,19.74
+1992,Bloomfield,25.0
+1992,Caldwell,47.33
+1992,Cedar Grove,48.54
+1992,City of Orange,25.55
+1992,East Orange,20.14
+1992,Essex Fells,72.18
+1992,Millburn,57.62
+1992,Verona,47.47
+1992,Maplewood,49.47
+1992,Montclair,49.47
+1992,North Caldwell,56.12
+1992,Nutley,30.85
+1992,West Caldwell,47.73
+1992,South Orange,44.95
+1992,Fairfield,43.49
+1992,Livingston,51.66
+1992,Newark,8.88
+1992,West Orange,49.22
+1993,Glen Ridge,47.84
+1993,Irvington,14.63
+1993,Roseland,50.51
+1993,Belleville,19.69
+1993,Bloomfield,25.03
+1993,Caldwell,47.27
+1993,Cedar Grove,48.67
+1993,City of Orange,25.46
+1993,East Orange,20.14
+1993,Essex Fells,72.26
+1993,Millburn,57.7
+1993,Verona,47.54
+1993,Maplewood,49.49
+1993,Montclair,49.36
+1993,North Caldwell,56.24
+1993,Nutley,30.71
+1993,West Caldwell,48.02
+1993,South Orange,44.99
+1993,Fairfield,43.94
+1993,Livingston,51.77
+1993,Newark,8.82
+1993,West Orange,49.09
+1994,Glen Ridge,47.84
+1994,Irvington,14.72
+1994,Roseland,50.65
+1994,Belleville,19.7
+1994,Bloomfield,25.08
+1994,Caldwell,47.17
+1994,Cedar Grove,48.81
+1994,City of Orange,25.42
+1994,East Orange,20.26
+1994,Essex Fells,72.37
+1994,Millburn,57.78
+1994,Verona,47.58
+1994,Maplewood,49.59
+1994,Montclair,49.26
+1994,North Caldwell,56.31
+1994,Nutley,30.59
+1994,West Caldwell,48.31
+1994,South Orange,45.13
+1994,Fairfield,44.54
+1994,Livingston,51.94
+1994,Newark,8.86
+1994,West Orange,49.09
+1995,Glen Ridge,47.96
+1995,Irvington,14.74
+1995,Roseland,50.66
+1995,Belleville,19.7
+1995,Bloomfield,25.03
+1995,Caldwell,47.19
+1995,Cedar Grove,48.93
+1995,City of Orange,25.43
+1995,East Orange,20.29
+1995,Essex Fells,72.52
+1995,Millburn,57.88
+1995,Verona,47.64
+1995,Maplewood,49.34
+1995,Montclair,49.21
+1995,North Caldwell,56.41
+1995,Nutley,30.51
+1995,West Caldwell,48.55
+1995,South Orange,45.36
+1995,Fairfield,44.97
+1995,Livingston,52.09
+1995,Newark,8.84
+1995,West Orange,49.2
+1996,Glen Ridge,48.11
+1996,Irvington,14.78
+1996,Roseland,50.84
+1996,Belleville,19.72
+1996,Bloomfield,25.05
+1996,Caldwell,47.16
+1996,Cedar Grove,48.96
+1996,City of Orange,25.44
+1996,East Orange,20.36
+1996,Essex Fells,72.42
+1996,Millburn,57.97
+1996,Verona,47.53
+1996,Maplewood,49.37
+1996,Montclair,49.22
+1996,North Caldwell,56.2
+1996,Nutley,30.44
+1996,West Caldwell,48.7
+1996,South Orange,45.61
+1996,Fairfield,45.24
+1996,Livingston,52.28
+1996,Newark,8.89
+1996,West Orange,49.23
+1997,Glen Ridge,47.86
+1997,Irvington,14.75
+1997,Roseland,51.12
+1997,Belleville,19.68
+1997,Bloomfield,25.04
+1997,Caldwell,47.09
+1997,Cedar Grove,48.93
+1997,City of Orange,25.35
+1997,East Orange,20.41
+1997,Essex Fells,72.23
+1997,Millburn,57.99
+1997,Verona,47.54
+1997,Maplewood,49.38
+1997,Montclair,49.11
+1997,North Caldwell,56.12
+1997,Nutley,30.22
+1997,West Caldwell,48.48
+1997,South Orange,45.69
+1997,Fairfield,45.49
+1997,Livingston,52.36
+1997,Newark,8.78
+1997,West Orange,49.09
+1998,Glen Ridge,47.68
+1998,Irvington,14.76
+1998,Roseland,51.3
+1998,Belleville,19.55
+1998,Bloomfield,24.97
+1998,Caldwell,47.03
+1998,Cedar Grove,48.68
+1998,City of Orange,25.21
+1998,East Orange,20.4
+1998,Essex Fells,72.07
+1998,Millburn,57.84
+1998,Verona,47.45
+1998,Maplewood,49.25
+1998,Montclair,48.85
+1998,North Caldwell,55.86
+1998,Nutley,30.13
+1998,West Caldwell,48.54
+1998,South Orange,45.6
+1998,Fairfield,45.61
+1998,Livingston,52.15
+1998,Newark,8.66
+1998,West Orange,48.62
+1999,Glen Ridge,47.57
+1999,Irvington,14.84
+1999,Roseland,51.46
+1999,Belleville,19.5
+1999,Bloomfield,25.02
+1999,Caldwell,46.99
+1999,Cedar Grove,48.65
+1999,City of Orange,25.16
+1999,East Orange,20.5
+1999,Essex Fells,72.06
+1999,Millburn,57.69
+1999,Verona,47.52
+1999,Maplewood,49.17
+1999,Montclair,48.72
+1999,North Caldwell,55.88
+1999,Nutley,30.01
+1999,West Caldwell,48.73
+1999,South Orange,45.63
+1999,Fairfield,45.75
+1999,Livingston,52.19
+1999,Newark,8.62
+1999,West Orange,48.05
+2000,Glen Ridge,47.52
+2000,Irvington,14.89
+2000,Roseland,51.11
+2000,Belleville,19.55
+2000,Bloomfield,25.03
+2000,Caldwell,46.38
+2000,Cedar Grove,48.77
+2000,City of Orange,25.07
+2000,East Orange,20.53
+2000,Essex Fells,72.03
+2000,Millburn,57.59
+2000,Verona,47.59
+2000,Maplewood,49.15
+2000,Montclair,48.58
+2000,North Caldwell,55.88
+2000,Nutley,29.84
+2000,West Caldwell,48.83
+2000,South Orange,45.69
+2000,Fairfield,45.75
+2000,Livingston,52.22
+2000,Newark,8.57
+2000,West Orange,47.9
+2001,Glen Ridge,47.32
+2001,Irvington,14.92
+2001,Roseland,50.33
+2001,Belleville,19.53
+2001,Bloomfield,25.03
+2001,Caldwell,46.07
+2001,Cedar Grove,48.85
+2001,City of Orange,24.91
+2001,East Orange,20.5
+2001,Essex Fells,71.89
+2001,Millburn,57.49
+2001,Verona,47.56
+2001,Maplewood,49.09
+2001,Montclair,48.44
+2001,North Caldwell,55.95
+2001,Nutley,29.62
+2001,West Caldwell,48.94
+2001,South Orange,45.62
+2001,Fairfield,45.86
+2001,Livingston,52.12
+2001,Newark,8.5
+2001,West Orange,47.75
+2002,Glen Ridge,47.16
+2002,Irvington,14.97
+2002,Roseland,50.27
+2002,Belleville,19.46
+2002,Bloomfield,25.04
+2002,Caldwell,45.91
+2002,Cedar Grove,48.81
+2002,City of Orange,24.75
+2002,East Orange,20.41
+2002,Essex Fells,71.76
+2002,Millburn,57.44
+2002,Verona,47.6
+2002,Maplewood,49.0
+2002,Montclair,48.26
+2002,North Caldwell,55.99
+2002,Nutley,29.5
+2002,West Caldwell,49.02
+2002,South Orange,45.67
+2002,Fairfield,45.88
+2002,Livingston,51.86
+2002,Newark,8.4
+2002,West Orange,47.81
+2003,Glen Ridge,46.86
+2003,Irvington,15.03
+2003,Roseland,50.37
+2003,Belleville,19.42
+2003,Bloomfield,25.05
+2003,Caldwell,45.77
+2003,Cedar Grove,48.31
+2003,City of Orange,24.64
+2003,East Orange,20.39
+2003,Essex Fells,71.55
+2003,Millburn,57.33
+2003,Verona,47.53
+2003,Maplewood,48.86
+2003,Montclair,47.91
+2003,North Caldwell,55.78
+2003,Nutley,29.38
+2003,West Caldwell,48.99
+2003,South Orange,45.61
+2003,Fairfield,45.79
+2003,Livingston,51.73
+2003,Newark,8.41
+2003,West Orange,47.7
+2004,Glen Ridge,46.77
+2004,Irvington,14.97
+2004,Roseland,50.51
+2004,Belleville,19.36
+2004,Bloomfield,25.0
+2004,Caldwell,45.72
+2004,Cedar Grove,48.23
+2004,City of Orange,24.45
+2004,East Orange,20.27
+2004,Essex Fells,71.45
+2004,Millburn,57.24
+2004,Verona,47.4
+2004,Maplewood,48.77
+2004,Montclair,47.7
+2004,North Caldwell,55.69
+2004,Nutley,29.28
+2004,West Caldwell,49.04
+2004,South Orange,45.13
+2004,Fairfield,45.82
+2004,Livingston,51.7
+2004,Newark,8.36
+2004,West Orange,47.57
+2005,Glen Ridge,46.51
+2005,Irvington,14.86
+2005,Roseland,50.33
+2005,Belleville,19.12
+2005,Bloomfield,24.95
+2005,Caldwell,45.45
+2005,Cedar Grove,48.0
+2005,City of Orange,23.96
+2005,East Orange,19.95
+2005,Essex Fells,70.98
+2005,Millburn,56.94
+2005,Verona,46.84
+2005,Maplewood,48.46
+2005,Montclair,47.36
+2005,North Caldwell,55.59
+2005,Nutley,29.09
+2005,West Caldwell,49.01
+2005,South Orange,44.92
+2005,Fairfield,45.87
+2005,Livingston,51.38
+2005,Newark,8.18
+2005,West Orange,46.22
+2006,Glen Ridge,46.52
+2006,Irvington,14.86
+2006,Roseland,50.14
+2006,Belleville,18.99
+2006,Bloomfield,24.98
+2006,Caldwell,45.27
+2006,Cedar Grove,47.94
+2006,City of Orange,23.83
+2006,East Orange,19.75
+2006,Essex Fells,70.7
+2006,Millburn,56.81
+2006,Verona,46.77
+2006,Maplewood,48.36
+2006,Montclair,47.16
+2006,North Caldwell,55.23
+2006,Nutley,28.98
+2006,West Caldwell,49.05
+2006,South Orange,44.95
+2006,Fairfield,45.98
+2006,Livingston,51.43
+2006,Newark,8.14
+2006,West Orange,45.79
+2007,Glen Ridge,46.42
+2007,Irvington,14.86
+2007,Roseland,50.24
+2007,Belleville,18.94
+2007,Bloomfield,24.98
+2007,Caldwell,44.86
+2007,Cedar Grove,47.9
+2007,City of Orange,23.75
+2007,East Orange,19.61
+2007,Essex Fells,70.32
+2007,Millburn,56.7
+2007,Verona,45.98
+2007,Maplewood,48.31
+2007,Montclair,46.96
+2007,North Caldwell,54.63
+2007,Nutley,28.93
+2007,West Caldwell,49.07
+2007,South Orange,45.05
+2007,Fairfield,46.05
+2007,Livingston,51.45
+2007,Newark,8.14
+2007,West Orange,45.81
+2008,Glen Ridge,46.39
+2008,Irvington,14.9
+2008,Roseland,50.27
+2008,Belleville,18.96
+2008,Bloomfield,25.05
+2008,Caldwell,44.7
+2008,Cedar Grove,47.91
+2008,City of Orange,23.71
+2008,East Orange,19.6
+2008,Essex Fells,70.05
+2008,Millburn,56.6
+2008,Verona,45.51
+2008,Maplewood,48.23
+2008,Montclair,46.87
+2008,North Caldwell,54.47
+2008,Nutley,28.92
+2008,West Caldwell,49.09
+2008,South Orange,45.16
+2008,Fairfield,46.21
+2008,Livingston,51.44
+2008,Newark,8.19
+2008,West Orange,45.84
+2009,Glen Ridge,46.34
+2009,Irvington,14.89
+2009,Roseland,50.0
+2009,Belleville,18.99
+2009,Bloomfield,25.09
+2009,Caldwell,44.5
+2009,Cedar Grove,47.75
+2009,City of Orange,23.62
+2009,East Orange,19.57
+2009,Essex Fells,69.72
+2009,Millburn,56.39
+2009,Verona,45.41
+2009,Maplewood,48.15
+2009,Montclair,46.7
+2009,North Caldwell,54.4
+2009,Nutley,28.87
+2009,West Caldwell,48.87
+2009,South Orange,45.19
+2009,Fairfield,46.24
+2009,Livingston,51.39
+2009,Newark,8.22
+2009,West Orange,45.84
+2010,Glen Ridge,46.28
+2010,Irvington,14.88
+2010,Roseland,49.97
+2010,Belleville,18.91
+2010,Bloomfield,25.06
+2010,Caldwell,44.31
+2010,Cedar Grove,47.63
+2010,City of Orange,23.57
+2010,East Orange,19.55
+2010,Essex Fells,69.19
+2010,Millburn,56.19
+2010,Verona,45.08
+2010,Maplewood,48.01
+2010,Montclair,46.5
+2010,North Caldwell,54.26
+2010,Nutley,28.75
+2010,West Caldwell,48.68
+2010,South Orange,45.1
+2010,Fairfield,46.29
+2010,Livingston,51.29
+2010,Newark,8.24
+2010,West Orange,45.62
+2011,Glen Ridge,46.22
+2011,Irvington,14.95
+2011,Roseland,49.94
+2011,Belleville,18.88
+2011,Bloomfield,25.01
+2011,Caldwell,43.99
+2011,Cedar Grove,47.54
+2011,City of Orange,23.5
+2011,East Orange,19.63
+2011,Essex Fells,68.6
+2011,Millburn,55.91
+2011,Verona,44.91
+2011,Maplewood,47.88
+2011,Montclair,46.29
+2011,North Caldwell,54.07
+2011,Nutley,28.69
+2011,West Caldwell,48.43
+2011,South Orange,45.05
+2011,Fairfield,46.3
+2011,Livingston,51.23
+2011,Newark,8.26
+2011,West Orange,45.49
+2012,Glen Ridge,45.85
+2012,Irvington,15.03
+2012,Roseland,49.65
+2012,Belleville,18.81
+2012,Bloomfield,24.89
+2012,Caldwell,43.5
+2012,Cedar Grove,47.07
+2012,City of Orange,23.38
+2012,East Orange,19.65
+2012,Essex Fells,67.44
+2012,Millburn,55.44
+2012,Verona,44.35
+2012,Maplewood,47.69
+2012,Montclair,45.8
+2012,North Caldwell,53.06
+2012,Nutley,28.6
+2012,West Caldwell,48.01
+2012,South Orange,44.76
+2012,Fairfield,46.26
+2012,Livingston,50.89
+2012,Newark,8.29
+2012,West Orange,45.17
+2013,Glen Ridge,45.53
+2013,Irvington,15.09
+2013,Roseland,49.34
+2013,Belleville,18.77
+2013,Bloomfield,24.83
+2013,Caldwell,43.05
+2013,Cedar Grove,46.92
+2013,City of Orange,23.26
+2013,East Orange,19.62
+2013,Essex Fells,66.01
+2013,Millburn,54.75
+2013,Verona,43.94
+2013,Maplewood,47.49
+2013,Montclair,45.49
+2013,North Caldwell,52.64
+2013,Nutley,28.5
+2013,West Caldwell,47.62
+2013,South Orange,44.48
+2013,Fairfield,46.16
+2013,Livingston,50.5
+2013,Newark,8.34
+2013,West Orange,44.94
+2014,Glen Ridge,45.11
+2014,Irvington,15.09
+2014,Roseland,48.82
+2014,Belleville,18.48
+2014,Bloomfield,24.4
+2014,Caldwell,42.41
+2014,Cedar Grove,46.5
+2014,City of Orange,22.96
+2014,East Orange,19.56
+2014,Essex Fells,64.66
+2014,Millburn,53.8
+2014,Verona,43.2
+2014,Maplewood,46.96
+2014,Montclair,44.98
+2014,North Caldwell,51.93
+2014,Nutley,28.31
+2014,West Caldwell,46.84
+2014,South Orange,44.16
+2014,Fairfield,45.86
+2014,Livingston,49.98
+2014,Newark,8.28
+2014,West Orange,44.34
+2015,Glen Ridge,44.78
+2015,Irvington,14.86
+2015,Roseland,48.5
+2015,Belleville,18.25
+2015,Bloomfield,24.22
+2015,Caldwell,41.77
+2015,Cedar Grove,46.24
+2015,City of Orange,22.55
+2015,East Orange,19.28
+2015,Essex Fells,63.95
+2015,Millburn,53.3
+2015,Verona,42.91
+2015,Maplewood,46.64
+2015,Montclair,44.61
+2015,North Caldwell,51.38
+2015,Nutley,28.2
+2015,West Caldwell,46.46
+2015,South Orange,43.75
+2015,Fairfield,45.72
+2015,Livingston,49.6
+2015,Newark,8.16
+2015,West Orange,43.8
+2016,Glen Ridge,44.64
+2016,Irvington,14.28
+2016,Roseland,48.7
+2016,Belleville,17.96
+2016,Bloomfield,24.11
+2016,Caldwell,41.29
+2016,Cedar Grove,46.14
+2016,City of Orange,21.86
+2016,East Orange,18.61
+2016,Essex Fells,63.86
+2016,Millburn,53.03
+2016,Verona,42.97
+2016,Maplewood,46.21
+2016,Montclair,44.66
+2016,North Caldwell,51.6
+2016,Nutley,27.82
+2016,West Caldwell,46.54
+2016,South Orange,43.42
+2016,Fairfield,46.09
+2016,Livingston,49.41
+2016,Newark,7.92
+2016,West Orange,43.6
+2017,Glen Ridge,44.15
+2017,Irvington,13.97
+2017,Roseland,48.56
+2017,Belleville,17.61
+2017,Bloomfield,23.88
+2017,Caldwell,40.86
+2017,Cedar Grove,45.74
+2017,City of Orange,21.45
+2017,East Orange,18.13
+2017,Essex Fells,63.33
+2017,Millburn,52.67
+2017,Verona,42.51
+2017,Maplewood,45.92
+2017,Montclair,44.18
+2017,North Caldwell,51.1
+2017,Nutley,27.44
+2017,West Caldwell,46.36
+2017,South Orange,42.97
+2017,Fairfield,45.85
+2017,Livingston,49.13
+2017,Newark,7.75
+2017,West Orange,43.28
+2018,Glen Ridge,43.63
+2018,Irvington,13.82
+2018,Roseland,48.26
+2018,Belleville,17.33
+2018,Bloomfield,23.76
+2018,Caldwell,40.23
+2018,Cedar Grove,44.99
+2018,City of Orange,21.0
+2018,East Orange,17.71
+2018,Essex Fells,62.83
+2018,Millburn,52.24
+2018,Verona,41.8
+2018,Maplewood,45.68
+2018,Montclair,43.51
+2018,North Caldwell,49.83
+2018,Nutley,26.9
+2018,West Caldwell,45.92
+2018,South Orange,42.52
+2018,Fairfield,45.61
+2018,Livingston,48.71
+2018,Newark,7.66
+2018,West Orange,42.94
+2019,Glen Ridge,43.27
+2019,Irvington,13.62
+2019,Roseland,47.96
+2019,Belleville,17.12
+2019,Bloomfield,23.57
+2019,Caldwell,40.04
+2019,Cedar Grove,44.89
+2019,City of Orange,20.6
+2019,East Orange,17.38
+2019,Essex Fells,62.52
+2019,Millburn,51.97
+2019,Verona,41.57
+2019,Maplewood,45.5
+2019,Montclair,43.23
+2019,North Caldwell,49.58
+2019,Nutley,26.69
+2019,West Caldwell,45.54
+2019,South Orange,42.21
+2019,Fairfield,45.49
+2019,Livingston,48.39
+2019,Newark,7.58
+2019,West Orange,42.68
+2020,Glen Ridge,42.94
+2020,Irvington,13.33
+2020,Roseland,47.71
+2020,Belleville,16.87
+2020,Bloomfield,23.41
+2020,Caldwell,39.74
+2020,Cedar Grove,44.83
+2020,City of Orange,20.08
+2020,East Orange,16.97
+2020,Essex Fells,62.28
+2020,Millburn,51.65
+2020,Verona,41.36
+2020,Maplewood,45.21
+2020,Montclair,42.86
+2020,North Caldwell,49.4
+2020,Nutley,26.42
+2020,West Caldwell,45.25
+2020,South Orange,41.67
+2020,Fairfield,45.36
+2020,Livingston,48.06
+2020,Newark,7.48
+2020,West Orange,42.39
+2021,Glen Ridge,42.61
+2021,Irvington,12.98
+2021,Roseland,47.54
+2021,Belleville,16.21
+2021,Bloomfield,23.31
+2021,Caldwell,39.43
+2021,Cedar Grove,44.77
+2021,City of Orange,19.6
+2021,East Orange,16.58
+2021,Essex Fells,62.02
+2021,Millburn,51.28
+2021,Verona,41.25
+2021,Maplewood,44.86
+2021,Montclair,42.58
+2021,North Caldwell,49.31
+2021,Nutley,26.26
+2021,West Caldwell,44.97
+2021,South Orange,41.09
+2021,Fairfield,45.32
+2021,Livingston,47.72
+2021,Newark,7.38
+2021,West Orange,42.23
+2022,Glen Ridge,42.3
+2022,Irvington,12.68
+2022,Roseland,47.31
+2022,Belleville,15.69
+2022,Bloomfield,23.21
+2022,Caldwell,38.96
+2022,Cedar Grove,44.7
+2022,City of Orange,19.21
+2022,East Orange,16.12
+2022,Essex Fells,61.63
+2022,Millburn,50.82
+2022,Verona,40.98
+2022,Maplewood,44.55
+2022,Montclair,42.24
+2022,North Caldwell,49.15
+2022,Nutley,26.07
+2022,West Caldwell,44.54
+2022,South Orange,40.45
+2022,Fairfield,44.91
+2022,Livingston,47.34
+2022,Newark,7.25
+2022,West Orange,41.91
+2023,Glen Ridge,42.08
+2023,Irvington,12.42
+2023,Roseland,47.15
+2023,Belleville,15.4
+2023,Bloomfield,23.23
+2023,Caldwell,38.65
+2023,Cedar Grove,44.34
+2023,City of Orange,18.86
+2023,East Orange,15.77
+2023,Essex Fells,61.39
+2023,Millburn,50.56
+2023,Verona,40.8
+2023,Maplewood,44.3
+2023,Montclair,41.95
+2023,North Caldwell,49.13
+2023,Nutley,25.92
+2023,West Caldwell,44.37
+2023,South Orange,40.0
+2023,Fairfield,44.88
+2023,Livingston,47.17
+2023,Newark,7.19
+2023,West Orange,41.71
+2024,Glen Ridge,41.89
+2024,Irvington,12.18
+2024,Roseland,46.8
+2024,Belleville,15.21
+2024,Bloomfield,23.15
+2024,Caldwell,38.49
+2024,Cedar Grove,44.3
+2024,City of Orange,18.45
+2024,East Orange,15.42
+2024,Essex Fells,61.13
+2024,Millburn,50.32
+2024,Verona,40.63
+2024,Maplewood,44.13
+2024,Montclair,41.7
+2024,North Caldwell,49.18
+2024,Nutley,25.77
+2024,West Caldwell,44.2
+2024,South Orange,39.74
+2024,Fairfield,44.75
+2024,Livingston,47.0
+2024,Newark,7.11
+2024,West Orange,41.61
+2025,Glen Ridge,40.95
+2025,Irvington,11.91
+2025,Roseland,46.4
+2025,Belleville,14.86
+2025,Bloomfield,22.68
+2025,Caldwell,37.77
+2025,Cedar Grove,43.7
+2025,City of Orange,17.82
+2025,East Orange,14.86
+2025,Essex Fells,60.12
+2025,Millburn,49.55
+2025,Verona,39.63
+2025,Maplewood,43.64
+2025,Montclair,40.71
+2025,North Caldwell,48.68
+2025,Nutley,24.95
+2025,West Caldwell,43.69
+2025,South Orange,39.22
+2025,Fairfield,44.36
+2025,Livingston,46.05
+2025,Newark,6.99
+2025,West Orange,41.24

@@ -1,0 +1,107 @@
+equalized valuations: 2004 - 2026 (23 years)
+        poorer         richer  ev_2004  ev_peak  ev_max_year  ev_2026  inc_first_year  inc_first  inc_1970  inc_2020  tax_1997  tax_2025
+   East Orange     Glen Ridge     5.59     5.59         2004     5.00            1950       1.46      1.91      4.17      1.39      1.28
+City of Orange      Montclair     4.24     4.90         2020     4.10            1950       1.15      1.73      3.53      1.35      1.74
+     Irvington      Maplewood     3.85     5.04         2019     3.46            1960       1.49      1.77      3.53      1.47      1.20
+City of Orange   South Orange     3.57     4.12         2020     3.19            1950       1.44      2.17      3.58      1.16      1.52
+   East Orange   South Orange     4.31     4.31         2004     3.16            1950       1.28      2.00      2.97      1.38      1.17
+   West Orange       Millburn     3.06     3.79         2017     3.07            1960       1.71      1.47      2.11      1.67      1.96
+City of Orange    West Orange     3.34     3.34         2004     2.65            1950       1.40      1.72      2.49      1.31      1.22
+      Caldwell    Essex Fells     2.91     2.96         2005     2.60            1990       2.18       NaN      2.15      1.55      1.20
+    Bloomfield     Glen Ridge     2.05     2.56         2021     2.53            1950       1.32      1.52      2.41      0.93      1.06
+     Maplewood       Millburn     3.05     3.20         2014     2.47            1960       1.57      1.34      1.37      1.80      1.55
+        Newark      Maplewood     2.76     3.95         2022     2.41            1960       1.81      2.23      4.11      1.03      0.76
+        Newark   South Orange     2.94     4.03         2022     2.33            1950       1.49      2.57      3.85      0.98      0.75
+      Caldwell North Caldwell     1.73     2.32         2026     2.32            1990       1.99       NaN      1.89      1.24      1.27
+   West Orange    Essex Fells     2.86     2.98         2005     2.22            1990       1.93       NaN      2.06      1.87      1.63
+    Bloomfield      Montclair     1.87     2.13         2018     2.06            1950       0.93      1.27      1.69      1.07      1.11
+   West Orange     Livingston     1.81     2.14         2018     1.98            1960       1.07      1.31      1.68      1.32      1.64
+   East Orange     Bloomfield     2.72     2.72         2004     1.97            1950       1.11      1.25      1.73      1.50      1.21
+      Caldwell  West Caldwell     1.45     1.90         2026     1.90            1950       1.16      1.36      1.25      1.01      1.08
+ West Caldwell      Fairfield     1.84     2.04         2020     1.87            1960       0.96      1.03      0.77      1.44      1.27
+   West Orange       Roseland     2.23     2.53         2005     1.80            1960       1.15      1.21      1.37      1.39      1.70
+        Verona    Essex Fells     2.32     2.41         2005     1.71            1990       1.82       NaN      1.64      1.52      1.18
+   Cedar Grove North Caldwell     1.35     1.69         2023     1.56            1990       1.65       NaN      1.28      0.98      1.10
+    Livingston       Millburn     1.69     1.83         2017     1.55            1960       1.59      1.12      1.26      1.27      1.20
+   West Orange      Montclair     1.27     1.69         2023     1.54            1950       0.82      1.01      1.42      1.03      1.43
+North Caldwell      Fairfield     1.54     1.69         2020     1.53            1990       0.70       NaN      0.51      1.16      1.08
+        Verona North Caldwell     1.38     1.62         2023     1.52            1990       1.66       NaN      1.44      1.23      1.25
+        Newark     Bloomfield     1.86     2.33         2022     1.46            1950       1.28      1.61      2.24      1.06      0.77
+     Irvington         Newark     1.39     1.50         2017     1.43            1950       0.76      0.80      0.86      1.43      1.58
+    Belleville         Nutley     1.94     1.94         2004     1.43            1950       1.19      1.14      1.41      1.16      1.12
+ West Caldwell    Essex Fells     2.01     2.12         2005     1.37            1990       1.53       NaN      1.73      1.53      1.11
+   East Orange         Newark     1.46     1.46         2004     1.36            1950       0.86      0.78      0.77      1.41      1.56
+        Newark     Belleville     1.56     2.01         2022     1.31            1950       1.24      1.57      1.87      1.00      0.68
+   West Orange         Verona     1.24     1.42         2022     1.30            1950       1.05      1.03      1.26      1.22      1.39
+    Bloomfield         Nutley     1.62     1.62         2004     1.29            1950       1.14      1.11      1.18      1.09      0.99
+   West Orange      Maplewood     1.00     1.36         2024     1.25            1960       1.09      1.10      1.54      0.93      1.27
+      Roseland    Essex Fells     1.29     1.33         2025     1.23            1990       1.69       NaN      1.50      1.34      0.96
+     Montclair     Glen Ridge     1.10     1.24         2021     1.23            1950       1.41      1.20      1.42      0.86      0.96
+ West Caldwell North Caldwell     1.19     1.33         2024     1.22            1990       1.40       NaN      1.52      1.24      1.18
+   Cedar Grove      Montclair     1.01     1.29         2024     1.22            1960       1.33      0.96      1.00      0.67      0.90
+   West Orange   South Orange     1.07     1.42         2023     1.20            1950       1.02      1.26      1.44      0.89      1.25
+        Verona      Montclair     1.02     1.24         2025     1.19            1950       0.78      0.98      1.13      0.84      1.03
+North Caldwell    Essex Fells     1.68     1.69         2005     1.12            1990       1.10       NaN      1.14      1.24      0.94
+ West Caldwell       Roseland     1.56     1.80         2005     1.11            1960       1.12      1.05      1.15      1.14      1.15
+    Belleville     Bloomfield     1.19     1.20         2018     1.11            1950       1.04      1.02      1.20      1.06      1.13
+      Roseland     Livingston     0.81     1.11         2025     1.10            1960       0.93      1.08      1.23      0.95      0.97
+   Cedar Grove         Verona     0.98     1.05         2024     1.03            1960       1.24      0.98      0.89      0.80      0.88
+City of Orange    East Orange     0.83     1.23         2021     1.01            1950       1.12      1.08      1.21      0.84      1.30
+     Maplewood   South Orange     1.06     1.11         2010     0.97            1960       1.36      1.15      0.94      0.95      0.99
+
+        poorer         richer  walk_open  commute_share  crosses  ev_pc_ratio  school_local_ratio  income_ratio  canopy_ratio  stays  state_aid_poorer  state_aid_richer
+   East Orange   South Orange        NaN           1.01     1.01         3.13                4.64          3.23          5.55   4.02              0.83              0.26
+City of Orange      Montclair        NaN           0.85     0.85         3.89                7.50          2.86          1.53   3.36              0.87              0.26
+     Irvington      Maplewood       0.98           1.01     1.00         3.05                6.91          2.82          1.60   3.12              0.86              0.26
+   East Orange     Glen Ridge       0.86           0.75     0.80         4.54                4.76          4.11          1.01   3.08              0.83              0.25
+City of Orange   South Orange       1.12           1.00     1.06         3.16                6.37          3.72          1.11   3.02              0.87              0.26
+        Newark   South Orange       0.83           0.90     0.86         2.55                5.92          3.77          1.44   3.01              0.85              0.26
+        Newark      Maplewood       1.00           0.96     0.98         2.49                5.92          3.33          1.08   2.70              0.85              0.26
+City of Orange    West Orange       0.81           0.95     0.88         2.52                7.38          2.46          1.12   2.68              0.87              0.35
+   East Orange     Bloomfield       1.12           0.79     0.94         1.89                3.03          1.70          1.62   1.99              0.83              0.48
+        Newark     Bloomfield       1.18           0.80     0.97         1.54                3.87          1.99          1.10   1.90              0.85              0.48
+    Bloomfield     Glen Ridge       1.04           0.97     1.00         2.41                1.57          2.41          1.36   1.88              0.48              0.25
+      Caldwell    Essex Fells       0.79           1.07     0.92         2.42                1.17          2.58          1.33   1.76              0.23              0.24
+   West Orange       Millburn        NaN           1.21     1.21         3.13                1.03          1.93          1.36   1.70              0.35              0.26
+      Caldwell North Caldwell        NaN           1.19     1.19         2.22                1.11          2.15          1.53   1.69              0.23              0.20
+        Newark     Belleville       0.95           0.90     0.92         1.37                2.90          1.73          1.14   1.67              0.85              0.64
+    Bloomfield      Montclair       0.73           1.14     0.91         2.04                1.80          1.46          1.35   1.64              0.48              0.26
+North Caldwell    Essex Fells        NaN           0.94     0.94         1.09                1.06          1.20          4.34   1.57              0.20              0.24
+   West Orange    Essex Fells       0.79           0.99     0.88         2.14                1.08          1.93          1.31   1.55              0.35              0.24
+    Belleville         Nutley       0.90           1.00     0.95         1.47                1.56          1.33          1.66   1.50              0.64              0.35
+   West Orange       Roseland        NaN           0.99     0.99         1.74                1.07          1.27          2.11   1.49              0.35              0.24
+ West Caldwell    Essex Fells       0.58           1.06     0.78         1.35                1.17          1.58          1.81   1.46              0.23              0.24
+     Maplewood       Millburn       0.94           1.14     1.04         2.57                1.12          1.44          1.01   1.43              0.26              0.26
+        Verona    Essex Fells       0.83           1.11     0.96         1.73                1.29          1.54          1.20   1.43              0.26              0.24
+   West Orange     Livingston       1.21           1.17     1.19         1.94                1.12          1.77          1.00   1.40              0.35              0.26
+      Caldwell  West Caldwell       0.85           1.17     1.00         1.79                1.00          1.64          1.17   1.36              0.23              0.23
+        Verona North Caldwell       0.99           1.10     1.04         1.58                1.22          1.29          1.20   1.31              0.26              0.20
+North Caldwell      Fairfield       0.54           1.30     0.84         1.44                1.08          1.80          1.05   1.31              0.20              0.24
+      Roseland     Livingston       0.42           1.02     0.65         1.11                1.20          1.40          1.54   1.30              0.24              0.26
+   Cedar Grove North Caldwell       0.47           1.22     0.76         1.63                1.02          1.38          1.24   1.30              0.24              0.20
+      Roseland    Essex Fells       0.66           1.23     0.90         1.23                1.02          1.52          1.40   1.28              0.24              0.24
+ West Caldwell      Fairfield       0.69           1.18     0.90         1.78                1.03          1.37          1.06   1.28              0.23              0.24
+     Montclair     Glen Ridge       1.00           0.99     0.99         1.18                1.15          1.65          1.03   1.23              0.26              0.25
+   West Orange   South Orange       0.75           1.03     0.88         1.25                1.16          1.51          1.05   1.23              0.35              0.26
+    Belleville     Bloomfield       0.98           0.85     0.91         1.12                1.33          1.15          1.25   1.21              0.64              0.48
+     Irvington         Newark       1.06           1.05     1.05         1.23                1.17          1.18          1.23   1.20              0.86              0.85
+ West Caldwell North Caldwell       0.99           1.12     1.05         1.24                1.11          1.31          1.15   1.20              0.23              0.20
+   East Orange         Newark       1.02           0.98     1.00         1.23                1.28          1.17          1.12   1.20              0.83              0.85
+   West Orange         Verona       1.01           0.93     0.97         1.24                1.19          1.25          1.12   1.20              0.35              0.26
+    Livingston       Millburn       0.73           1.34     0.99         1.62                1.08          1.09          1.07   1.19              0.26              0.26
+   West Orange      Maplewood        NaN           1.06     1.06         1.22                1.16          1.34          1.07   1.19              0.35              0.26
+City of Orange    East Orange       0.87           0.94     0.90         1.01                1.37          1.15          1.24   1.18              0.87              0.83
+    Bloomfield         Nutley       0.56           1.06     0.77         1.31                1.17          1.16          1.08   1.18              0.48              0.35
+   West Orange      Montclair       0.77           0.92     0.84         1.54                1.02          1.16          1.04   1.17              0.35              0.26
+   Cedar Grove         Verona       0.95           1.12     1.03         1.03                1.20          1.07          1.38   1.16              0.24              0.26
+     Maplewood   South Orange       0.95           1.08     1.02         1.03                1.00          1.13          1.44   1.14              0.26              0.26
+        Verona      Montclair       0.58           1.01     0.77         1.24                1.21          1.07          1.01   1.13              0.26              0.26
+   Cedar Grove      Montclair       0.75           1.15     0.93         1.28                1.01          1.00          1.12   1.10              0.24              0.26
+ West Caldwell       Roseland       0.56           0.95     0.73         1.10                1.15          1.04          1.07   1.09              0.23              0.24
+quadrant
+open, similar      20
+translucent        14
+closed, similar     9
+closed, unequal     5
+
+48 borders with both scores; corr(log crosses, log stays) = 0.08

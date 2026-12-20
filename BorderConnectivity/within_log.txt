@@ -1,0 +1,38 @@
+[     0s] loading networks (from cache)
+[    27s] walk: 86,653 nodes; drive: 20,284 nodes
+[    38s] walk graph: 79,588 of 86,653 nodes in the main connected network
+[    41s] street detour: 14,249 intersections
+[    41s]   64 / 13,845
+[    42s]   3,264 / 13,845
+[    43s]   6,464 / 13,845
+[    45s]   9,664 / 13,845
+[    46s]   12,864 / 13,845
+[    46s] street detour done: 20,405 streets, county median 1.33
+[   150s] river pairs dropped: 95
+[   150s] highway pieces: 264, measured 139, median detour 1.83
+[   150s] reading census blocks
+[   151s] town summary:
+              town  pop2020    hfi  pieces_with_people  largest_piece_share  highway_km  highway_km_per_km2  street_detour_mean  share_streets_detour_over_2  intersections_per_km2
+8      East Orange    69612  0.674                   4                0.392         6.2                0.61                1.32                        0.000                   64.1
+20          Newark   311549  0.638                   9                0.517        55.9                0.89                1.33                        0.020                   50.1
+4       Bloomfield    53105  0.569                   3                0.522         7.0                0.51                1.41                        0.043                   54.0
+21     West Orange    48843  0.499                   2                0.520         5.8                0.19                1.60                        0.135                   31.0
+7   City of Orange    34447  0.491                   2                0.567         1.7                0.30                1.31                        0.000                   61.6
+1        Irvington    61176  0.482                   2                0.595         4.9                0.66                1.31                        0.000                   76.8
+2         Roseland     6299  0.361                   2                0.763         3.8                0.41                1.70                        0.200                   27.4
+18       Fairfield     7872  0.061                   2                0.968         7.1                0.27                1.75                        0.214                   13.0
+15          Nutley    30143  0.023                   2                0.988         3.0                0.34                1.37                        0.004                   60.9
+0       Glen Ridge     7802  0.000                   1                1.000         0.0                0.00                1.32                        0.000                   42.4
+5         Caldwell     9027  0.000                   1                1.000         0.0                0.00                1.38                        0.010                   44.9
+3       Belleville    38222  0.000                   1                1.000         3.1                0.36                1.43                        0.026                   62.2
+6      Cedar Grove    12980  0.000                   1                1.000         0.0                0.00                1.62                        0.146                   26.0
+9      Essex Fells     2244  0.000                   1                1.000         0.0                0.00                1.56                        0.134                   20.6
+13       Montclair    40921  0.000                   1                1.000         0.0                0.00                1.36                        0.008                   41.7
+12       Maplewood    25684  0.000                   1                1.000         0.0                0.00                1.33                        0.009                   47.4
+11          Verona    14572  0.000                   1                1.000         0.0                0.00                1.43                        0.038                   35.9
+10        Millburn    21710  0.000                   1                1.000         3.0                0.12                1.49                        0.040                   30.2
+17    South Orange    18484  0.000                   1                1.000         0.0                0.00                1.44                        0.059                   48.8
+16   West Caldwell    11012  0.000                   1                1.000         0.0                0.00                1.47                        0.035                   20.4
+14  North Caldwell     6694  0.000                   1                1.000         0.0                0.00                1.89                        0.316                   24.7
+19      Livingston    31330  0.000                   2                1.000         1.2                0.03                1.55                        0.098                   25.2
+[   151s] done

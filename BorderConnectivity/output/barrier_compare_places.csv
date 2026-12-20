@@ -1,0 +1,60 @@
+kind,place,category,pairs,median_detour,control_pairs,control_median,excess,mean_detour,share_over_1_5,share_over_2
+border,Roseland | Livingston,border and highway,11.0,5.0,11.0,1.47,3.401,4.282,0.909,0.909
+highway,Garden State Parkway in Nutley/Bloomfield,border and highway,10.0,4.868,19.0,1.427,3.412,4.299,1.0,1.0
+highway,Interstate 280 in Roseland/Livingston,border and highway,8.0,4.323,4.0,2.538,1.703,3.797,1.0,0.875
+border,Bloomfield | Nutley,border and highway,15.0,3.721,8.0,1.422,2.617,3.414,0.867,0.867
+highway,Interstate 280 in West Orange,highway only,24.0,3.588,30.0,1.595,2.249,3.316,0.833,0.583
+border,North Caldwell | Fairfield,border only,27.0,3.544,19.0,1.919,1.847,3.148,0.815,0.593
+border,Cedar Grove | North Caldwell,border only,33.0,3.317,20.0,1.562,2.124,3.391,0.97,0.818
+border,Roseland | Livingston,border only,14.0,2.808,13.0,1.557,1.804,2.645,0.643,0.643
+border,Verona | Montclair,border only,24.0,2.606,24.0,1.524,1.71,2.753,0.75,0.542
+border,Livingston | West Orange,border only,33.0,2.526,26.0,3.053,0.827,2.916,0.758,0.606
+border,West Caldwell | Fairfield,border only,33.0,2.362,33.0,1.638,1.442,2.962,0.545,0.515
+border,Cedar Grove | Montclair,border only,28.0,2.361,21.0,1.776,1.329,2.735,0.821,0.75
+border,Essex Fells | West Orange,border only,7.0,2.285,5.0,1.81,1.263,2.054,0.714,0.571
+border,Roseland | Essex Fells,border only,18.0,2.281,18.0,1.513,1.508,2.122,0.667,0.556
+highway,Interstate 80 in Fairfield,highway only,9.0,2.197,11.0,1.724,1.274,2.112,0.778,0.556
+border,Montclair | West Orange,border only,32.0,2.185,31.0,1.685,1.296,2.124,0.625,0.562
+border,Essex Fells | West Caldwell,border only,5.0,2.177,3.0,1.255,1.735,2.305,1.0,0.6
+border,Roseland | West Caldwell,border only,11.0,2.126,9.0,1.197,1.776,2.425,0.909,0.545
+border,Verona | North Caldwell,border only,13.0,2.123,3.0,2.108,1.007,2.24,0.615,0.538
+highway,New Jersey Turnpike in Newark,highway only,19.0,2.051,4.0,1.877,1.093,2.498,0.737,0.526
+border,Caldwell | Essex Fells,border only,20.0,1.997,17.0,1.572,1.27,2.3,0.65,0.5
+border,South Orange | West Orange,border only,13.0,1.916,11.0,1.44,1.331,1.945,0.615,0.462
+border,Bloomfield | Montclair,border only,19.0,1.897,15.0,1.385,1.369,2.053,0.789,0.474
+highway,Garden State Parkway in Bloomfield,highway only,41.0,1.893,57.0,1.519,1.246,2.552,0.683,0.463
+border,Millburn | Livingston,border only,14.0,1.877,12.0,1.374,1.365,2.144,0.643,0.5
+border,North Caldwell | West Caldwell,border only,21.0,1.808,12.0,1.791,1.009,2.014,0.762,0.429
+border,South Orange | Newark,border only,22.0,1.794,26.0,1.482,1.211,2.029,0.591,0.455
+border,Irvington | Newark,border and highway,8.0,1.743,16.0,1.417,1.23,1.967,0.75,0.25
+highway,Interstate 78 in Newark,highway only,31.0,1.737,50.0,1.278,1.359,1.878,0.677,0.419
+border,Essex Fells | Verona,border only,8.0,1.722,3.0,1.433,1.202,2.215,0.625,0.375
+highway,Interstate 280 in Livingston/Roseland,border and highway,7.0,1.721,5.0,1.315,1.309,2.533,0.571,0.429
+highway,Garden State Parkway in East Orange,highway only,29.0,1.671,39.0,1.364,1.225,1.731,0.621,0.31
+highway,Interstate 280 in Roseland,highway only,9.0,1.669,7.0,3.91,0.427,1.705,0.667,0.222
+border,Bloomfield | Nutley,border only,20.0,1.628,15.0,1.231,1.322,1.77,0.65,0.25
+highway,Garden State Parkway in Irvington,highway only,39.0,1.605,49.0,1.333,1.204,1.654,0.59,0.205
+highway,Garden State Parkway in Newark,highway only,6.0,1.583,6.0,2.334,0.678,1.754,0.667,0.333
+border,City of Orange | West Orange,border only,40.0,1.581,42.0,1.283,1.233,1.684,0.6,0.2
+border,Caldwell | West Caldwell,border only,42.0,1.577,35.0,1.346,1.172,1.635,0.571,0.19
+border,City of Orange | East Orange,border only,42.0,1.467,53.0,1.274,1.151,1.532,0.429,0.071
+border,Belleville | Bloomfield,border only,35.0,1.46,29.0,1.429,1.022,1.946,0.486,0.371
+border,Belleville | Nutley,border only,28.0,1.445,34.0,1.299,1.112,1.697,0.429,0.25
+border,Maplewood | South Orange,border only,36.0,1.438,34.0,1.373,1.048,1.76,0.444,0.306
+border,Cedar Grove | Verona,border only,28.0,1.418,28.0,1.346,1.053,1.927,0.464,0.25
+border,Millburn | Maplewood,border only,18.0,1.408,13.0,1.324,1.063,2.03,0.333,0.333
+border,Irvington | Maplewood,border only,22.0,1.378,39.0,1.354,1.018,1.498,0.409,0.136
+border,Bloomfield | East Orange,border only,12.0,1.358,13.0,1.521,0.893,1.334,0.167,0.0
+border,Maplewood | Newark,border only,11.0,1.349,9.0,1.349,1.0,1.642,0.273,0.182
+border,Belleville | Newark,border only,24.0,1.341,23.0,1.279,1.048,1.385,0.208,0.083
+border,Glen Ridge | East Orange,border only,5.0,1.323,3.0,1.132,1.169,1.29,0.0,0.0
+border,Verona | West Orange,border only,13.0,1.323,12.0,1.342,0.986,1.532,0.385,0.154
+border,Glen Ridge | Montclair,border only,37.0,1.308,45.0,1.301,1.005,1.468,0.324,0.108
+highway,Interstate 78 in Newark/Irvington,border and highway,6.0,1.273,15.0,1.374,0.926,1.553,0.333,0.167
+highway,Route 21 in Newark,highway only,7.0,1.269,23.0,1.255,1.011,1.391,0.429,0.0
+border,East Orange | Newark,border only,42.0,1.246,41.0,1.268,0.983,1.325,0.143,0.095
+border,Glen Ridge | Bloomfield,border only,40.0,1.232,31.0,1.281,0.961,1.324,0.25,0.0
+highway,Interstate 280 in Newark,highway only,6.0,1.21,11.0,1.191,1.016,1.276,0.167,0.0
+border,City of Orange | South Orange,border only,11.0,1.206,13.0,1.349,0.894,1.326,0.273,0.091
+border,Irvington | Newark,border only,60.0,1.193,65.0,1.31,0.911,1.327,0.25,0.083
+border,Bloomfield | Newark,border only,5.0,1.017,4.0,1.201,0.846,1.206,0.2,0.0

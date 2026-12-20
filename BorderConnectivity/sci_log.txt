@@ -1,0 +1,35 @@
+C:\Users\ztm2107\AppData\Local\Temp\claude\s\860639877505\scratchpad\osmenv\Lib\site-packages\geopandas\tools\overlay.py:386: UserWarning: `keep_geom_type=True` in overlay resulted in 657 dropped geometries of different geometry types than df1 has. Set `keep_geom_type=False` to retain all geometries
+  result = _collection_extract(result, geom_type, keep_geom_type_warning)
+[     2s] 31 Essex ZIP codes, 519 within 30 km
+[     7s]   read us_zcta_shard_0.csv: 13,920 rows kept so far
+[    13s]   read us_zcta_shard_1.csv: 13,920 rows kept so far
+[    18s]   read us_zcta_shard_2.csv: 13,920 rows kept so far
+[    25s]   read us_zcta_shard_3.csv: 13,920 rows kept so far
+[    32s]   read us_zcta_shard_4.csv: 13,920 rows kept so far
+[    36s]   read us_zcta_shard_5.csv: 13,920 rows kept so far
+[    41s]   read us_zcta_shard_6.csv: 13,920 rows kept so far
+[    47s]   read us_zcta_shard_7.csv: 13,920 rows kept so far
+[    50s]   read us_zcta_shard_8.csv: 13,920 rows kept so far
+[    55s]   read us_zcta_shard_9.csv: 13,920 rows kept so far
+[    55s] 13,890 ties from Essex ZIP codes to ZIP codes within 30 km
+[    56s] model distance: n=435, R2=0.566
+[    56s]     const      b=+16.295 (se 0.147, t +110.8) = +1193073253.4% per unit
+[    56s]     log_d      b=-1.769 (se 0.071, t -25.0) = -83.0% per unit
+[    56s] model distance + highways: n=435, R2=0.577
+[    56s]     const      b=+16.270 (se 0.147, t +110.6) = +1164056760.9% per unit
+[    56s]     log_d      b=-1.650 (se 0.082, t -20.2) = -80.8% per unit
+[    56s]     highways   b=-0.191 (se 0.059, t -3.2) = -17.4% per unit
+[    56s] model distance + highways + borders: n=435, R2=0.59
+[    56s]     const      b=+15.943 (se 0.179, t +89.1) = +839553872.4% per unit
+[    56s]     log_d      b=-1.485 (se 0.121, t -12.3) = -77.3% per unit
+[    56s]     highways   b=-0.222 (se 0.060, t -3.7) = -19.9% per unit
+[    56s]     borders    b=-0.008 (se 0.035, t -0.2) = -0.8% per unit
+[    56s]     same_town  b=+0.591 (se 0.136, t +4.4) = +80.6% per unit
+[    56s] model + ZIP fixed effects: n=435, R2=0.731
+[    56s]     const      b=+16.990 (se 0.303, t +56.0) = +2391984868.3% per unit
+[    56s]     log_d      b=-1.800 (se 0.125, t -14.4) = -83.5% per unit
+[    56s]     highways   b=+0.120 (se 0.060, t +2.0) = +12.8% per unit
+[    56s]     borders    b=-0.142 (se 0.035, t -4.1) = -13.2% per unit
+[    56s]     same_town  b=+1.020 (se 0.166, t +6.1) = +177.5% per unit
+[    56s] distance-only fit on all 13,890 ties: log SCI = 14.80 -1.20 log d
+[    56s] done

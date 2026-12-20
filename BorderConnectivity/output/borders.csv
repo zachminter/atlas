@@ -1,0 +1,81 @@
+town_a,town_b,kind,south_seven,length_km,drive_crossings,walk_crossings,drive_per_km,walk_per_km,detour_samples,detour_median,share_detour_over_2,sample_coverage,low_confidence,dead_ends_200m,intersections_per_km2_a,intersections_per_km2_b,along_highway,along_rail,along_park_cemetery,along_river
+Nutley,Lyndhurst,to Bergen County,False,2.03,1.0,1.0,0.49,0.49,18.0,3.8,0.83,0.89,False,4.0,41.44,49.11,0.22,0.0,0.0,1.0
+Belleville,North Arlington,to Bergen County,False,2.34,0.0,1.0,0.0,0.43,19.0,5.0,0.95,0.81,False,2.0,57.43,77.7,0.18,0.0,0.0,1.0
+Newark,East Newark,to Hudson County,True,0.84,1.0,1.0,1.19,1.19,6.0,2.13,0.5,0.72,False,0.0,81.28,44.6,0.16,0.1,0.0,1.0
+Newark,Harrison,to Hudson County,True,3.87,2.0,2.0,0.52,0.52,26.0,3.27,0.77,0.67,False,4.0,68.8,29.77,0.0,0.05,0.0,1.0
+Belleville,Kearny,to Hudson County,False,0.75,1.0,1.0,1.34,1.34,7.0,5.0,1.0,0.93,False,0.0,91.46,60.1,1.0,0.0,0.02,1.0
+Newark,Kearny,to Hudson County,True,8.25,1.0,0.0,0.12,0.0,46.0,5.0,1.0,0.56,False,7.0,22.35,22.76,0.13,0.02,0.0,0.91
+Newark,Jersey City,to Hudson County,True,1.16,0.0,0.0,0.0,0.0,0.0,,,0.0,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Newark,Bayonne,to Hudson County,True,3.51,0.0,0.0,0.0,0.0,0.0,,,0.0,True,0.0,0.0,0.0,0.0,0.04,0.0,0.0
+Fairfield,Lincoln Park,to Morris County,False,8.48,1.0,1.0,0.12,0.12,3.0,1.36,0.0,0.04,True,6.0,7.32,1.0,0.0,0.0,0.94,1.0
+Roseland,East Hanover,to Morris County,False,2.67,1.0,1.0,0.37,0.37,4.0,1.92,0.5,0.15,True,2.0,6.03,4.84,0.06,0.03,0.5,1.0
+Fairfield,Montville,to Morris County,False,14.26,3.0,6.0,0.21,0.42,9.0,2.17,0.67,0.06,True,11.0,3.91,13.22,0.04,0.0,0.39,0.92
+Livingston,Florham Park,to Morris County,False,6.27,1.0,1.0,0.16,0.16,2.0,3.06,0.5,0.03,True,2.0,0.77,6.63,0.0,0.0,0.27,1.0
+Millburn,Chatham,to Morris County,True,2.06,0.0,0.0,0.0,0.0,2.0,5.0,1.0,0.1,True,1.0,31.38,24.06,0.1,0.0,0.0,0.83
+Livingston,East Hanover,to Morris County,False,4.31,2.0,1.0,0.46,0.23,11.0,5.0,1.0,0.26,False,3.0,11.11,14.23,0.0,0.01,0.75,1.0
+Millburn,Florham Park,to Morris County,True,2.43,1.0,1.0,0.41,0.41,0.0,,,0.0,True,0.0,0.0,5.55,0.0,0.0,0.0,1.0
+West Caldwell,East Hanover,to Morris County,False,1.35,0.0,0.0,0.0,0.0,0.0,,,0.0,True,0.0,0.0,0.0,0.0,0.0,0.95,1.0
+Fairfield,East Hanover,to Morris County,False,0.45,0.0,0.0,0.0,0.0,0.0,,,0.0,True,0.0,0.0,0.0,0.0,0.0,0.75,1.0
+Montclair,Little Falls,to Passaic County,False,0.85,3.0,8.0,3.52,9.38,7.0,1.36,0.14,0.82,False,2.0,34.03,31.23,0.0,0.29,0.21,0.0
+North Caldwell,Little Falls,to Passaic County,False,0.76,9.0,9.0,11.82,11.82,7.0,1.36,0.0,0.92,False,9.0,54.56,116.72,0.0,0.0,0.0,0.09
+Cedar Grove,Little Falls,to Passaic County,False,4.21,19.0,25.0,4.51,5.94,27.0,1.78,0.41,0.64,False,22.0,30.08,45.06,0.0,0.11,0.0,0.0
+Nutley,Clifton,to Passaic County,False,3.4,13.0,26.0,3.83,7.66,28.0,1.84,0.46,0.82,False,20.0,41.31,33.02,0.05,0.04,0.04,0.11
+Bloomfield,Clifton,to Passaic County,False,2.08,2.0,13.0,0.96,6.25,16.0,1.9,0.44,0.77,False,7.0,37.02,23.75,0.09,0.0,0.55,0.0
+Montclair,Clifton,to Passaic County,False,1.95,2.0,13.0,1.03,6.68,18.0,1.91,0.44,0.92,False,11.0,40.41,36.4,0.0,0.0,0.34,0.0
+Fairfield,Wayne,to Passaic County,False,2.41,1.0,1.0,0.42,0.42,21.0,4.79,0.95,0.87,False,8.0,27.53,37.41,0.15,0.0,0.0,1.0
+Maplewood,Union,to Union County,True,2.65,23.0,29.0,8.69,10.95,24.0,1.32,0.17,0.91,False,9.0,72.78,72.96,0.0,0.0,0.0,0.0
+Irvington,Union,to Union County,True,1.01,8.0,9.0,7.92,8.91,7.0,1.57,0.14,0.69,False,6.0,76.03,48.4,0.11,0.0,0.0,0.0
+Newark,Hillside,to Union County,True,2.79,13.0,19.0,4.66,6.82,26.0,1.58,0.46,0.93,False,3.0,67.39,48.49,0.07,0.05,0.41,0.0
+Irvington,Hillside,to Union County,True,1.37,10.0,13.0,7.28,9.46,11.0,1.8,0.36,0.8,False,6.0,84.25,45.65,0.28,0.09,0.0,0.0
+Millburn,Union,to Union County,True,1.67,1.0,1.0,0.6,0.6,14.0,2.03,0.5,0.84,False,3.0,65.11,71.92,0.06,0.0,0.0,0.0
+Newark,Elizabeth,to Union County,True,7.18,18.0,20.0,2.51,2.79,27.0,2.84,0.59,0.38,False,7.0,23.31,12.36,0.04,0.06,0.45,0.09
+Millburn,Springfield,to Union County,True,3.56,14.0,23.0,3.94,6.47,27.0,2.87,0.81,0.76,False,16.0,45.68,50.76,0.3,0.0,0.1,0.03
+Millburn,Summit,to Union County,True,4.08,8.0,13.0,1.96,3.19,31.0,4.61,0.9,0.76,False,11.0,41.98,51.44,0.99,0.03,0.03,0.02
+Bloomfield,Newark,within Essex,True,0.84,3.0,4.0,3.56,4.75,5.0,1.03,0.0,0.59,False,0.0,96.08,69.01,0.0,0.0,0.0,0.0
+Caldwell,North Caldwell,within Essex,False,0.75,4.0,5.0,5.31,6.64,3.0,1.14,0.0,0.4,False,4.0,38.48,25.06,0.0,0.0,0.0,0.0
+Irvington,Newark,within Essex,True,8.88,56.0,66.0,6.3,7.43,78.0,1.26,0.21,0.88,False,20.0,74.99,68.38,0.12,0.0,0.06,0.0
+East Orange,Newark,within Essex,True,6.51,45.0,58.0,6.92,8.91,50.0,1.28,0.08,0.77,False,9.0,70.65,58.27,0.04,0.06,0.14,0.0
+City of Orange,South Orange,within Essex,True,1.74,11.0,11.0,6.31,6.31,11.0,1.32,0.0,0.63,False,5.0,52.16,54.06,0.0,0.07,0.0,0.0
+Verona,West Orange,within Essex,False,3.1,7.0,14.0,2.26,4.52,11.0,1.32,0.27,0.36,False,4.0,27.13,6.96,0.0,0.0,0.62,0.05
+East Orange,Glen Ridge,within Essex,True,0.63,5.0,7.0,7.95,11.13,6.0,1.33,0.0,0.95,False,3.0,78.63,53.7,0.0,0.0,0.0,0.0
+Bloomfield,Glen Ridge,within Essex,False,5.86,30.0,40.0,5.12,6.82,38.0,1.34,0.13,0.65,False,13.0,54.31,44.03,0.0,0.02,0.13,0.04
+Glen Ridge,Montclair,within Essex,False,5.1,30.0,37.0,5.88,7.26,44.0,1.36,0.23,0.86,False,16.0,42.15,49.13,0.0,0.04,0.05,0.04
+City of Orange,West Orange,within Essex,True,5.0,25.0,40.0,5.0,7.99,47.0,1.36,0.19,0.94,False,9.0,64.75,63.54,0.03,0.0,0.11,0.0
+Maplewood,Millburn,within Essex,True,4.09,15.0,30.0,3.67,7.34,18.0,1.38,0.28,0.44,False,4.0,19.83,20.57,0.0,0.03,0.7,0.22
+Maplewood,South Orange,within Essex,True,4.97,22.0,25.0,4.42,5.03,31.0,1.4,0.32,0.62,False,7.0,34.41,46.9,0.0,0.03,0.42,0.0
+Bloomfield,East Orange,within Essex,True,2.74,24.0,30.0,8.76,10.95,26.0,1.42,0.23,0.95,False,3.0,73.16,71.75,0.09,0.11,0.05,0.05
+Belleville,Newark,within Essex,True,4.93,27.0,31.0,5.47,6.28,44.0,1.45,0.23,0.89,False,24.0,58.67,49.36,0.03,0.03,0.3,0.47
+Belleville,Nutley,within Essex,False,3.06,19.0,26.0,6.21,8.5,28.0,1.49,0.32,0.91,False,28.0,58.04,59.75,0.04,0.0,0.0,0.07
+Caldwell,West Caldwell,within Essex,False,5.16,23.0,25.0,4.46,4.85,29.0,1.49,0.31,0.56,False,16.0,44.85,34.66,0.0,0.0,0.03,0.0
+Essex Fells,West Orange,within Essex,False,1.9,1.0,2.0,0.53,1.05,5.0,1.49,0.0,0.26,False,1.0,15.0,22.2,0.0,0.0,0.3,0.0
+Belleville,Bloomfield,within Essex,False,3.99,15.0,34.0,3.75,8.51,32.0,1.51,0.22,0.8,False,19.0,59.19,60.96,0.0,0.05,0.33,0.09
+Essex Fells,Roseland,within Essex,False,3.19,16.0,18.0,5.01,5.64,13.0,1.51,0.46,0.41,False,10.0,16.92,27.13,0.0,0.0,0.28,0.0
+City of Orange,East Orange,within Essex,True,4.69,26.0,40.0,5.54,8.53,42.0,1.52,0.19,0.9,False,6.0,60.16,62.36,0.04,0.03,0.05,0.03
+Roseland,West Caldwell,within Essex,False,3.49,10.0,11.0,2.86,3.15,11.0,1.58,0.36,0.31,False,6.0,22.94,20.04,0.0,0.0,0.29,0.02
+Newark,South Orange,within Essex,True,2.51,9.0,10.0,3.59,3.99,21.0,1.59,0.33,0.84,False,13.0,72.1,50.56,0.0,0.0,0.16,0.0
+Irvington,Maplewood,within Essex,True,2.53,11.0,15.0,4.36,5.94,21.0,1.61,0.24,0.83,False,9.0,76.21,59.65,0.0,0.0,0.0,0.0
+Maplewood,Newark,within Essex,True,1.27,5.0,8.0,3.93,6.29,9.0,1.67,0.44,0.71,False,6.0,73.9,33.95,0.0,0.0,0.0,0.0
+Cedar Grove,Verona,within Essex,False,4.44,10.0,25.0,2.25,5.63,32.0,1.68,0.38,0.72,False,14.0,28.54,35.54,0.0,0.0,0.13,0.03
+Bloomfield,Montclair,within Essex,False,2.42,5.0,10.0,2.07,4.13,20.0,1.75,0.45,0.83,False,14.0,37.87,39.82,0.0,0.0,0.13,0.0
+Millburn,West Orange,within Essex,True,1.23,2.0,8.0,1.63,6.53,3.0,1.79,0.33,0.24,False,3.0,33.14,31.45,0.0,0.0,0.48,0.0
+Roseland,West Orange,within Essex,False,0.94,5.0,5.0,5.33,5.33,4.0,1.82,0.5,0.43,False,1.0,25.05,9.34,0.0,0.0,0.27,0.0
+East Orange,South Orange,within Essex,True,0.36,0.0,4.0,0.0,10.98,4.0,1.89,0.5,1.1,False,4.0,24.85,42.65,0.0,0.0,0.0,0.0
+City of Orange,Montclair,within Essex,True,0.24,1.0,2.0,4.09,8.18,1.0,1.9,0.0,0.41,True,1.0,21.82,40.98,0.0,0.0,0.76,0.0
+Essex Fells,Verona,within Essex,False,1.22,6.0,6.0,4.91,4.91,5.0,2.01,0.6,0.41,False,2.0,20.24,37.32,0.0,0.0,0.0,0.0
+North Caldwell,West Caldwell,within Essex,False,2.85,14.0,14.0,4.91,4.91,12.0,2.13,0.58,0.42,False,6.0,22.42,36.26,0.0,0.0,0.0,0.0
+Livingston,Millburn,within Essex,True,5.61,12.0,11.0,2.14,1.96,12.0,2.17,0.58,0.21,False,9.0,10.29,15.93,0.0,0.0,0.0,0.01
+Montclair,West Orange,within Essex,False,3.44,12.0,26.0,3.49,7.56,28.0,2.19,0.57,0.81,False,6.0,37.3,45.92,0.0,0.0,0.51,0.0
+Cedar Grove,Montclair,within Essex,False,3.52,4.0,16.0,1.14,4.55,26.0,2.2,0.69,0.74,False,12.0,14.95,27.59,0.0,0.0,0.59,0.0
+North Caldwell,Verona,within Essex,False,1.82,3.0,12.0,1.65,6.59,12.0,2.35,0.58,0.66,False,3.0,19.8,18.42,0.0,0.0,0.61,0.0
+South Orange,West Orange,within Essex,True,1.94,6.0,7.0,3.09,3.61,14.0,2.55,0.64,0.72,False,13.0,44.15,35.48,0.0,0.0,0.02,0.0
+Montclair,Verona,within Essex,False,2.71,7.0,15.0,2.59,5.54,20.0,2.65,0.55,0.74,False,7.0,22.3,34.76,0.0,0.0,0.45,0.0
+Caldwell,Essex Fells,within Essex,False,3.13,8.0,16.0,2.55,5.11,19.0,2.68,0.63,0.61,False,9.0,37.87,26.42,0.0,0.0,0.24,0.0
+Maplewood,West Orange,within Essex,True,1.18,0.0,6.0,0.0,5.1,3.0,2.8,0.67,0.25,False,1.0,0.0,5.31,0.0,0.0,1.0,0.16
+Bloomfield,Nutley,within Essex,False,4.28,20.0,22.0,4.67,5.13,35.0,2.83,0.6,0.82,False,38.0,59.52,61.92,0.23,0.0,0.0,0.0
+Fairfield,North Caldwell,within Essex,False,3.58,6.0,13.0,1.68,3.63,24.0,3.22,0.67,0.67,False,12.0,17.32,23.13,0.0,0.0,0.2,0.04
+Cedar Grove,North Caldwell,within Essex,False,4.38,3.0,7.0,0.69,1.6,30.0,3.58,0.87,0.69,False,17.0,16.3,27.42,0.0,0.0,0.24,0.0
+Livingston,West Orange,within Essex,False,5.79,9.0,13.0,1.55,2.24,35.0,3.83,0.6,0.6,False,21.0,24.81,21.66,0.03,0.0,0.05,0.0
+Livingston,Roseland,within Essex,False,6.03,8.0,13.0,1.33,2.16,23.0,3.91,0.74,0.38,False,15.0,31.29,16.87,0.3,0.01,0.39,0.01
+Essex Fells,North Caldwell,within Essex,False,0.32,2.0,5.0,6.2,15.5,1.0,4.07,1.0,0.31,True,1.0,20.64,9.43,0.0,0.0,0.0,0.0
+Fairfield,West Caldwell,within Essex,False,6.37,7.0,14.0,1.1,2.2,32.0,4.41,0.62,0.5,False,21.0,11.36,10.43,0.0,0.0,0.48,0.01
+Essex Fells,West Caldwell,within Essex,False,1.3,2.0,2.0,1.53,1.53,0.0,,,0.0,True,3.0,12.6,26.7,0.0,0.0,0.09,0.0

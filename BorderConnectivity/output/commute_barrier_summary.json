@@ -1,0 +1,148 @@
+{
+ "B": -0.06978947368421053,
+ "B_d": [
+  {
+   "d_km": 0.0,
+   "ties": 3632,
+   "B": 0.212,
+   "z": 10.9,
+   "significant": true
+  },
+  {
+   "d_km": 0.5,
+   "ties": 6619,
+   "B": 0.063,
+   "z": 10.8,
+   "significant": true
+  },
+  {
+   "d_km": 1.0,
+   "ties": 7577,
+   "B": 0.032,
+   "z": 7.5,
+   "significant": true
+  },
+  {
+   "d_km": 1.5,
+   "ties": 7740,
+   "B": 0.038,
+   "z": 10.2,
+   "significant": true
+  },
+  {
+   "d_km": 2.0,
+   "ties": 7784,
+   "B": 0.001,
+   "z": 0.3,
+   "significant": false
+  },
+  {
+   "d_km": 2.5,
+   "ties": 7956,
+   "B": -0.029,
+   "z": -10.5,
+   "significant": true
+  },
+  {
+   "d_km": 3.0,
+   "ties": 8105,
+   "B": -0.044,
+   "z": -19.5,
+   "significant": true
+  },
+  {
+   "d_km": 3.5,
+   "ties": 8499,
+   "B": -0.071,
+   "z": -28.6,
+   "significant": true
+  },
+  {
+   "d_km": 4.0,
+   "ties": 8759,
+   "B": -0.072,
+   "z": -37.7,
+   "significant": true
+  },
+  {
+   "d_km": 4.5,
+   "ties": 9081,
+   "B": -0.071,
+   "z": -45.9,
+   "significant": true
+  },
+  {
+   "d_km": 5.0,
+   "ties": 9206,
+   "B": -0.093,
+   "z": -61.2,
+   "significant": true
+  },
+  {
+   "d_km": 5.5,
+   "ties": 9172,
+   "B": -0.098,
+   "z": -52.0,
+   "significant": true
+  },
+  {
+   "d_km": 6.0,
+   "ties": 9255,
+   "B": -0.119,
+   "z": -61.7,
+   "significant": true
+  },
+  {
+   "d_km": 6.5,
+   "ties": 9064,
+   "B": -0.124,
+   "z": -84.6,
+   "significant": true
+  },
+  {
+   "d_km": 7.0,
+   "ties": 9351,
+   "B": -0.151,
+   "z": -110.0,
+   "significant": true
+  },
+  {
+   "d_km": 7.5,
+   "ties": 9182,
+   "B": -0.165,
+   "z": -74.8,
+   "significant": true
+  },
+  {
+   "d_km": 8.0,
+   "ties": 9030,
+   "B": -0.163,
+   "z": -87.4,
+   "significant": true
+  },
+  {
+   "d_km": 8.5,
+   "ties": 9054,
+   "B": -0.155,
+   "z": -67.3,
+   "significant": true
+  },
+  {
+   "d_km": 9.0,
+   "ties": 9106,
+   "B": -0.173,
+   "z": -68.6,
+   "significant": true
+  },
+  {
+   "d_km": 9.5,
+   "ties": 9020,
+   "B": -0.143,
+   "z": -74.0,
+   "significant": true
+  }
+ ],
+ "ties": 167192,
+ "realizations": 20,
+ "lodes_file": "nj_od_main_JT00_2024.csv.gz"
+}

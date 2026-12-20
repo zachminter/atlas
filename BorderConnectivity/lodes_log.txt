@@ -1,0 +1,52 @@
+[     1s] 32,248 blocks within 12 km of Essex
+[     2s] 830,189 home-work block pairs inside the region, 901,925 jobs
+[     2s] 167,192 ties (jobs) 0.1-10 km long with an end in Essex
+[     4s] real ties: 168,609 highway-piece crossings, 230,150 town-border crossings
+[     4s]   rewiring: 0 / 15,185 home blocks
+[     6s]   rewiring: 5,000 / 15,185 home blocks
+[     8s]   rewiring: 10,000 / 15,185 home blocks
+[     9s]   rewiring: 15,000 / 15,185 home blocks
+[    11s]   null run 1/20: 149,074 highway / 219,837 border crossings
+[    13s]   null run 2/20: 148,423 highway / 219,137 border crossings
+[    15s]   null run 3/20: 148,738 highway / 219,445 border crossings
+[    18s]   null run 4/20: 149,143 highway / 219,721 border crossings
+[    20s]   null run 5/20: 148,475 highway / 219,945 border crossings
+[    22s]   null run 6/20: 149,130 highway / 219,562 border crossings
+[    24s]   null run 7/20: 148,762 highway / 219,402 border crossings
+[    26s]   null run 8/20: 148,799 highway / 219,975 border crossings
+[    28s]   null run 9/20: 148,568 highway / 219,459 border crossings
+[    30s]   null run 10/20: 149,332 highway / 219,623 border crossings
+[    32s]   null run 11/20: 148,764 highway / 219,254 border crossings
+[    34s]   null run 12/20: 149,077 highway / 219,249 border crossings
+[    37s]   null run 13/20: 148,407 highway / 219,280 border crossings
+[    39s]   null run 14/20: 149,544 highway / 219,946 border crossings
+[    41s]   null run 15/20: 148,597 highway / 218,891 border crossings
+[    43s]   null run 16/20: 149,157 highway / 219,250 border crossings
+[    45s]   null run 17/20: 148,594 highway / 219,489 border crossings
+[    47s]   null run 18/20: 148,624 highway / 219,666 border crossings
+[    49s]   null run 19/20: 148,868 highway / 219,630 border crossings
+[    51s]   null run 20/20: 148,416 highway / 219,927 border crossings
+[    51s] county Barrier Score B (mean of significant B(d), 0-10 km): -0.070
+ d_km  ties      B      z  significant
+  0.0  3632  0.212   10.9         True
+  0.5  6619  0.063   10.8         True
+  1.0  7577  0.032    7.5         True
+  1.5  7740  0.038   10.2         True
+  2.0  7784  0.001    0.3        False
+  2.5  7956 -0.029  -10.5         True
+  3.0  8105 -0.044  -19.5         True
+  3.5  8499 -0.071  -28.6         True
+  4.0  8759 -0.072  -37.7         True
+  4.5  9081 -0.071  -45.9         True
+  5.0  9206 -0.093  -61.2         True
+  5.5  9172 -0.098  -52.0         True
+  6.0  9255 -0.119  -61.7         True
+  6.5  9064 -0.124  -84.6         True
+  7.0  9351 -0.151 -110.0         True
+  7.5  9182 -0.165  -74.8         True
+  8.0  9030 -0.163  -87.4         True
+  8.5  9054 -0.155  -67.3         True
+  9.0  9106 -0.173  -68.6         True
+  9.5  9020 -0.143  -74.0         True
+[    53s] tract flows: 104,450 pairs from 211 Essex home tracts
+[    53s] done

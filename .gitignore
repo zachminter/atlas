@@ -15,3 +15,11 @@ npm-debug.log*
 
 # IPUMS NHGIS API key
 data/apitxt.txt
+
+# Analysis caches and large downloads: the scripts rebuild or re-download them.
+# OSMnx street-network caches
+**/osm_cache/
+# Rasters (NAIP greenness, Meta/USFS canopy), up to ~400 MB each
+*.tif
+# NJDEP 2012 shoreline polygon (35 MB), from NJGIN
+ShorelineClip/

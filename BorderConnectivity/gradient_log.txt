@@ -1,0 +1,74 @@
+[     1s] grid 6794x7848, 3.62 m; 0.42 of the grid is town land outside parks/water
+[     4s] highway distances done
+[     7s] richer neighbours: Irvington: Maplewood; Roseland: Essex Fells, Livingston; Belleville: Nutley; Bloomfield: Glen Ridge, Montclair; Caldwell: Essex Fells, North Caldwell, West Caldwell; Cedar Grove: North Caldwell; City of Orange: Montclair, South Orange, West Orange; East Orange: Glen Ridge, Bloomfield, South Orange; Verona: Essex Fells, North Caldwell; Maplewood: Millburn; Montclair: Glen Ridge; West Caldwell: Essex Fells, North Caldwell; Fairfield: North Caldwell, West Caldwell; Newark: Belleville, Bloomfield, Maplewood, South Orange; West Orange: Roseland, Essex Fells, Millburn, Maplewood, South Orange, Livingston
+band            0-250 m  250-500 m  500-1000 m  1000-1500 m  1500-2500 m  2500+ m
+town                                                                             
+Belleville        0.093      0.191       0.145        0.153        0.151    0.097
+Bloomfield        0.291      0.229       0.213        0.253        0.170      NaN
+Caldwell          0.422      0.347       0.157          NaN          NaN      NaN
+Cedar Grove       0.500      0.462       0.312        0.367        0.381    0.494
+City of Orange    0.233      0.204       0.226        0.153        0.152      NaN
+East Orange       0.276      0.274       0.234        0.241        0.152      NaN
+Fairfield         0.472      0.271       0.213        0.267        0.326    0.837
+Irvington         0.173      0.164       0.185        0.217        0.137    0.144
+Maplewood         0.445      0.453       0.417        0.415        0.339    0.283
+Montclair         0.330      0.312       0.322        0.350        0.397    0.472
+Newark            0.163      0.153       0.154        0.177        0.115    0.054
+Roseland          0.456      0.430       0.374        0.509        0.483      NaN
+Verona            0.382      0.465       0.314        0.294        0.343    0.385
+West Caldwell     0.496      0.396       0.354        0.459        0.317    0.345
+West Orange       0.434      0.463       0.522        0.359        0.373    0.367
+band            0-100 m  100-250 m  250-500 m  500-1000 m  1000+ m
+town                                                              
+Belleville        0.122      0.118      0.113       0.142    0.149
+Bloomfield        0.243      0.232      0.229       0.218    0.241
+Caldwell            NaN        NaN        NaN         NaN    0.372
+Cedar Grove         NaN        NaN        NaN         NaN    0.400
+City of Orange    0.133      0.099      0.119       0.190    0.298
+East Orange       0.157      0.200      0.208       0.237    0.246
+Essex Fells         NaN        NaN        NaN         NaN    0.634
+Fairfield         0.600      0.686      0.612       0.517    0.450
+Glen Ridge          NaN        NaN        NaN       0.373    0.380
+Irvington         0.184      0.154      0.165       0.167    0.190
+Livingston        0.428      0.372      0.399       0.437    0.507
+Maplewood           NaN        NaN        NaN       0.204    0.367
+Millburn          0.328      0.418      0.388       0.374    0.544
+Montclair           NaN        NaN      0.437       0.514    0.358
+Newark            0.059      0.057      0.058       0.075    0.106
+North Caldwell      NaN        NaN        NaN         NaN    0.446
+Nutley            0.251      0.168      0.139       0.239    0.233
+Roseland          0.439      0.460      0.434       0.449    0.393
+South Orange        NaN        NaN        NaN         NaN    0.422
+Verona              NaN        NaN        NaN         NaN    0.348
+West Caldwell       NaN        NaN        NaN         NaN    0.386
+West Orange       0.394      0.391      0.384       0.410    0.412
+within-town differences, canopy points vs the farthest band (town fixed effects, 100 m cells):
+                         towns with a wealthier neighbour, both terms  all towns, highway only  inner towns (Newark, East Orange, City of Orange, Irvington, Bloomfield, Belleville), both terms  inner_low95  inner_high95
+rich_band_rich_0_500                                              1.3                      NaN                                                                                               7.8          5.3          10.3
+rich_band_rich_500_1500                                          -2.3                      NaN                                                                                               7.2          4.9           9.1
+hwy_band_hwy_0_250                                                0.2                     -2.1                                                                                              -3.4         -6.1          -1.0
+hwy_band_hwy_250_1000                                             0.3                     -2.1                                                                                              -2.9         -5.0          -0.7
+              town    income  canopy  canopy_outside_parks                                                     richer_neighbours
+20          Newark   52060.0   0.094                 0.074                       Belleville, Bloomfield, Maplewood, South Orange
+3       Belleville   90140.0   0.171                 0.141                                                                Nutley
+1        Irvington   61609.0   0.176                 0.168                                                             Maplewood
+8      East Orange   60830.0   0.214                 0.216                                  Glen Ridge, Bloomfield, South Orange
+7   City of Orange   52847.0   0.219                 0.210                                  Montclair, South Orange, West Orange
+15          Nutley  119734.0   0.232                 0.220                                                                      
+4       Bloomfield  103604.0   0.234                 0.229                                                 Glen Ridge, Montclair
+11          Verona  161843.0   0.377                 0.348                                           Essex Fells, North Caldwell
+0       Glen Ridge  250001.0   0.377                 0.379                                                                      
+13       Montclair  151075.0   0.381                 0.366                                                            Glen Ridge
+5         Caldwell   96824.0   0.382                 0.372                            Essex Fells, North Caldwell, West Caldwell
+17    South Orange  196481.0   0.415                 0.422                                                                      
+14  North Caldwell  208245.0   0.431                 0.446                                                                      
+21     West Orange  129753.0   0.436                 0.406  Roseland, Essex Fells, Millburn, Maplewood, South Orange, Livingston
+6      Cedar Grove  151263.0   0.445                 0.400                                                        North Caldwell
+16   West Caldwell  158467.0   0.456                 0.386                                           Essex Fells, North Caldwell
+12       Maplewood  173500.0   0.470                 0.365                                                              Millburn
+2         Roseland  164458.0   0.507                 0.433                                               Essex Fells, Livingston
+19      Livingston  229806.0   0.510                 0.499                                                                      
+18       Fairfield  115980.0   0.521                 0.513                                         North Caldwell, West Caldwell
+10        Millburn  250001.0   0.550                 0.500                                                                      
+9      Essex Fells  250001.0   0.608                 0.634                                                                      
+[    14s] done
