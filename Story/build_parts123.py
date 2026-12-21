@@ -16,7 +16,7 @@ import pandas as pd
 
 SITE = Path(sys.argv[1])
 D = SITE / "data"
-V = "20261221b"
+V = "20261221s"
 FT = 3424
 FOCUS = ["Newark", "Irvington", "East Orange", "Orange", "Maplewood", "South Orange"]
 INNER, OUTER = FOCUS[:4], FOCUS[4:]
@@ -159,7 +159,7 @@ L = {
         - "#dddddd"
       fill-opacity: 0.85
 """),
-    "redlining": fill("redlining", "data/essex-redlining.geojson?v=20261204k", """      fill-color:
+    "redlining": fill("redlining", "data/essex-redlining.geojson?v=20261221s", """      fill-color:
         - case
         - ["==", ["get", "combined_s"], 1]
         - "#4a7c45"
@@ -180,7 +180,7 @@ L = {
       fill-outline-color: "rgba(0,0,0,0)"
 """),
     **{f"race-{y}": fill(f"race-{y}", f"data/essex-tracts-{y}.geojson?v=20261220s", RACE) for y in (1960, 1970, 1980, 2020)},
-    "majority": fill("majority", "data/story-majority.geojson?v=20261220s", """      fill-color:
+    "majority": fill("majority", "data/story-majority.geojson?v=20261221s", """      fill-color:
         - match
         - [coalesce, [get, first_year], 0]
         - 1940
@@ -204,7 +204,7 @@ L = {
       fill-outline-color: "rgba(120,120,120,0.4)"
 """),
     **{f"income-{y}": fill(f"income-{y}", f"data/essex-income-{y}.geojson?v=20261220s", INCOME) for y in (1970, 2020)},
-    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261219b", """      fill-color:
+    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221s", """      fill-color:
         - step
         - ["get", "ev_pc"]
         - "#f1eef6"
@@ -218,7 +218,7 @@ L = {
         - "#2b8cbe"
       fill-opacity: 0.8
 """),
-    "canopy": fill("canopy", "data/essex-canopy-towns.geojson?v=20261219a", """      fill-color:
+    "canopy": fill("canopy", "data/essex-canopy-towns.geojson?v=20261221s", """      fill-color:
         - step
         - [get, pct]
         - "#edf8e9"
@@ -236,7 +236,7 @@ L = {
         - "#005a32"
       fill-opacity: 0.85
 """),
-    "nocar": fill("nocar", "data/essex-access-bg.geojson?v=20261220s", """      fill-color:
+    "nocar": fill("nocar", "data/essex-access-bg.geojson?v=20261221s", """      fill-color:
         - step
         - [get, nocar]
         - "#f2f0f7"
@@ -267,16 +267,6 @@ L = {
       line-color: "#7a1fa2"
       line-width: 2
       line-dasharray: [2, 1.5]
-
-""",
-    "water": """  - id: essex-water-cover
-    type: fill
-    source:
-      type: geojson
-      url: "data/essex-water-cover.geojson?v=20261204c"
-    paint:
-      fill-color: "rgb(194, 200, 202)"
-      fill-opacity: 1
 
 """,
     "town-lines": """  - id: town-lines
@@ -419,7 +409,7 @@ L["focus-names"] = """  - id: focus-names
 
 """
 
-ALL_TOGGLE = [k for k in L if k not in ("water", "town-lines", "focus-lines", "focus-names")]
+ALL_TOGGLE = [k for k in L if k not in ("town-lines", "focus-lines", "focus-names")]
 
 # ---- Legends -------------------------------------------------------------------------------
 def legend(items, one=False):
@@ -574,7 +564,7 @@ part1 = [
          show=["income-2020", "focus-lines"]),
 ]
 story("part1-history.yaml", "part1-history", "Part 1 of the story: how Essex County came apart (county-wide).",
-      ["founded", *[f"lin-{y}" for y in SNAPS], "redlining", "race-1960", "race-1970", "majority", "income-2020", "water",
+      ["founded", *[f"lin-{y}" for y in SNAPS], "redlining", "race-1960", "race-1970", "majority", "income-2020",
        "town-lines", *[f"lin-line-{y}" for y in SNAPS], "hw-1977", "glow-gsp", "glow-280", "glow-78", "founded-labels",
        *LIN_LABELS],
       COUNTY_C, COUNTY_Z, part1, """  <p>Data: US Census 1930&ndash;2020 (NHGIS tracts from 1960; town totals for every year).
@@ -642,7 +632,7 @@ part2 = [
          show=["redlining", "focus-names"]),
 ]
 story("part2-towns.yaml", "part2-towns", "Part 2 of the story: the six focus towns.",
-      ["redlining", "race-1960", "race-2020", "majority", "income-1970", "income-2020", "hw-band", "water",
+      ["redlining", "race-1960", "race-2020", "majority", "income-1970", "income-2020", "hw-band",
        "town-lines", "focus-lines", "hw-1977", "glow-gsp", "glow-280", "glow-78", "focus-names"],
       FOC_C, FOC_Z, part2, """  <p>Data: US Census 1940&ndash;2020 (printed volumes for 1940 and 1950; NHGIS tracts from 1960,
   summed to towns). Income: 1950 town figures; from 1960 tract medians as a share of the US median,
@@ -707,7 +697,7 @@ part3 = [
          center=[-74.235, 40.733], zoom=12.6),
 ]
 story("part3-outcomes.yaml", "part3-outcomes", "Part 3 of the story: what the split left (outcomes in the focus towns).",
-      ["income-2020", "value", "canopy", "nocar", "sfave-tracts", "water", "town-lines", "focus-lines", "hw-1977",
+      ["income-2020", "value", "canopy", "nocar", "sfave-tracts", "town-lines", "focus-lines", "hw-1977",
        "sfave", "focus-names"],
       FOC_C, FOC_Z, part3, """  <p>Data: home value and vacancy, US Census 1960&ndash;2000 and ACS 2006&ndash;10 and 2016&ndash;20
   (NHGIS; town tables from 1970, tract brackets for 1960). Household income and households without a car:
