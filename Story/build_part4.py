@@ -33,7 +33,7 @@ from shapely.geometry import Point
 SITE, BC, COUSUB = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
 D = SITE / "data"
 FT = 3424
-V = "20261220c"
+V = "20261222a"
 
 # The walk around the seam, in order.
 STOPS = [("Irvington", "Newark"), ("Irvington", "Maplewood"), ("Maplewood", "Newark"),
@@ -53,6 +53,20 @@ NOTES = {
     ("Orange", "East Orange"): "Two inner towns that look much alike on both sides of the line.",
     ("East Orange", "Newark"): "East Orange's whole eastern side, and the longest of the eight.",
 }
+
+
+# Street View views picked by hand, replacing the computed point on that side:
+# (stop, town) -> (panorama id, lat, lng, heading, street; None = the nearest OSM street).
+SV_PICKED = {
+    (3, "Maplewood"): ("YBqs9S3EDX2p_ASi5l68Ug", 40.7336008, -74.2456132, 294, "Putnam Street"),
+    (5, "South Orange"): ("LXY5y4ciFvTgiSb1C_SRcg", 40.7503634, -74.2359071, 189, None),
+    (6, "South Orange"): ("Dr3FMFx0AyUaswAGL6JPHA", 40.7508031, -74.2542769, 212, "Scotland Road"),
+    (6, "Orange"): ("FRfj2F54XH7iBOpYl_33PA", 40.7685141, -74.2405095, 45, "Scotland Road"),
+}
+# What every border's measures need from each town: share of residents within
+# 500 m of a limited-access highway, the 2020 vacancy rate, and the part of
+# school spending per pupil raised by local taxes.
+HWY_M = 500
 
 
 def key(a, b):
@@ -84,6 +98,31 @@ zips = gpd.read_file(D / "essex-sci-zips.geojson").to_crs(FT)
 muni = gpd.read_file(D / "essex-municipalities.geojson").to_crs(FT)
 muni["town"] = muni.BASENAME.apply(norm)
 towns = muni.set_index("town").geometry
+
+# Town measures for the summary table.
+hwys = gpd.read_file(D / "essex-roads-opened.geojson")
+hwys = hwys[hwys.kind == "highway"].to_crs(FT)
+near_hwy = hwys.buffer(HWY_M / 0.3048).union_all()
+trs = gpd.read_file(D / "essex-tracts-2020.geojson").to_crs(FT)
+trs["a0"] = trs.area
+
+
+def hwy_share(t):
+    """Share of the town's residents within 500 m of a limited-access highway (tract people spread by area)."""
+    part = trs.assign(geometry=trs.intersection(towns[t]))
+    part = part[~part.is_empty]
+    people = part.total * part.area / part.a0
+    near = part.total * part.intersection(near_hwy).area / part.a0
+    return 100 * near.sum() / people.sum()
+
+
+TT = pd.read_csv(D / "parts-towns.csv")
+VAC = TT[TT.year == 2020].set_index("town").vacancy
+fis_t = gpd.read_file(D / "essex-fiscal-towns.geojson").set_index("label")
+LOCAL_PP = {norm(t): int(__import__("re").findall(r"\$([\d,]+)", fis_t.loc[t, "school_text"])[1].replace(",", ""))
+            for t in fis_t.index if fis_t.loc[t, "county"] == "Essex"}
+HWY = {t: hwy_share(t) for t in FOCUS}
+print("residents within 500 m of a highway:", {t: round(v) for t, v in HWY.items()})
 
 # OSM drive network (cached by the border analysis).
 ox.settings.use_cache = True
@@ -198,6 +237,7 @@ for n, (a, b) in enumerate(STOPS, 1):
     rows.append(dict(stop=n, a=a, b=b, type=r.quadrant, street=street_name,
                      property_gap=float(r.ev_2026), income_1970=float(r.inc_1970) if r.inc_1970 else None,
                      income_2020=float(r.inc_2020), higher=norm(r.richer), walk=walk_txt, commute=commute_txt,
+                     commute_b=cb,
                      miles=line.length / 5280, n_cross=n_cross,
                      canopy_gap=float(can.gap.iloc[0]) if len(can) else None,
                      canopy_rank=int((pd.to_numeric(canopy.gap) > float(can.gap.iloc[0])).sum() + 1) if len(can) else None,
@@ -205,7 +245,12 @@ for n, (a, b) in enumerate(STOPS, 1):
                      stays_line=r.stays_line, aid_line=r.aid_line))
     lines.append(dict(stop=n, title=f"{a} – {b}", type=r.quadrant, geometry=line))
     for town, p in ((a, pa), (b, pb)):
-        points.append(dict(stop=n, town=town, street=street_name, heading=round(bearing(p, cpt)),
+        pano, heading, st = None, round(bearing(p, cpt)), street_name
+        if (n, town) in SV_PICKED:
+            pano, lat, lng, heading, st = SV_PICKED[(n, town)]
+            p = gpd.GeoSeries([Point(lng, lat)], crs=4326).to_crs(FT).iloc[0]
+            st = st or edges.loc[edges.distance(p).idxmin(), "nm"].split(" / ")[0]
+        points.append(dict(stop=n, town=town, street=st, pano=pano, heading=heading,
                            label=f"{town} side", anchor=away(p, cpt), geometry=p))
 
 R = pd.DataFrame(rows)
@@ -249,8 +294,18 @@ def x(v):
 
 
 def sv_link(p):
-    return (f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={p.lat},{p.lng}"
+    pano = f"&pano={p.pano}" if isinstance(p.pano, str) and p.pano else ""
+    return (f"https://www.google.com/maps/@?api=1&map_action=pano{pano}&viewpoint={p.lat},{p.lng}"
             f"&heading={p.heading}&pitch=0&fov=90")
+
+
+def sv_line(r, pa, pb):
+    """Street View links; name each side's street when they differ."""
+    if pa.street == pb.street:
+        return (f'Street View on <b>{pa.street}</b>: <a href="{sv_link(pa)}" target="_blank" rel="noopener">{r.a} side</a> &middot; '
+                f'<a href="{sv_link(pb)}" target="_blank" rel="noopener">{r.b} side</a>')
+    return (f'Street View: <a href="{sv_link(pa)}" target="_blank" rel="noopener">{r.a} side, {pa.street}</a> &middot; '
+            f'<a href="{sv_link(pb)}" target="_blank" rel="noopener">{r.b} side, {pb.street}</a>')
 
 
 out = []
@@ -270,6 +325,7 @@ w(f"""  # Taxable property per resident (same colours as the Translucent borders
     source:
       type: geojson
       url: "data/essex-fiscal-towns.geojson?v=20261221w"
+    filter: ["==", ["get", "county"], "Essex"]
     paint:
       fill-color:
         - step
@@ -285,14 +341,23 @@ w(f"""  # Taxable property per resident (same colours as the Translucent borders
         - "#2b8cbe"
       fill-opacity: 1
 
+  - id: town-lines-case
+    type: line
+    source:
+      type: geojson
+      url: "data/essex-municipalities-land.geojson?v=20261221u"
+    paint:
+      line-color: "#1b1e18"
+      line-width: 3
+
   - id: town-lines
     type: line
     source:
       type: geojson
       url: "data/essex-municipalities-land.geojson?v=20261221u"
     paint:
-      line-color: "#6f6f6f"
-      line-width: 0.9
+      line-color: "#ffffff"
+      line-width: 1.2
 
 """)
 for n in range(1, 9):
@@ -305,11 +370,10 @@ for n in range(1, 9):
     layout:
       visibility: none
       line-cap: round
+      line-join: round
     paint:
       line-color: "#ffd23f"
-      line-width: 26
-      line-blur: 3
-      line-opacity: 0.85
+      line-width: ["interpolate", ["linear"], ["zoom"], 11, 10, 15, 17]
 
 """)
 w(f"""  - id: borders
@@ -337,10 +401,11 @@ w(f"""  - id: intro
       <p>Parts 1 to 3 showed how Essex County's towns came apart and what the
       split left behind. This part asks what keeps them apart today, when the
       lines between them are mostly ordinary streets.</p>
-      <p>A <b>translucent border</b> is one that people, traffic and money
-      cross freely, while disinvestment, and the tax base that could address
-      it, remain on one side. The term describes some town lines in Essex and
-      not others.</p>
+      <p>A <b>translucent border</b> is a municipal or highway boundary that
+      people, traffic, and those who benefit from regional infrastructure are
+      able to cross freely, while the disinvestment, concentrated pollution,
+      and loss of connectivity that this infrastructure produces remain on one
+      side, and the tax base that could address them remains on the other.</p>
       <p>This part examines eight borders between Newark, Irvington,
       Maplewood, South Orange, Orange and East Orange. All eight are open to
       movement. {WORD[n_tr]} of them separate very different places; the other
@@ -353,18 +418,39 @@ w(f"""  - id: intro
     layers:
       hide: [glow-1]
 
+  - id: diagram
+    title: "What crosses a translucent border, and what stops at it"
+    description: >-
+      <p>People and traffic cross the line in both directions, and the
+      benefits of regional infrastructure flow outward. The tax base and
+      investment stop at the line, and the harms of that infrastructure,
+      pollution, disinvestment and lost connectivity, stay on one side.</p>
+      <p class="story-note">A schematic, not a map. Green arrows cross the
+      border; red ones stop at it.</p>
+    image: "images/translucent-diagram.svg?v={V}"
+    center: {cam(L.to_crs(FT).union_all())}
+    zoom: {SEAM_Z}
+    alignment: left
+    layers:
+      hide: [glow-1]
+
   - id: measures
     title: "Each border is measured for what crosses it and what stays on one side"
     description: >-
       <p>Each stop gives the same measures.</p>
-      <p><b>What crosses</b>: walking across the line compared with nearby
-      walks that cross nothing, and commutes across it compared with a model
-      that redraws every commute at random with the same length.</p>
-      <p><b>What stays</b>: taxable property per resident, median household
-      income, the share of school money that comes from the state, and tree
-      canopy within 200&nbsp;m of the line.</p>
-      <p><b>Who knows whom</b>: Facebook friendships between the ZIP codes on
-      each side, compared with what the distance between them predicts.</p>
+      <p><b>People and traffic cross freely</b>: how many streets cross the
+      line, walking across it compared with nearby walks that cross nothing,
+      and commutes across it compared with a model that redraws every commute
+      at random with the same length.</p>
+      <p><b>Harms stay on one side</b>: the share of residents within
+      500&nbsp;m of a limited-access highway, the share of homes vacant, and
+      tree canopy within 200&nbsp;m of the line.</p>
+      <p><b>The tax base stays on the other</b>: taxable property per
+      resident, median household income, and how much of school spending
+      local taxes raise.</p>
+      <p><b>Social ties stop at the line</b>: Facebook friendships between the
+      ZIP codes on each side, compared with what the distance between them
+      predicts.</p>
       <p>Each stop also names a street that crosses the line, with a Street View
       link on each side, about 70&nbsp;m from the border.</p>
     center: {cam(L.to_crs(FT).union_all())}
@@ -407,9 +493,7 @@ for r in R.itertuples():
         <li><b>{r.aid_line.replace("State share of school revenue:", "State share of school revenue:</b>")}</li>
         <li><b>Tree canopy:</b> {r.canopy.replace("Tree canopy within 200 m: ", "").replace("City of Orange", "Orange") if r.canopy else "not measured"} within 200&nbsp;m{canopy_note}</li>
       </ul>
-      <p class="stop-sv">Street View on <b>{r.street}</b>:
-      <a href="{sv_link(pa)}" target="_blank" rel="noopener">{r.a} side</a> &middot;
-      <a href="{sv_link(pb)}" target="_blank" rel="noopener">{r.b} side</a></p>
+      <p class="stop-sv">{sv_line(r, pa, pb)}</p>
       <p class="chapter-source">Sources: OpenStreetMap walking network (OSMnx, 2026); LEHD LODES 8, 2024;
       Meta Social Connectedness Index; NJ Table of Equalized Valuations 2026; US Census 1970 and 2020 (NHGIS);
       NJ DOE Taxpayers' Guide 2026; Meta and WRI canopy height.</p>
@@ -424,15 +508,41 @@ for r in R.itertuples():
 tr = R[R.type == "translucent"]
 op = R[R.type != "translucent"]
 med = lambda s: f"{np.nanmedian(s):.1f}"
+lowside = lambda r: r.b if r.higher == r.a else r.a
+
+
+def pair_med(g, d, fmt):
+    lo = np.nanmedian([d.get(lowside(r)) for r in g.itertuples()])
+    hi = np.nanmedian([d.get(r.higher) for r in g.itertuples()])
+    return f"{fmt(lo)} vs {fmt(hi)}"
+
+
+def per_mile(g):
+    return f"{np.nanmedian(g.n_cross / g.miles):.0f}"
+
+
+def fewer(g):
+    v = np.nanmedian(g.commute_b)
+    return "about as many as predicted" if abs(v) < 0.02 else f"{abs(v) * 100:.0f}% {'fewer' if v > 0 else 'more'} than predicted"
+
+
+SEC = lambda t: f'        <tr class="sec"><th colspan="3">{t}</th></tr>\n'
+pc = lambda v: f"{v:.0f}%"
+usd0 = lambda v: f"${v:,.0f}"
 w(f"""  - id: pattern
     title: "The four translucent borders all separate the inner towns from South Orange–Maplewood"
     description: >-
       <p>All eight borders are open to movement. They differ in what stays on each side.</p>
-      <table class="stop-table">
+      <table class="stop-table summary-table">
         <tr><th></th><th>Translucent ({len(tr)})</th><th>Open, similar ({len(op)})</th></tr>
-        <tr><td>Property per resident gap</td><td>{med(tr.property_gap)}&times;</td><td>{med(op.property_gap)}&times;</td></tr>
-        <tr><td>Income gap, 2020</td><td>{med(tr.income_2020.apply(lambda v: max(v, 1 / v)))}&times;</td><td>{med(op.income_2020.apply(lambda v: max(v, 1 / v)))}&times;</td></tr>
-        <tr><td>Friendships vs distance</td><td>{med(tr.friendships)}&times;</td><td>{med(op.friendships)}&times;</td></tr>
+{SEC("People and traffic cross freely")}        <tr><td>Streets crossing, per mile of line</td><td>{per_mile(tr)}</td><td>{per_mile(op)}</td></tr>
+        <tr><td>Commutes across</td><td>{fewer(tr)}</td><td>{fewer(op)}</td></tr>
+{SEC("Harms stay on one side (lower-value side vs higher)")}        <tr><td>Residents within 500&nbsp;m of a highway</td><td>{pair_med(tr, HWY, pc)}</td><td>{pair_med(op, HWY, pc)}</td></tr>
+        <tr><td>Homes vacant, 2020</td><td>{pair_med(tr, VAC, pc)}</td><td>{pair_med(op, VAC, pc)}</td></tr>
+        <tr><td>Tree canopy gap within 200&nbsp;m</td><td>{med(tr.canopy_gap)} pts</td><td>{med(op.canopy_gap)} pts</td></tr>
+{SEC("The tax base stays on the other")}        <tr><td>Taxable property per resident</td><td>{med(tr.property_gap)}&times; higher</td><td>{med(op.property_gap)}&times; higher</td></tr>
+        <tr><td>School taxes raised locally, per pupil</td><td>{pair_med(tr, LOCAL_PP, usd0)}</td><td>{pair_med(op, LOCAL_PP, usd0)}</td></tr>
+{SEC("Social ties stop at the line")}        <tr><td>Facebook friendships vs what distance predicts</td><td>{med(tr.friendships)}&times;</td><td>{med(op.friendships)}&times;</td></tr>
       </table>
       <p>The four translucent borders all run between the inner towns
       (Newark, Irvington, East Orange, Orange) and the South Orange&ndash;Maplewood
@@ -442,7 +552,11 @@ w(f"""  - id: pattern
       <p>The town line itself does not make a border translucent. The
       translucent borders are those that divide very different tax bases,
       school systems and social networks while remaining open to movement.</p>
-      <p class="chapter-source">Source: medians of the stop measures above; same sources.</p>
+      <p class="story-note">Each figure is the median of the borders in that group.
+      &ldquo;Lower-value side vs higher&rdquo; compares the town with less taxable
+      property per resident with the town with more.</p>
+      <p class="chapter-source">Sources: as for each stop; highways, NJ Road Centerline with US Census 2020
+      tract populations; vacancy, ACS 2016&ndash;20 (NHGIS).</p>
 {LEGEND}    center: {cam(L.to_crs(FT).union_all())}
     zoom: {SEAM_Z}
     alignment: left
@@ -453,15 +567,11 @@ w(f"""  - id: pattern
     title: "These measures locate the gaps; they do not explain them"
     description: >-
       <p>These measures show where the lines are open and where the gaps sit.
-      They do not show why. That requires comparisons over time and research
-      with residents on each side.</p>
-      <p>Not yet measured: the harm that crosses, such as highway traffic and
-      air pollution passing through the inner towns, and how streets and
-      sidewalks change at each line. The Street View links are a first look;
-      site visits come next.</p>
+      They do not show why. Part 5 sets out what this analysis cannot show and
+      how the work continues.</p>
       <p>Every measure here has its own map, county-wide, in the
       <a href="library.html">Map library</a>.</p>
-      <p><a href="part3-outcomes.html">&larr; Part 3</a> &middot; <a href="./">Back to the start</a></p>
+      <p><a class="part-next" href="part5-limitations.html">Continue to Part 5: Limitations and next steps &rarr;</a></p>
     center: {cam(L.to_crs(FT).union_all())}
     zoom: {SEAM_Z}
     alignment: left

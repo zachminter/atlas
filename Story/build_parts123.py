@@ -16,7 +16,7 @@ import pandas as pd
 
 SITE = Path(sys.argv[1])
 D = SITE / "data"
-V = "20261221u"
+V = "20261222a"
 FT = 3424
 FOCUS = ["Newark", "Irvington", "East Orange", "Orange", "Maplewood", "South Orange"]
 INNER, OUTER = FOCUS[:4], FOCUS[4:]
@@ -56,7 +56,7 @@ for t in FOCUS:
 RACE = """      fill-color:
         - step
         - [get, pct_white]
-        - "#bdbdbd"
+        - "#7d7d7d"
         - 0
         - "#f1eef6"
         - 20
@@ -73,7 +73,7 @@ RACE = """      fill-color:
 INCOME = """      fill-color:
         - step
         - [get, ratio]
-        - "#a3a3a3"
+        - "#7d7d7d"
         - 0
         - "#8c510a"
         - 0.5
@@ -107,8 +107,9 @@ def fill(id_, url, paint, filt=None):
 """
 
 
-def glow(id_, filt):
-    return f"""  - id: {id_}
+def glow(id_, filt, case=False):
+    """A named highway: a crisp yellow line; with case=True, its thin dark edge (drawn underneath)."""
+    return f"""  - id: {id_ + ("-case" if case else "")}
     type: line
     source:
       type: geojson
@@ -117,11 +118,10 @@ def glow(id_, filt):
     layout:
       visibility: none
       line-cap: round
+      line-join: round
     paint:
-      line-color: "#ffd23f"
-      line-width: 12
-      line-blur: 4
-      line-opacity: 0.9
+      line-color: "{"#1b1e18" if case else "#ffd23f"}"
+      line-width: ["interpolate", ["linear"], ["zoom"], 10, {4.5 if case else 2.5}, 14, {9 if case else 6}]
 
 """
 
@@ -138,7 +138,7 @@ def hw(id_, year):
       line-cap: round
       line-join: round
     paint:
-      line-color: "#222222"
+      line-color: "#b9bdb0"
       line-width: ["interpolate", ["linear"], ["zoom"], 10, 1.6, 14, 4]
 
 """
@@ -206,7 +206,7 @@ L = {
       fill-outline-color: "rgba(120,120,120,0.4)"
 """),
     **{f"income-{y}": fill(f"income-{y}", f"data/essex-income-{y}.geojson?v=20261220s", INCOME) for y in (1970, 2020)},
-    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221w", """      fill-color:
+    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221w", filt='["==", ["get", "county"], "Essex"]', paint="""      fill-color:
         - step
         - ["get", "ev_pc"]
         - "#f1eef6"
@@ -255,9 +255,18 @@ L = {
       fill-opacity: 1
       fill-outline-color: "rgba(255,255,255,0.35)"
 """),
-    "hw-band": fill("hw-band", f"data/part2-highway-band.geojson?v={V}", """      fill-color: "#f47230"
-      fill-opacity: 1
-"""),
+    "hw-band": f"""  - id: hw-band
+    type: line
+    source:
+      type: geojson
+      url: "data/part2-highway-band.geojson?v={V}"
+    layout:
+      visibility: none
+    paint:
+      line-color: "#f47230"
+      line-width: 1.6
+
+""",
     "sfave-tracts": """  - id: sfave-tracts
     type: line
     source:
@@ -277,7 +286,7 @@ L = {
       type: geojson
       url: "data/essex-municipalities-land.geojson?v=20261221u"
     paint:
-      line-color: "#6f6f6f"
+      line-color: "rgba(255,255,255,0.45)"
       line-width: 0.9
 
 """,
@@ -288,13 +297,28 @@ L = {
       url: "data/essex-municipalities-land.geojson?v=20261221u"
     filter: ["in", ["get", "BASENAME"], ["literal", ["Newark", "Irvington", "East Orange", "City of Orange", "Maplewood", "South Orange"]]]
     paint:
-      line-color: "#111111"
+      line-color: "#ffffff"
       line-width: 2.2
 
 """,
+    # A dark edge under the white focus-town lines, so they read on light fills too.
+    "focus-lines-case": """  - id: focus-lines-case
+    type: line
+    source:
+      type: geojson
+      url: "data/essex-municipalities-land.geojson?v=20261221u"
+    filter: ["in", ["get", "BASENAME"], ["literal", ["Newark", "Irvington", "East Orange", "City of Orange", "Maplewood", "South Orange"]]]
+    paint:
+      line-color: "#1b1e18"
+      line-width: 4.2
+
+""",
     "glow-gsp": glow("glow-gsp", '["all", ["==", ["get", "kind"], "highway"], ["==", ["get", "road"], "Garden State Parkway"]]'),
+    "glow-gsp-case": glow("glow-gsp", '["all", ["==", ["get", "kind"], "highway"], ["==", ["get", "road"], "Garden State Parkway"]]', case=True),
     "glow-280": glow("glow-280", '["all", ["==", ["get", "kind"], "highway"], ["==", ["get", "road"], "Interstate 280"]]'),
+    "glow-280-case": glow("glow-280", '["all", ["==", ["get", "kind"], "highway"], ["==", ["get", "road"], "Interstate 280"]]', case=True),
     "glow-78": glow("glow-78", '["all", ["==", ["get", "kind"], "highway"], ["==", ["get", "road"], "Interstate 78"]]'),
+    "glow-78-case": glow("glow-78", '["all", ["==", ["get", "kind"], "highway"], ["==", ["get", "road"], "Interstate 78"]]', case=True),
     "hw-1956": hw("hw-1956", 1956),
     "hw-1977": hw("hw-1977", 1977),
     "sfave": """  - id: sfave
@@ -329,7 +353,10 @@ L = {
 """,
 }
 SNAPS = [1797, 1813, 1840, 1869, 1908]
-FAM = {"Newark": "#1f4e9c", "Orange": "#f47230", "Bloomfield": "#008a17", "Caldwell": "#f2a600", "Springfield": "#b8b8b8"}
+# data/part1-lineage*.geojson: Millburn carries family "Millburn" from 1857 (its own colour, not
+# Springfield Township's grey), and the 1908 label reads Nutley (Franklin Township took the name in 1902).
+FAM = {"Newark": "#1f4e9c", "Orange": "#f47230", "Bloomfield": "#008a17", "Caldwell": "#f2a600",
+       "Springfield": "#b8b8b8", "Millburn": "#9467bd"}
 
 
 def _tint(h, w=0.5):
@@ -380,7 +407,7 @@ for y in SNAPS:
 """
 LIN_LAYERS = [f"{k}-{y}" for y in SNAPS for k in ("lin",)] + [f"lin-line-{y}" for y in SNAPS]
 LIN_LABELS = [f"lin-lab-{y}" for y in SNAPS]
-LIN_NOTE = '<p class="story-note">Drawn on today\'s town lines; the old lines differed in places. Darker shade: formed since the last map.</p>'
+LIN_NOTE = '<p class="story-note">Drawn on today\'s town lines; the old lines differed in places.</p>'
 
 
 def lin(y):
@@ -411,26 +438,86 @@ L["focus-names"] = """  - id: focus-names
 
 """
 
-ALL_TOGGLE = [k for k in L if k not in ("town-lines", "focus-lines", "focus-names")]
+ND = "#7d7d7d"  # no data, on every map
+
+
+def nd_step(prop, stops):
+    """A step colour ramp that paints features without a number in the no-data grey."""
+    flat = ", ".join(f'"{c}"' if i % 2 == 0 else str(c) for i, c in enumerate(stops))
+    return f'["case", ["==", ["typeof", ["get", "{prop}"]], "number"], ["step", ["get", "{prop}"], {flat}], "{ND}"]'
+
+
+def fill_flow(id_, url, color, filt=None, outline="rgba(255,255,255,0.3)"):
+    f = f"    filter: {filt}\n" if filt else ""
+    return f"""  - id: {id_}
+    type: fill
+    source:
+      type: geojson
+      url: "{url}"
+{f}    layout:
+      visibility: none
+    paint:
+      fill-color: {color}
+      fill-opacity: 1
+      fill-outline-color: "{outline}"
+
+"""
+
+
+# The county under every data map: wherever a map has no feature, this grey shows (no data).
+L["nodata"] = fill_flow("nodata", "data/essex-municipalities-land.geojson?v=20261221u", f'"{ND}"', outline=ND)
+VAC_STOPS = ["#fff5eb", 3, "#fdd0a2", 6, "#fdae6b", 10, "#f16913", 15, "#a63603"]
+L["vacancy-2020"] = fill_flow("vacancy-2020", f"data/part3-tracts-2020.geojson?v={V}", nd_step("vacancy", VAC_STOPS))
+HV_STOPS = ["#8c510a", 0.5, "#d8b365", 0.75, "#f6e8c3", 0.9, "#f5f5f5", 1.1, "#c7eae5", 1.5, "#5ab4ac", 2, "#01665e"]
+L["homevalue-2020"] = fill_flow("homevalue-2020", f"data/part3-tracts-2020.geojson?v={V}", nd_step("hv", HV_STOPS))
+SCH_STOPS = ["#f1eef6", 5000, "#bdc9e1", 15000, "#74a9cf", 20000, "#2b8cbe", 23000, "#045a8d"]
+L["school-local"] = fill_flow("school-local", f"data/part3-school-local.geojson?v={V}", nd_step("local_pp", SCH_STOPS))
+# HOLC, county view: whole grades only; averaged grades in one neutral tone (shown in full for Newark).
+L["redlining-all"] = L["redlining"].replace("id: redlining\n", "id: redlining-all\n")
+L["redlining"] = L["redlining"].replace('        - "rgba(0,0,0,0)"\n', '        - "rgba(0,0,0,0)"\n', 1)
+for half in ("1.5", "2.5", "3.5"):
+    i = L["redlining"].index(f'["==", ["get", "combined_s"], {half}]')
+    j = L["redlining"].index("\n", L["redlining"].index("\n", i) + 1)  # the colour line after it
+    line = L["redlining"][L["redlining"].index("\n", i) + 1:j]
+    L["redlining"] = L["redlining"].replace(f'["==", ["get", "combined_s"], {half}]\n{line}',
+                                            f'["==", ["get", "combined_s"], {half}]\n        - "#9a9f90"', 1)
+DATA = {"redlining", "redlining-all", "race-1960", "race-1970", "race-1980", "race-2020", "majority", "income-1970",
+        "income-2020", "value", "canopy", "nocar", "vacancy-2020", "homevalue-2020", "school-local"}
+CASED = {"glow-gsp", "glow-280", "glow-78", "focus-lines"}
+
+ALL_TOGGLE = [k for k in L if k not in ("town-lines", "focus-lines", "focus-lines-case", "focus-names")]
 
 # ---- Legends -------------------------------------------------------------------------------
-def legend(items, one=False):
+def legend(items, one=False, nodata=False):
     cls = "story-legend one-col" if one else "story-legend"
+    items = list(items) + ([(ND, "no data")] if nodata else [])
     return (f'      <ul class="{cls}">\n' + "".join(f'        <li><span style="background:{c}"></span>{t}</li>\n' for c, t in items)
             + "      </ul>\n")
 
 
 LG_RACE = legend([("#045a8d", "80&ndash;100% white"), ("#2b8cbe", "60&ndash;80%"), ("#74a9cf", "40&ndash;60%"),
-                  ("#bdc9e1", "20&ndash;40%"), ("#f1eef6", "under 20%")])
+                  ("#bdc9e1", "20&ndash;40%"), ("#f1eef6", "under 20%")], nodata=True)
 LG_INC = legend([("#01665e", "2&times; US median or more"), ("#5ab4ac", "1.5&ndash;2&times;"), ("#c7eae5", "1.1&ndash;1.5&times;"),
                  ("#f5f5f5", "about the US median"), ("#f6e8c3", "0.75&ndash;0.9&times;"), ("#d8b365", "0.5&ndash;0.75&times;"),
-                 ("#8c510a", "under half")])
+                 ("#8c510a", "under half")], nodata=True)
 LG_HOLC = legend([("#4a7c45", "A &ldquo;Best&rdquo;"), ("#7ab3c1", "B &ldquo;Still desirable&rdquo;"),
-                  ("#ffff80", "C &ldquo;Declining&rdquo;"), ("#d4666a", "D &ldquo;Hazardous&rdquo;")])
+                  ("#ffff80", "C &ldquo;Declining&rdquo;"), ("#d4666a", "D &ldquo;Hazardous&rdquo;"),
+                  ("#9a9f90", "averaged grade (see the Newark close-up)"), (ND, "not graded")])
+LG_HOLC_ALL = legend([("#4a7c45", "1 A &ldquo;Best&rdquo;"), ("#2166ac", "1.5"), ("#7ab3c1", "2 B &ldquo;Still desirable&rdquo;"),
+                      ("#b5efe6", "2.5"), ("#ffff80", "3 C &ldquo;Declining&rdquo;"), ("#e0a46c", "3.5"),
+                      ("#d4666a", "4 D &ldquo;Hazardous&rdquo;"), (ND, "not graded")])
 LG_MAJ = legend([("#54278f", "by 1970"), ("#756bb1", "1980"), ("#9e9ac8", "1990"), ("#bcbddc", "2000"),
                  ("#dadaeb", "2010"), ("#efedf5", "2020"), ("#f6efd6", "still majority white")])
-LG_FAM = legend([("#1f4e9c", "Newark"), ("#f47230", "from Orange"), ("#008a17", "from Bloomfield"),
-                 ("#f2a600", "from Caldwell Township"), ("#b8b8b8", "Springfield Township (now Union County)")], one=True)
+def fam_legend(millburn):
+    """Each family in two shades: darker = formed since the last map, lighter = already there."""
+    rows = [("Newark", "Newark"), ("Orange", "from Orange"), ("Bloomfield", "from Bloomfield"),
+            ("Caldwell", "from Caldwell Township")]
+    rows.append(("Millburn", "Millburn, from Springfield Township (1857)") if millburn
+                else ("Springfield", "Springfield Township (now Union County)"))
+    return ('      <ul class="story-legend one-col fam-legend">\n' + "".join(
+        f'        <li><span style="background:{FAM[k]}"></span><span style="background:{_tint(FAM[k])}"></span>{t}</li>\n'
+        for k, t in rows) + "      </ul>\n"
+            + '      <p class="story-note">Left swatch: formed since the last map. Right: formed earlier.</p>\n')
 
 
 # ---- Writer -------------------------------------------------------------------------------------
@@ -439,11 +526,16 @@ def story(path, sid, title_comment, layers, center, zoom, chapters, footer):
            f"# {title_comment}\n# GENERATED by atlas/Story/build_parts123.py: edit that script, not this file.\n",
            f"type: scrollytelling\nid: {sid}\ntheme: light\nshowMarkers: false\n\n",
            f'config:\n  mapStyle: "styles/basemap.json?v=1"\n  center: {center}\n  zoom: {zoom}\n  interactive: false\n\nlayers:\n']
+    expand = lambda ks: [k2 for k in ks for k2 in ([k + "-case", k] if k in CASED else [k])]
+    layers = (["nodata"] if DATA & set(layers) else []) + expand(layers)
     out += [L[k] for k in layers]
     out.append("chapters:\n")
     toggles = [k for k in layers if k in ALL_TOGGLE]
     for ch in chapters:
-        show = [k for k in ch.get("show", []) if k in layers]
+        want = expand(ch.get("show", []))
+        if DATA & set(want):
+            want = ["nodata"] + want
+        show = [k for k in want if k in layers]
         hide = [k for k in toggles if k not in show]
         img = f'    image: "{ch["image"]}?v={V}"\n' if ch.get("image") else ""
         out.append(f"""  - id: {ch["id"]}
@@ -495,41 +587,45 @@ share30 = 100 * nw["1930"] / cty["1930"]
 share20 = 100 * nw["2020"] / cty["2020"]
 nw_peak_drop = 100 * (1 - nw["1990"] / nw["1950"])
 rest = lambda y: cty[str(y)] - nw[str(y)]
+_lost = [(t, 100 * (1 - POP.loc[t, "1990"] / POP.loc[t, "1950"])) for t in POP.index
+         if t not in ("Newark", "Essex County total") and POP.loc[t, "1990"] < POP.loc[t, "1950"]]
+_lost.sort(key=lambda d: -d[1])
+LOST = ("; ".join(f"{t.replace('City of ', '')} lost {v:.0f}%" for t, v in _lost) if _lost else "every town grew")
 COUNTY_C, COUNTY_Z = [-74.245, 40.787], 10.55
 FOC_C, FOC_Z = [-74.226, 40.747], 12.0
 first = {t: first_minority(t) for t in FOCUS}
 
 part1 = [
     dict(id="intro", title="Part 1. How Essex came apart", text=p(
-        f"Essex County is 22 towns and cities. In 2020 they held {cty['2020']:,} people. In 1930 more than half of them, {share30:.0f}%, lived in one city: Newark. By 2020 it was {share20:.0f}%.",
-        "The towns share streets, rail lines and highways. Over the twentieth century some became predominantly Black and lower-income while others remained predominantly white and higher-income. This part traces that divergence county-wide: how the municipal boundaries were drawn, how the region grew, and the decades in which the towns diverged.",
+        f"Essex County comprises 22 towns and cities. In 2020 its population was {cty['2020']:,} people. In 1930, {share30:.0f}% lived in one city: Newark. By 2020 it was {share20:.0f}%.",
+        "The towns share streets, rail lines and highways. Over the twentieth century some became predominantly Black and lower-income while others remained predominantly white and higher-income. This chapter traces that divergence county-wide: how the municipal boundaries were drawn, how the region grew, and when the towns diverged.",
         '<p class="story-note">Scroll to advance. Each part ends with a link to the next.</p>',
         src(S_POP)),
          show=[]),
     dict(id="lineage-1797", title="Before 1798, Newark Township covered nearly all of Essex", text=p(
         "Newark was settled in 1666. Until 1798 Newark Township covered nearly all of what is now Essex County: the Oranges, Irvington, Maplewood, South Orange, Bloomfield, Montclair, Belleville, Nutley and the hills to the west. Only Millburn, then part of Springfield Township, lay outside it.",
-        LG_FAM, LIN_NOTE, src(S_HIST)),
+        fam_legend(False), LIN_NOTE, src(S_HIST)),
          show=lin(1797)),
     dict(id="lineage-1813", title="1798–1813: Caldwell, Orange, Bloomfield and Livingston separate", text=p(
         "Caldwell Township (today's Fairfield) formed in 1798 from the western hills. Orange left Newark Township in 1806 and Bloomfield in 1812. Livingston came out of Caldwell Township in 1813.",
         "Each colour is a branch: the towns that later split from Orange, from Bloomfield and from Caldwell Township.",
-        LG_FAM, LIN_NOTE, src(S_HIST)),
+        fam_legend(False), LIN_NOTE, src(S_HIST)),
          show=lin(1813)),
     dict(id="lineage-1840", title="1834–1840: Clinton Township and Belleville separate", text=p(
         "In 1834 Orange's southern part became Clinton Township: the land that is now Irvington and Maplewood. Belleville left Bloomfield in 1839. Newark became a city in 1836.",
-        LG_FAM, LIN_NOTE, src(S_HIST)),
+        fam_legend(False), LIN_NOTE, src(S_HIST)),
          show=lin(1840)),
     dict(id="lineage-1869", title="1857–1869: Orange divides into four municipalities", text=p(
         "Millburn formed from Springfield Township in 1857. In 1861 South Orange Township (today's Maplewood) formed from Clinton Township and Orange. East Orange and West Orange left Orange in 1863. Montclair left Bloomfield in 1868, and South Orange became a village inside South Orange Township in 1869.",
         "The Oranges divided over local disputes about the cost of paid police, fire and street departments.",
-        LG_FAM, LIN_NOTE, src(S_HIST)),
+        fam_legend(True), LIN_NOTE, src(S_HIST)),
          show=lin(1869)),
     dict(id="lineage-1908", title="1874–1908: the county reaches its present 22 municipalities", text=p(
         "Irvington became a village in 1874, Nutley (as Franklin Township) the same year. The Caldwell branch split into Caldwell, Verona Township (now Cedar Grove), North Caldwell, Essex Fells, West Caldwell and Verona; Glen Ridge left Bloomfield in 1895, and Roseland left Livingston in 1908. The rest of Clinton Township went to Newark in 1902.",
-        "By 1908 the county had the 22 municipalities it has today. South Orange Township was renamed Maplewood in 1922.",
-        LG_FAM, LIN_NOTE, src(S_HIST)),
+        "By 1908 the county had the 22 municipalities it has today. South Orange began as a village inside South Orange Township in 1869 and became fully independent of the township in 1904. The rest of the township, which kept the South Orange name, was renamed Maplewood in 1922. That is why the two neighbouring towns share a school district and a history but have separate governments.",
+        fam_legend(True), LIN_NOTE, src(S_HIST)),
          show=lin(1908)),
-    dict(id="split", title="One township, then many", text=p(
+    dict(id="split", title="One town fragmented into many", text=p(
         "Newark was settled in 1666. Its land took in what are now the Oranges, Bloomfield, Montclair, Belleville and Nutley. Over the next 250 years that land was divided again and again.",
         "Orange left Newark Township in 1806, Bloomfield in 1812. In the 1860s Orange itself split into Orange, East Orange, West Orange and South Orange Township (now Maplewood), after local disputes over the cost of paid police, fire and street departments. South Orange broke off as a village in 1869. Glen Ridge left Bloomfield in 1895: residents on the hill complained of unpaved roads, no water or sewers, and schools miles away. Roseland, in 1908, was the last.",
         "Newark took some land back (Clinton Township in 1902, Vailsburg in 1905), but in 1904 Bloomfield turned down a &ldquo;Greater Newark&rdquo;. The lines on this map are mostly over a century old.",
@@ -540,7 +636,7 @@ part1 = [
          show=["founded", "founded-labels"]),
     dict(id="connected", title="Separate governments, one rail and streetcar network", text=p(
         "The separate towns remained one region. The Morris &amp; Essex railroad reached Orange in 1836. Horsecars ran up Main Street from Newark to Orange from 1862 and along South Orange Avenue from 1865; the lines were electrified in the 1890s. Newark's City Subway opened in 1935.",
-        f"Residents commonly lived in one town and worked in another, with Newark as the centre: in 1950 it still had {nw['1950']:,} residents. The city then lost population for four decades, {nw_peak_drop:.0f}% between 1950 and 1990, while the other 21 towns grew.",
+        f"Residents commonly lived in one town and worked in another, with Newark as the centre: in 1950 it still had {nw['1950']:,} residents. The city then lost population for four decades, {nw_peak_drop:.0f}% between 1950 and 1990. The other 21 towns together gained {rest(1990) - rest(1950):,} residents over the same years, though not every town grew: {LOST}.",
         deeper(("essex-population.html", "Population by decade")),
         src(S_POP + " Transit history: Wikipedia, Newark Light Rail and municipal histories.")),
          image="images/part1-population.svg", show=["founded"]),
@@ -549,9 +645,18 @@ part1 = [
         "The Federal Housing Administration, which insured mortgages from 1934, advised lenders to avoid &ldquo;inharmonious racial groups&rdquo;. From 1945 to 1959 African Americans received less than 2% of federally insured home loans. Historians continue to debate how far the HOLC maps themselves shaped lending; at minimum they record how federal appraisers assessed each place.",
         f"In Essex the D grades were concentrated in Newark and the inner towns. Of the graded land, {pct(H['Newark']['red'])} of Newark's and {pct(H['Irvington']['red'])} of Irvington's was graded D or close to it, against {pct(H['Maplewood']['red'])} of Maplewood's and {pct(H['South Orange']['red'])} of South Orange's. {pct(H['Maplewood']['best'])} of Maplewood's and {pct(H['South Orange']['best'])} of South Orange's was graded A.",
         LG_HOLC,
-        '<p class="story-note">Some areas carry half grades where the 1930s maps overlap; the map shows them in between.</p>',
         src(S_HOLC + " FHA figures: Wikipedia, Redlining.")),
          show=["redlining"]),
+    dict(id="newark-1959", title="1959: Newark's planners marked the same neighbourhoods for clearance", text=p(
+        "Two decades after the HOLC survey, the Newark Central Planning Board scored every block in the city for &ldquo;blight&rdquo; and sorted it into areas for conservation, rehabilitation and clearance (the 1959 map beside this text).",
+        "The blocks it marked for clearance lie in the Central Ward and the neighbourhoods around downtown: the same ground the HOLC had graded lowest, and where, in 1960, most of Newark's Black residents lived (next map). The planners' &ldquo;blight&rdquo; designation coincides with the predominantly Black parts of the city.",
+        "On this close-up the half grades (1.5, 2.5, 3.5) are areas where the HOLC grade was averaged with the 1959 score, to show how planners in both periods assessed the same space.",
+        LG_HOLC_ALL,
+        '<div class="side-figure" hidden><img src="images/newark-urban-renewal-1959.jpg?v=1" width="1400" height="1871" '
+        'alt="1959 map of Newark titled Urban Renewal, Newark, New Jersey, shading each block by a weighted penalty score; the clearance blocks, in red, fill the Central Ward and the areas around downtown.">'
+        '<p>Urban Renewal &ndash; Newark, New Jersey, October 1959. Source: Newark Central Planning Board.</p></div>',
+        src(S_HOLC + " 1959 scores: Newark Central Planning Board, <i>Urban Renewal &ndash; Newark, New Jersey</i>, October 1959.")),
+         show=["redlining-all"], center=[-74.102, 40.728], zoom=11.9),
     dict(id="race-1960", title="1960: most tracts under 60% white were in Newark", text=p(
         f"In 1960 Essex County was {pct(C.loc[1960, 'county_white'])} white. Newark was {pct(C.loc[1960, 'newark_white'])} white, the other 21 towns together {pct(C.loc[1960, 'rest_white'])}.",
         "Darker blue means a higher share of white residents. Of the 47 tracts under 60% white, 37 were in Newark; the rest were in East Orange, Montclair and Orange.",
@@ -560,7 +665,7 @@ part1 = [
     dict(id="highways", title="1951–1977: the highways cross the inner towns, not Maplewood or South Orange", text=p(
         "The New Jersey Turnpike opened along Newark's eastern edge in 1951 and the Garden State Parkway through the inner suburbs in 1955. Interstate 280 opened west from Newark in 1973, Route 24 in 1974, and I-78 through Newark and Irvington by 1977.",
         "I-280 was built through the centres of Orange, East Orange and Newark, and its construction demolished much of their historic downtowns. The highways pass through the older, denser towns; none crosses Maplewood or South Orange.",
-        legend([("#222222", "limited-access highways open by 1977"), ("#ffd23f", "Parkway, I-280, I-78")], one=True),
+        legend([("#b9bdb0", "limited-access highways open by 1977"), ("#ffd23f", "Parkway, I-280, I-78")], one=True),
         deeper(("essex-highways.html", "Highways"), ("essex-borders.html", "Borders")),
         src(S_HWY)),
          show=["race-1960", "hw-1977", "glow-gsp", "glow-280", "glow-78"]),
@@ -574,7 +679,7 @@ part1 = [
         f"Newark crossed by {first['Newark']}, East Orange by {first['East Orange']}, Orange by {first['Orange']}, Irvington by {first['Irvington']}. The change moved outward from Newark through the towns the highways crossed, and by 2020 had reached Bloomfield, Belleville and parts of Montclair and West Orange. Maplewood and South Orange, beside Newark and Irvington, were still majority white in 2020; only their tracts along those town lines had crossed.",
         LG_MAJ, src(S_NHGIS("1970–2020"))),
          show=["majority", "hw-1977"]),
-    dict(id="income-2020", title="2020: inner-town incomes below the US median, suburban incomes well above", text=p(
+    dict(id="income-2020", title="2020: Difference in incomes across the county compared to the US median", text=p(
         f"By 2020 Essex was {pct(C.loc[2020, 'county_white'])} white. Incomes divide along the same lines: the inner towns sit below the US median, the western and northern suburbs well above it.",
         "Part 2 examines the six towns around Newark's western edge, where that division is sharpest.",
         LG_INC,
@@ -584,7 +689,7 @@ part1 = [
          show=["income-2020", "focus-lines"]),
 ]
 story("part1-history.yaml", "part1-history", "Part 1 of the story: how Essex County came apart (county-wide).",
-      ["founded", *[f"lin-{y}" for y in SNAPS], "redlining", "race-1960", "race-1970", "majority", "income-2020",
+      ["founded", *[f"lin-{y}" for y in SNAPS], "redlining", "redlining-all", "race-1960", "race-1970", "majority", "income-2020",
        "town-lines", *[f"lin-line-{y}" for y in SNAPS], "hw-1977", "glow-gsp", "glow-280", "glow-78", "founded-labels",
        *LIN_LABELS],
       COUNTY_C, COUNTY_Z, part1, """  <p>Data: US Census 1930&ndash;2020 (NHGIS tracts from 1960; town totals for every year).
@@ -603,8 +708,8 @@ assert now.loc["Maplewood", "highway_land"] == 0 and now.loc["South Orange", "hi
 rows = "".join(
     f"<tr><td>{t}</td><td>{POP.loc[t, '2020']:,}</td><td>{pct(val(t, 1960, 'pct_white'))} &rarr; {pct(val(t, 2020, 'pct_white'))}</td>"
     f"<td>{x(val(t, 1970, 'income_ratio'))} &rarr; {x(val(t, 2020, 'income_ratio'))}</td></tr>" for t in FOCUS)
-TABLE = (f'<table class="stop-table"><tr><th>Town</th><th>People, 2020</th><th>White, 1960 &rarr; 2020</th>'
-         f'<th>Income &divide; US, 1970 &rarr; 2020</th></tr>{rows}</table>')
+TABLE = (f'<table class="stop-table"><tr><th>Town</th><th>Population, 2020</th><th>White, 1960 &rarr; 2020</th>'
+         f'<th>Income/US median, 1970 &rarr; 2020</th></tr>{rows}</table>')
 hwl = {t: now.loc[t, "highway_land"] for t in FOCUS}
 part2 = [
     dict(id="intro", title="Part 2. The focus towns", text=p(
@@ -619,10 +724,10 @@ part2 = [
         LG_RACE, src("US Census 1940 and 1950 printed volumes; 1960&ndash;2020 tract data via IPUMS NHGIS.")),
          image="images/part2-white.svg", show=["race-1960", "focus-names"]),
     dict(id="highways", title="Highways run through four of the six towns; none crosses Maplewood or South Orange", text=p(
-        "Orange shading: land within a quarter mile of a limited-access highway.",
+        "Orange outline: land within a quarter mile of a limited-access highway.",
         f"Irvington: {pct(hwl['Irvington'])} of the town (the Parkway and I-78). East Orange: {pct(hwl['East Orange'])} (the Parkway and I-280). Newark: {pct(hwl['Newark'])}. Orange: {pct(hwl['Orange'])} (I-280). Maplewood and South Orange: none.",
         "I-280 was built through downtown Orange and East Orange, where many commercial buildings and Victorian houses were demolished. East Orange's Greenwood section lies between I-280 and the Parkway.",
-        legend([("#ffd23f", "Parkway, I-280, I-78"), ("#f47230", "within &frac14; mile")], one=True),
+        legend([("#ffd23f", "Parkway, I-280, I-78"), ("#f47230", "within &frac14; mile (outline)")], one=True),
         deeper(("essex-borders.html", "Borders: how much highways split each town")),
         src(S_HWY + " Town areas: Census TIGER 2023. History: Wikipedia, Interstate 280 (New Jersey) and East Orange, New Jersey.")),
          show=["hw-band", "hw-1977", "glow-gsp", "glow-280", "glow-78", "focus-names"]),
@@ -670,6 +775,15 @@ story("part2-towns.yaml", "part2-towns", "Part 2 of the story: the six focus tow
 sf = pd.read_csv(D / "story-springfield.csv")
 sfn = pd.read_csv(D / "story-springfield-now.csv").set_index("town")
 inner_txt = lambda f, fmt: ", ".join(f"{t} {fmt(now.loc[t, f])}" for t in INNER)
+# 2016-20 tract maps (build_part3_maps.py): tracts go to the town holding their interior point.
+_tr = gpd.read_file(D / "part3-tracts-2020.geojson").to_crs(FT)
+_pt = _tr.assign(geometry=_tr.representative_point())
+_tr = gpd.sjoin(_pt, muni[["town", "geometry"]], predicate="within")
+TR = {t: _tr[_tr.town == t] for t in FOCUS}
+n_tr = lambda t: len(TR[t])
+hv_above = lambda t: int((TR[t].hv > 1).sum())
+vac10 = lambda t: int((TR[t].vacancy >= 10).sum())
+US_HV = 229800
 part3 = [
     dict(id="intro", title="Part 3. What the split left", text=p(
         "Parts 1 and 2 traced who lived where. This part compares the six towns on income, housing, the tax base, school revenue, tree canopy and car ownership, mostly for 2020. The same division appears on each measure: Newark, Irvington, East Orange and Orange on one side, Maplewood and South Orange on the other.",
@@ -682,13 +796,20 @@ part3 = [
     dict(id="home-value", title=f"Home values: Maplewood's premium over Irvington grew from {xt(val('Maplewood', 1960, 'home_value') / val('Irvington', 1960, 'home_value'))} to {xt(val('Maplewood', 2020, 'home_value') / val('Irvington', 2020, 'home_value'))}", text=p(
         f"In 1960 a typical home in Maplewood was worth {x(val('Maplewood', 1960, 'home_value') / val('Irvington', 1960, 'home_value'))} one in Irvington. By 2020 it was {x(val('Maplewood', 2020, 'home_value') / val('Irvington', 2020, 'home_value'))}.",
         "All six towns follow the regional housing market, including the late-1980s boom and the 2008 crash, but Maplewood and South Orange remain well above the other four throughout. In 2020 homes in Irvington and East Orange were worth less than the US median.",
-        src("US Census 1960&ndash;2000 and ACS 2006&ndash;10 and 2016&ndash;20, via IPUMS NHGIS. Median value of owner-occupied homes.")),
-         image="images/part3-home-value.svg", show=["income-2020", "focus-names"]),
+        f"The map shows each tract's median home value in 2016&ndash;20 against the US median of {usd(US_HV)}. Every tract in Maplewood ({hv_above('Maplewood')} of {n_tr('Maplewood')}) and South Orange ({hv_above('South Orange')} of {n_tr('South Orange')}) is above it; in Irvington {hv_above('Irvington')} of {n_tr('Irvington')} are, and in East Orange {hv_above('East Orange')} of {n_tr('East Orange')}.",
+        legend([("#01665e", "2&times; US median or more"), ("#5ab4ac", "1.5&ndash;2&times;"), ("#c7eae5", "1.1&ndash;1.5&times;"),
+                ("#f5f5f5", "about the US median"), ("#f6e8c3", "0.75&ndash;0.9&times;"), ("#d8b365", "0.5&ndash;0.75&times;"),
+                ("#8c510a", "under half")], nodata=True),
+        src("US Census 1960&ndash;2000 and ACS 2006&ndash;10 and 2016&ndash;20, via IPUMS NHGIS. Median value of owner-occupied homes; map: ACS 2016&ndash;20 tracts.")),
+         image="images/part3-home-value.svg", show=["homevalue-2020", "focus-names"]),
     dict(id="vacancy", title="Vacancy rose in the inner towns after 1980 and stayed low in Maplewood and South Orange", text=p(
         f"In 1960 between {pct(min(val(t, 1960, 'vacancy') for t in FOCUS))} and {pct(max(val(t, 1960, 'vacancy') for t in FOCUS))} of homes stood empty in the six towns. From 1980 vacancy climbed in the inner towns, to {pct(min(val(t, 2010, 'vacancy') for t in INNER))}&ndash;{pct(max(val(t, 2010, 'vacancy') for t in INNER))} in 2010 after the foreclosure crisis. Maplewood and South Orange stayed at or under {pct(max(val(t, y, 'vacancy') for t in OUTER for y in (2010, 2020)))}.",
+        f"The map shows vacancy by tract in 2016&ndash;20. In Irvington {vac10('Irvington')} of {n_tr('Irvington')} tracts and in East Orange {vac10('East Orange')} of {n_tr('East Orange')} had 10% or more of their homes vacant; in Maplewood {vac10('Maplewood')} of {n_tr('Maplewood')} and in South Orange {vac10('South Orange')} of {n_tr('South Orange')}.",
+        legend([("#a63603", "15% or more of homes vacant"), ("#f16913", "10&ndash;15%"), ("#fdae6b", "6&ndash;10%"),
+                ("#fdd0a2", "3&ndash;6%"), ("#fff5eb", "under 3%")], nodata=True),
         '<p class="story-note">Vacant units include homes for sale or rent and homes held off the market.</p>',
-        src("US Census 1960&ndash;2000 and ACS 2006&ndash;10 and 2016&ndash;20, via IPUMS NHGIS.")),
-         image="images/part3-vacancy.svg", show=["income-2020", "hw-1977", "focus-names"]),
+        src("US Census 1960&ndash;2000 and ACS 2006&ndash;10 and 2016&ndash;20, via IPUMS NHGIS; map: ACS 2016&ndash;20 tracts.")),
+         image="images/part3-vacancy.svg", show=["vacancy-2020", "focus-names"]),
     dict(id="tax-base", title="Taxable property per resident is about three times higher in Maplewood and South Orange", text=p(
         f"Taxable property per resident: {inner_txt('ev_pc', usd)}. Maplewood {usd(now.loc['Maplewood', 'ev_pc'])}, South Orange {usd(now.loc['South Orange', 'ev_pc'])}.",
         "Municipalities fund schools, police and streets largely from this base. The inner towns levy higher effective tax rates (2.9&ndash;3.8% in Irvington, East Orange and Orange, against about 2.4&ndash;2.5% in Maplewood and South Orange) and rely more on state aid.",
@@ -700,13 +821,15 @@ part3 = [
     dict(id="schools", title="Spending per pupil is similar; the state supplies most of it in the inner districts", text=p(
         f"Spending per pupil is not lower in the inner towns: {inner_txt('per_pupil', usd)}, against {usd(now.loc['Maplewood', 'per_pupil'])} in the South Orange&ndash;Maplewood district.",
         f"The sources differ. Local taxes give the South Orange&ndash;Maplewood district {usd(now.loc['Maplewood', 'local_per_pupil'])} per pupil; Newark, Irvington, East Orange and Orange raise {usd(min(now.loc[t, 'local_per_pupil'] for t in INNER))}&ndash;{usd(max(now.loc[t, 'local_per_pupil'] for t in INNER))}. The state pays {now.loc[INNER, 'state_aid_share'].min():.0f}&ndash;{now.loc[INNER, 'state_aid_share'].max():.0f}% of the inner districts' school revenue, against {now.loc['Maplewood', 'state_aid_share']:.0f}% in South Orange&ndash;Maplewood.",
-        legend([("#2b8cbe", "property per resident, as before")], one=True),
+        "The map shows the part of each district's spending per pupil that its own property taxes raise. The four inner districts raise under $5,000 per pupil locally; most of the county's other districts raise $20,000 or more.",
+        legend([("#045a8d", "$23,000 or more per pupil from local taxes"), ("#2b8cbe", "$20,000&ndash;23,000"),
+                ("#74a9cf", "$15,000&ndash;20,000"), ("#bdc9e1", "$5,000&ndash;15,000"), ("#f1eef6", "under $5,000")], one=True),
         src("NJ Department of Education, Taxpayers' Guide to Education Spending 2026.")),
-         show=["value", "focus-names"]),
+         show=["school-local", "focus-names"]),
     dict(id="canopy", title="Tree canopy is higher in Maplewood and South Orange than in the inner towns", text=p(
         f"Tree canopy covers {pct(now.loc['Maplewood', 'canopy'])} of Maplewood and {pct(now.loc['South Orange', 'canopy'])} of South Orange. In the inner towns: {inner_txt('canopy', pct)}.",
         legend([("#005a32", "60% or more"), ("#238b45", "50&ndash;60%"), ("#41ab5d", "40&ndash;50%"), ("#74c476", "30&ndash;40%"),
-                ("#a1d99b", "20&ndash;30%"), ("#c7e9c0", "10&ndash;20%"), ("#edf8e9", "under 10%")]),
+                ("#a1d99b", "20&ndash;30%"), ("#c7e9c0", "10&ndash;20%"), ("#edf8e9", "under 10%")], nodata=True),
         deeper(("essex-canopy.html", "Tree canopy, border by border")),
         src("Meta and World Resources Institute, 1&nbsp;m global canopy height map.")),
          show=["canopy", "focus-names"]),
@@ -714,14 +837,17 @@ part3 = [
         f"Households with no car: {inner_txt('nocar', pct)}. Maplewood {pct(now.loc['Maplewood', 'nocar'])}, South Orange {pct(now.loc['South Orange', 'nocar'])}.",
         "Libraries, pools and most schools are run by each municipality, so for households without a car, access depends largely on what their own town provides within walking distance.",
         legend([("#54278f", "45% or more of households"), ("#756bb1", "30&ndash;45%"), ("#9e9ac8", "20&ndash;30%"),
-                ("#bcbddc", "10&ndash;20%"), ("#dadaeb", "5&ndash;10%"), ("#f2f0f7", "under 5%")]),
+                ("#bcbddc", "10&ndash;20%"), ("#dadaeb", "5&ndash;10%"), ("#f2f0f7", "under 5%")], nodata=True),
         deeper(("essex-access.html", "Car and walk access")),
         src("American Community Survey 2020&ndash;24, 5-year estimates.")),
          show=["nocar", "focus-names"]),
     dict(id="springfield", title="Springfield Avenue: incomes along the avenue are lower than the rest of each town", text=p(
         "Springfield Avenue is the old main road west from downtown Newark, through Irvington into Maplewood. In July 1967 much of the uprising's damage was along it.",
         f"In 2020 the tracts along the avenue had lower incomes than the rest of their town in all three towns. More households along it have no car: {sfn.loc['Newark', 'nocar_along'] * 100:.0f}% in Newark and {sfn.loc['Irvington', 'nocar_along'] * 100:.0f}% in Irvington. In Maplewood the avenue is where the town is most mixed, and its tree canopy is {sfn.loc['Maplewood', 'canopy_along'] * 100:.0f}%, against {sfn.loc['Maplewood', 'canopy_town'] * 100:.0f}% for Maplewood as a whole.",
-        "The avenue crosses two town lines without interruption. Part 4 examines eight such borders: what crosses them and what remains on one side.",
+        "The avenue runs continuously across both town lines, but the street itself changes at each one. At the Maplewood–Irvington line, the Maplewood side has a narrower roadway, street trees, brick-lined sidewalks and its own business-district signs and lighting. On the Irvington side the road widens, the trees thin out, the sidewalks are plain concrete, and the signs, lighting and storefronts change. Part 4 examines eight such borders: what crosses them and what remains on one side.",
+        '<div class="side-figure" hidden><img src="images/springfield-ave-maplewood-irvington.jpg?v=1" width="1600" height="770" '
+        'alt="Aerial view of Springfield Avenue at the Maplewood&ndash;Irvington line, marked in red: on the Maplewood side, street trees and brick-edged sidewalks; on the Irvington side, a wider roadway, fewer trees and plain concrete.">'
+        '<p>Springfield Avenue at the town line (red): Maplewood on the left, Irvington on the right. Imagery: Google Earth.</p></div>',
         nxt(4, "Translucent borders"),
         deeper(("essex-story.html", "Irvington and Maplewood, in detail")),
         src("Income: US Census 2020 tracts via IPUMS NHGIS. Households without a car: ACS 2020&ndash;24 block groups. Canopy: Meta and WRI.")),
@@ -729,7 +855,7 @@ part3 = [
          center=[-74.235, 40.733], zoom=12.6),
 ]
 story("part3-outcomes.yaml", "part3-outcomes", "Part 3 of the story: what the split left (outcomes in the focus towns).",
-      ["income-2020", "value", "canopy", "nocar", "sfave-tracts", "town-lines", "focus-lines", "hw-1977",
+      ["income-2020", "homevalue-2020", "vacancy-2020", "value", "school-local", "canopy", "nocar", "sfave-tracts", "town-lines", "focus-lines", "hw-1977",
        "sfave", "focus-names"],
       FOC_C, FOC_Z, part3, """  <p>Data: home value and vacancy, US Census 1960&ndash;2000 and ACS 2006&ndash;10 and 2016&ndash;20
   (NHGIS; town tables from 1970, tract brackets for 1960). Household income and households without a car:

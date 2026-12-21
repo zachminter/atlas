@@ -82,7 +82,7 @@ H = top + rowh * len(T) + 30
 mx = 16000
 x = lambda v: left + (W - left - 80) * v / mx
 poorer = {"Newark", "East Orange", "City of Orange", "Irvington"}
-out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Carlito, Calibri, sans-serif" font-size="12">',
+out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 0 {W + 60} {H}" fill="#eceee6" font-family="Carlito, Calibri, sans-serif" font-size="12">',
        f'<text x="0" y="13" font-weight="bold">Car-free households more than a</text>',
        f'<text x="0" y="26" font-weight="bold">15-minute walk from their town\'s library</text>']
 for i, (_, r) in enumerate(T.iterrows()):
