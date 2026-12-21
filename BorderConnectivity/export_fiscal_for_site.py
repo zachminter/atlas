@@ -2,7 +2,7 @@
 
 Usage: python export_fiscal_for_site.py <analysis output dir> <site dir>
 Run fiscal_gap.py first. Writes, under <site dir>:
-  data/essex-fiscal-towns.geojson    the 42 towns, with fiscal values
+  data/essex-fiscal-towns.geojson    Essex and its land neighbours, with fiscal values
   data/essex-borders-fiscal.geojson  each border, with its 2x2 quadrant
   images/translucent-2x2.png         the scatter chart
 After re-running, bump the ?v= on both files in maps/essex-borders.yaml.
@@ -20,6 +20,9 @@ src, site = Path(sys.argv[1]), Path(sys.argv[2])
 name = lambda t: t.replace("City of Orange", "Orange")
 money = lambda v: f"${v:,.0f}"
 income = lambda v: "$250,000+" if v >= 250000 else money(v)
+# Neighbours across the Passaic or Newark Bay only, with no land border with Essex:
+# left off the site's map so only towns that touch Essex on land are shaded.
+WATER_ONLY = {"Bayonne", "Jersey City", "East Newark", "Harrison", "Kearny", "North Arlington", "Lyndhurst"}
 
 
 def write(gdf, path):
@@ -37,6 +40,7 @@ towns = shapes.merge(t, on="town")
 towns = towns.to_crs(32618)  # project first: simplify() works in the layer's units
 towns["geometry"] = towns.geometry.simplify(5)  # metres; the site only needs the outline
 towns["label"] = towns.town.map(name)
+towns = towns[~towns.label.isin(WATER_ONLY)]
 towns["ev_pc"] = towns.ev_per_capita
 towns["value_text"] = towns.apply(lambda r: f"Taxable property per resident: {money(r.ev_per_capita)}", axis=1)
 towns["tax_text"] = towns.apply(lambda r: f"Effective tax rate {r.effective_tax_rate:.2f}%; "

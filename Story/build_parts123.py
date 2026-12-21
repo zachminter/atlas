@@ -206,7 +206,7 @@ L = {
       fill-outline-color: "rgba(120,120,120,0.4)"
 """),
     **{f"income-{y}": fill(f"income-{y}", f"data/essex-income-{y}.geojson?v=20261220s", INCOME) for y in (1970, 2020)},
-    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221u", """      fill-color:
+    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221w", """      fill-color:
         - step
         - ["get", "ev_pc"]
         - "#f1eef6"
