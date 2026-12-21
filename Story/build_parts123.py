@@ -16,7 +16,7 @@ import pandas as pd
 
 SITE = Path(sys.argv[1])
 D = SITE / "data"
-V = "20261221s"
+V = "20261221t"
 FT = 3424
 FOCUS = ["Newark", "Irvington", "East Orange", "Orange", "Maplewood", "South Orange"]
 INNER, OUTER = FOCUS[:4], FOCUS[4:]
@@ -38,9 +38,11 @@ def first_minority(t):
 
 # HOLC grades by town: share of each town's graded land in each grade.
 holc = gpd.read_file(D / "essex-redlining.geojson").to_crs(FT)
+holc["geometry"] = holc.geometry.make_valid()
 holc["combined_s"] = pd.to_numeric(holc.combined_s)
 holc = holc[holc.combined_s > 0]
 muni = gpd.read_file(D / "essex-municipalities-land.geojson").to_crs(FT)
+muni["geometry"] = muni.geometry.make_valid()
 muni["town"] = muni.BASENAME.replace({"City of Orange": "Orange"})
 H = {}
 for t in FOCUS:
@@ -159,7 +161,7 @@ L = {
         - "#dddddd"
       fill-opacity: 0.85
 """),
-    "redlining": fill("redlining", "data/essex-redlining.geojson?v=20261221s", """      fill-color:
+    "redlining": fill("redlining", "data/essex-redlining.geojson?v=20261221t", """      fill-color:
         - case
         - ["==", ["get", "combined_s"], 1]
         - "#4a7c45"
@@ -180,7 +182,7 @@ L = {
       fill-outline-color: "rgba(0,0,0,0)"
 """),
     **{f"race-{y}": fill(f"race-{y}", f"data/essex-tracts-{y}.geojson?v=20261220s", RACE) for y in (1960, 1970, 1980, 2020)},
-    "majority": fill("majority", "data/story-majority.geojson?v=20261221s", """      fill-color:
+    "majority": fill("majority", "data/story-majority.geojson?v=20261221t", """      fill-color:
         - match
         - [coalesce, [get, first_year], 0]
         - 1940
@@ -204,7 +206,7 @@ L = {
       fill-outline-color: "rgba(120,120,120,0.4)"
 """),
     **{f"income-{y}": fill(f"income-{y}", f"data/essex-income-{y}.geojson?v=20261220s", INCOME) for y in (1970, 2020)},
-    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221s", """      fill-color:
+    "value": fill("value", "data/essex-fiscal-towns.geojson?v=20261221t", """      fill-color:
         - step
         - ["get", "ev_pc"]
         - "#f1eef6"
@@ -218,7 +220,7 @@ L = {
         - "#2b8cbe"
       fill-opacity: 0.8
 """),
-    "canopy": fill("canopy", "data/essex-canopy-towns.geojson?v=20261221s", """      fill-color:
+    "canopy": fill("canopy", "data/essex-canopy-towns.geojson?v=20261221t", """      fill-color:
         - step
         - [get, pct]
         - "#edf8e9"
@@ -236,7 +238,7 @@ L = {
         - "#005a32"
       fill-opacity: 0.85
 """),
-    "nocar": fill("nocar", "data/essex-access-bg.geojson?v=20261221s", """      fill-color:
+    "nocar": fill("nocar", "data/essex-access-bg.geojson?v=20261221t", """      fill-color:
         - step
         - [get, nocar]
         - "#f2f0f7"
@@ -260,7 +262,7 @@ L = {
     type: line
     source:
       type: geojson
-      url: "data/story-springfield-tracts.geojson?v=20261220s"
+      url: "data/story-springfield-tracts.geojson?v=20261221t"
     layout:
       visibility: none
     paint:
@@ -273,7 +275,7 @@ L = {
     type: line
     source:
       type: geojson
-      url: "data/essex-municipalities-land.geojson?v=20261220a"
+      url: "data/essex-municipalities-land.geojson?v=20261221t"
     paint:
       line-color: "#6f6f6f"
       line-width: 0.9
@@ -283,7 +285,7 @@ L = {
     type: line
     source:
       type: geojson
-      url: "data/essex-municipalities-land.geojson?v=20261220a"
+      url: "data/essex-municipalities-land.geojson?v=20261221t"
     filter: ["in", ["get", "BASENAME"], ["literal", ["Newark", "Irvington", "East Orange", "City of Orange", "Maplewood", "South Orange"]]]
     paint:
       line-color: "#111111"
