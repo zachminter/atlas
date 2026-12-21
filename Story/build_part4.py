@@ -33,7 +33,7 @@ from shapely.geometry import Point
 SITE, BC, COUSUB = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
 D = SITE / "data"
 FT = 3424
-V = "20261220b"
+V = "20261220c"
 
 # The walk around the seam, in order.
 STOPS = [("Irvington", "Newark"), ("Irvington", "Maplewood"), ("Maplewood", "Newark"),
@@ -334,23 +334,6 @@ w(f"""  - id: borders
       line-width: ["interpolate", ["linear"], ["zoom"], 11, 4, 15, 9]
 
 """)
-# Street View points, one pair of layers per stop so each stop shows only its own.
-for n in range(1, 9):
-    w(f"""  - id: sv-{n}
-    type: circle
-    source:
-      type: geojson
-      url: "data/part4-streetview.geojson?v={V}"
-    filter: ["==", ["get", "stop"], {n}]
-    layout:
-      visibility: none
-    paint:
-      circle-radius: 7
-      circle-color: "#ffffff"
-      circle-stroke-color: "#111111"
-      circle-stroke-width: 3
-
-""")
 w("chapters:\n")
 LEGEND = ("      <ul class=\"story-legend one-col\">\n"
           "        <li><span style=\"background:#6a4ce2\"></span>translucent: people cross, the gap stays</li>\n"
@@ -397,7 +380,7 @@ w(f"""  - id: intro
     zoom: {SEAM_Z}
     alignment: left
     layers:
-      hide: [glow-1, sv-1]
+      hide: [glow-1]
 
 """)
 for r in R.itertuples():
@@ -417,7 +400,7 @@ for r in R.itertuples():
     geom = L[L.stop == r.stop].to_crs(FT).geometry.iloc[0]
     zoom = fit_zoom(geom)
     hide = [h for m in range(1, 9) if m != r.stop
-            for h in (f"glow-{m}", f"sv-{m}")]
+            for h in (f"glow-{m}",)]
     w(f"""  - id: stop-{r.stop}
     title: "Stop {r.stop}: {r.a} – {r.b}"
     description: >-
@@ -440,7 +423,7 @@ for r in R.itertuples():
     zoom: {zoom}
     alignment: left
     layers:
-      show: [glow-{r.stop}, sv-{r.stop}]
+      show: [glow-{r.stop}]
       hide: [{', '.join(hide)}]
 
 """)
@@ -469,7 +452,7 @@ w(f"""  - id: pattern
     zoom: {SEAM_Z}
     alignment: left
     layers:
-      hide: [glow-8, sv-8]
+      hide: [glow-8]
 
   - id: limits
     title: "What this shows, and what comes next"
