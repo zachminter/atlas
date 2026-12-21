@@ -337,14 +337,14 @@ w(f"""  - id: intro
       <p>Parts 1 to 3 showed how Essex County's towns came apart and what the
       split left behind. This part asks what keeps them apart today, when the
       lines between them are mostly ordinary streets.</p>
-      <p>A <b>translucent border</b> lets people, traffic and money pass
-      through, while the harm of disinvestment, and the tax base that could
-      repair it, stay on one side. It is not a label for every town line. It
-      fits some borders and not others.</p>
-      <p>This part walks around eight borders between Newark, Irvington,
-      Maplewood, South Orange, Orange and East Orange. People cross all eight
-      freely. {WORD[n_tr]} of them still separate very different places; the other
-      {WORD[8 - n_tr].lower()} do not. The difference is which towns a border separates.</p>
+      <p>A <b>translucent border</b> is one that people, traffic and money
+      cross freely, while disinvestment, and the tax base that could address
+      it, remain on one side. The term describes some town lines in Essex and
+      not others.</p>
+      <p>This part examines eight borders between Newark, Irvington,
+      Maplewood, South Orange, Orange and East Orange. All eight are open to
+      movement. {WORD[n_tr]} of them separate very different places; the other
+      {WORD[8 - n_tr].lower()} do not. What distinguishes them is which towns a border separates.</p>
 {LEGEND}      <p class="story-note">Towns are shaded by taxable property per
       resident: darker means more.</p>
     center: {cam(L.to_crs(FT).union_all())}
@@ -354,7 +354,7 @@ w(f"""  - id: intro
       hide: [glow-1]
 
   - id: measures
-    title: "What crosses, what stays"
+    title: "Each border is measured for what crosses it and what stays on one side"
     description: >-
       <p>Each stop gives the same measures.</p>
       <p><b>What crosses</b>: walking across the line compared with nearby
@@ -365,7 +365,7 @@ w(f"""  - id: intro
       canopy within 200&nbsp;m of the line.</p>
       <p><b>Who knows whom</b>: Facebook friendships between the ZIP codes on
       each side, compared with what the distance between them predicts.</p>
-      <p>Each stop also has a street that crosses the line, with a Street View
+      <p>Each stop also names a street that crosses the line, with a Street View
       link on each side, about 70&nbsp;m from the border.</p>
     center: {cam(L.to_crs(FT).union_all())}
     zoom: {SEAM_Z}
@@ -393,7 +393,7 @@ for r in R.itertuples():
     hide = [h for m in range(1, 9) if m != r.stop
             for h in (f"glow-{m}",)]
     w(f"""  - id: stop-{r.stop}
-    title: "Stop {r.stop}: {r.a} – {r.b}"
+    title: "Stop {r.stop}: {r.a}–{r.b}, {kind}"
     description: >-
       <p><span class="stop-type" style="background:{col}"></span><b>{kind.capitalize()}.</b>
       {NOTES[k]}</p>
@@ -410,6 +410,9 @@ for r in R.itertuples():
       <p class="stop-sv">Street View on <b>{r.street}</b>:
       <a href="{sv_link(pa)}" target="_blank" rel="noopener">{r.a} side</a> &middot;
       <a href="{sv_link(pb)}" target="_blank" rel="noopener">{r.b} side</a></p>
+      <p class="chapter-source">Sources: OpenStreetMap walking network (OSMnx, 2026); LEHD LODES 8, 2024;
+      Meta Social Connectedness Index; NJ Table of Equalized Valuations 2026; US Census 1970 and 2020 (NHGIS);
+      NJ DOE Taxpayers' Guide 2026; Meta and WRI canopy height.</p>
     center: {cam(geom, zoom)}
     zoom: {zoom}
     alignment: left
@@ -422,9 +425,9 @@ tr = R[R.type == "translucent"]
 op = R[R.type != "translucent"]
 med = lambda s: f"{np.nanmedian(s):.1f}"
 w(f"""  - id: pattern
-    title: "The pattern"
+    title: "The four translucent borders all separate the inner towns from South Orange–Maplewood"
     description: >-
-      <p>All eight borders are easy to cross. What differs is what stays.</p>
+      <p>All eight borders are open to movement. They differ in what stays on each side.</p>
       <table class="stop-table">
         <tr><th></th><th>Translucent ({len(tr)})</th><th>Open, similar ({len(op)})</th></tr>
         <tr><td>Property per resident gap</td><td>{med(tr.property_gap)}&times;</td><td>{med(op.property_gap)}&times;</td></tr>
@@ -436,9 +439,10 @@ w(f"""  - id: pattern
       school district. The four borders inside each group separate towns that
       look alike, and their residents are friends across the line at or above
       the rate distance predicts.</p>
-      <p>So the town line alone does not make a border translucent. What makes
-      it translucent is that it divides two very different tax bases, school
-      systems and social networks, while letting everything else through.</p>
+      <p>The town line itself does not make a border translucent. The
+      translucent borders are those that divide very different tax bases,
+      school systems and social networks while remaining open to movement.</p>
+      <p class="chapter-source">Source: medians of the stop measures above; same sources.</p>
 {LEGEND}    center: {cam(L.to_crs(FT).union_all())}
     zoom: {SEAM_Z}
     alignment: left
@@ -446,11 +450,11 @@ w(f"""  - id: pattern
       hide: [glow-8]
 
   - id: limits
-    title: "What this shows, and what comes next"
+    title: "These measures locate the gaps; they do not explain them"
     description: >-
       <p>These measures show where the lines are open and where the gaps sit.
-      They do not show why. That needs comparisons over time, and the people
-      who live on each side.</p>
+      They do not show why. That requires comparisons over time and research
+      with residents on each side.</p>
       <p>Not yet measured: the harm that crosses, such as highway traffic and
       air pollution passing through the inner towns, and how streets and
       sidewalks change at each line. The Street View links are a first look;
