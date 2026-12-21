@@ -67,7 +67,7 @@ RACE = """      fill-color:
         - "#2b8cbe"
         - 80
         - "#045a8d"
-      fill-opacity: 0.8
+      fill-opacity: 1
       fill-outline-color: "rgba(255,255,255,0.6)"
 """
 INCOME = """      fill-color:
@@ -88,7 +88,7 @@ INCOME = """      fill-color:
         - "#5ab4ac"
         - 2
         - "#01665e"
-      fill-opacity: 0.85
+      fill-opacity: 1
       fill-outline-color: "rgba(120,120,120,0.35)"
 """
 
@@ -159,7 +159,7 @@ L = {
         - "1902-1908"
         - "#f7fbff"
         - "#dddddd"
-      fill-opacity: 0.85
+      fill-opacity: 1
 """),
     "redlining": fill("redlining", "data/essex-redlining.geojson?v=20261221u", """      fill-color:
         - case
@@ -178,7 +178,7 @@ L = {
         - ["==", ["get", "combined_s"], 4]
         - "#d4666a"
         - "rgba(0,0,0,0)"
-      fill-opacity: 0.75
+      fill-opacity: 1
       fill-outline-color: "rgba(0,0,0,0)"
 """),
     **{f"race-{y}": fill(f"race-{y}", f"data/essex-tracts-{y}.geojson?v=20261220s", RACE) for y in (1960, 1970, 1980, 2020)},
@@ -202,7 +202,7 @@ L = {
         - 2020
         - "#efedf5"
         - "#f6efd6"
-      fill-opacity: 0.85
+      fill-opacity: 1
       fill-outline-color: "rgba(120,120,120,0.4)"
 """),
     **{f"income-{y}": fill(f"income-{y}", f"data/essex-income-{y}.geojson?v=20261220s", INCOME) for y in (1970, 2020)},
@@ -218,7 +218,7 @@ L = {
         - "#74a9cf"
         - 450000
         - "#2b8cbe"
-      fill-opacity: 0.8
+      fill-opacity: 1
 """),
     "canopy": fill("canopy", "data/essex-canopy-towns.geojson?v=20261221u", """      fill-color:
         - step
@@ -236,7 +236,7 @@ L = {
         - "#238b45"
         - 60
         - "#005a32"
-      fill-opacity: 0.85
+      fill-opacity: 1
 """),
     "nocar": fill("nocar", "data/essex-access-bg.geojson?v=20261221u", """      fill-color:
         - step
@@ -252,11 +252,11 @@ L = {
         - "#756bb1"
         - 45
         - "#54278f"
-      fill-opacity: 0.85
+      fill-opacity: 1
       fill-outline-color: "rgba(255,255,255,0.35)"
 """),
     "hw-band": fill("hw-band", f"data/part2-highway-band.geojson?v={V}", """      fill-color: "#f47230"
-      fill-opacity: 0.25
+      fill-opacity: 1
 """),
     "sfave-tracts": """  - id: sfave-tracts
     type: line
@@ -345,7 +345,7 @@ MATCH_FULL = _match(FAM)
 MATCH_TINT = _match({k: _tint(c) for k, c in FAM.items()})
 for y in SNAPS:
     L[f"lin-{y}"] = fill(f"lin-{y}", f"data/part1-lineage.geojson?v={V}", f"""      fill-color: ["case", ["==", ["get", "new"], 1], {MATCH_FULL}, {MATCH_TINT}]
-      fill-opacity: 0.92
+      fill-opacity: 1
 """, filt=f'["==", ["get", "snap"], {y}]')
     L[f"lin-line-{y}"] = f"""  - id: lin-line-{y}
     type: line

@@ -283,7 +283,7 @@ w(f"""  # Taxable property per resident (same colours as the Translucent borders
         - "#74a9cf"
         - 450000
         - "#2b8cbe"
-      fill-opacity: 0.4
+      fill-opacity: 1
 
   - id: town-lines
     type: line
