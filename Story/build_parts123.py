@@ -255,18 +255,9 @@ L = {
       fill-opacity: 1
       fill-outline-color: "rgba(255,255,255,0.35)"
 """),
-    "hw-band": f"""  - id: hw-band
-    type: line
-    source:
-      type: geojson
-      url: "data/part2-highway-band.geojson?v={V}"
-    layout:
-      visibility: none
-    paint:
-      line-color: "#f47230"
-      line-width: 1.6
-
-""",
+    "hw-band": fill("hw-band", f"data/part2-highway-band.geojson?v={V}", """      fill-color: "#f47230"
+      fill-opacity: 1
+"""),
     "sfave-tracts": """  - id: sfave-tracts
     type: line
     source:
@@ -724,10 +715,10 @@ part2 = [
         LG_RACE, src("US Census 1940 and 1950 printed volumes; 1960&ndash;2020 tract data via IPUMS NHGIS.")),
          image="images/part2-white.svg", show=["race-1960", "focus-names"]),
     dict(id="highways", title="Highways run through four of the six towns; none crosses Maplewood or South Orange", text=p(
-        "Orange outline: land within a quarter mile of a limited-access highway.",
+        "Shaded orange: land within a quarter mile of a limited-access highway.",
         f"Irvington: {pct(hwl['Irvington'])} of the town (the Parkway and I-78). East Orange: {pct(hwl['East Orange'])} (the Parkway and I-280). Newark: {pct(hwl['Newark'])}. Orange: {pct(hwl['Orange'])} (I-280). Maplewood and South Orange: none.",
         "I-280 was built through downtown Orange and East Orange, where many commercial buildings and Victorian houses were demolished. East Orange's Greenwood section lies between I-280 and the Parkway.",
-        legend([("#ffd23f", "Parkway, I-280, I-78"), ("#f47230", "within &frac14; mile (outline)")], one=True),
+        legend([("#ffd23f", "Parkway, I-280, I-78"), ("#f47230", "within &frac14; mile")], one=True),
         deeper(("essex-borders.html", "Borders: how much highways split each town")),
         src(S_HWY + " Town areas: Census TIGER 2023. History: Wikipedia, Interstate 280 (New Jersey) and East Orange, New Jersey.")),
          show=["hw-band", "hw-1977", "glow-gsp", "glow-280", "glow-78", "focus-names"]),
