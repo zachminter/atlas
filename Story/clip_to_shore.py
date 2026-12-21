@@ -1,22 +1,28 @@
 """Clip the site's map data to the shoreline, so every map stops at the water.
 
 Usage:
-  python clip_to_shore.py <essexcountyatlas> [<tl_2023_34_cousub.shp> <areawater folder>]
+  python clip_to_shore.py <essexcountyatlas> [<tl_2023_34_cousub.shp> <areawater folder> <ShorelinePolygon.shp>]
 
-With the two extra arguments it first (re)builds essex-water.geojson (next to
-this script) from the Census TIGER area-water polygons (tl_2023_<county>_areawater)
-for Essex and its neighbours 34003, 34017, 34031 and 34039 (the Passaic River
-and Newark Bay are split between counties). It keeps only the shore: the
-Passaic and Hackensack rivers, Newark Bay, and unnamed channels and port slips
-joined to them, about 2.1 sq mi inside Essex. Inland reservoirs, lakes and ponds
-are left filled.
+With the three extra arguments it first (re)builds essex-water.geojson (next to
+this script) for the area the maps show (74.70-73.85 W, 40.50-41.15 N), as the
+union of:
+  - Census TIGER area water (tl_2023_<county>_areawater: NJ 34003, 34013,
+    34017, 34023, 34027, 34031, 34035, 34039; NY 36005, 36047, 36061, 36081,
+    36085), keeping only the shore: the ocean, bays, kills, channels and big
+    rivers in SHORE_WATER, plus unnamed channels and port slips joined to them;
+  - atlas/ShorelineClip/ShorelinePolygon.shp, New Jersey's land: inside New
+    Jersey (TIGER county subdivisions), whatever it doesn't count as land is
+    coastal water. It has no lake holes, and it treats the Passaic as land, so
+    the TIGER rivers are still needed.
+Inland reservoirs, lakes, ponds and brooks are left filled.
 
 Then it cuts that water out of, in place:
   - every fill layer (tracts and towns for every decade, redlining, friendships
     and the rest), the town shapes and the county outline;
   - every town-border line (against the water shrunk by ~15 m, so lines that
     run along the shore survive).
-Land outside Essex is kept: some maps show neighbouring towns and ZIP codes.
+Land outside Essex is kept: some maps show neighbouring towns and New Jersey
+and New York ZIP codes.
 
 Left alone on purpose: roads, streets and highways (bridges cross the water),
 points and labels, and the outside-NJ mask.
@@ -36,23 +42,30 @@ from shapely.ops import unary_union
 SITE = Path(sys.argv[1]).resolve()
 D = SITE / "data"
 WATER = Path(__file__).resolve().parent / "essex-water.geojson"
-SHORE_WATER = ["Passaic Riv", "Newark Bay", "Hackensack Riv"]
+SHORE_WATER = [
+    "Atlantic Ocean", "Lower New York Bay", "New York Bay", "Upper New York Bay", "Raritan Bay", "Newark Bay",
+    "Jamaica Bay", "Gravesend Bay", "Flushing Bay", "Island Chnnl", "Rockaway Inlt", "Gerritsen Inlt",
+    "Arthur Kill", "Kill Van Kull", "Hudson Riv", "East Riv", "Harlem Riv", "Bronx Riv",
+    "Passaic Riv", "Hackensack Riv", "Raritan Riv",
+]
 
-if len(sys.argv) == 4:
+if len(sys.argv) == 5:
     import geopandas as gpd
     import pandas as pd
+    from shapely.geometry import box
     ft = 3424  # NJ State Plane, feet
-    towns = gpd.read_file(sys.argv[2])
-    towns = towns[(towns.STATEFP == "34") & (towns.COUNTYFP == "013")].to_crs(ft)
-    full = towns.union_all()
-    water = pd.concat([gpd.read_file(f).to_crs(ft) for f in glob.glob(str(Path(sys.argv[3]) / "*_areawater.shp"))])
-    water = water[water.intersects(full.buffer(30000))]
-    # Only the shore: the rivers and bay, plus unnamed channels and port slips
-    # joined to them. Inland reservoirs, lakes, ponds and brooks stay filled.
-    named = water[water.FULLNAME.isin(SHORE_WATER)]
-    joined = water[water.FULLNAME.isna() & water.intersects(named.union_all().buffer(20))]
-    water = pd.concat([named, joined]).union_all()
-    print(f"Essex land: {full.difference(water).area / 27878400:.2f} sq mi (Census ALAND {towns.ALAND.sum() / 2589988.11:.2f})")
+    ext = gpd.GeoSeries([box(-74.70, 40.50, -73.85, 41.15)], crs=4326).to_crs(ft).iloc[0]
+    towns = gpd.read_file(sys.argv[2]).to_crs(ft)
+    essex = towns[(towns.STATEFP == "34") & (towns.COUNTYFP == "013")]
+    tiger = pd.concat([gpd.read_file(f) for f in glob.glob(str(Path(sys.argv[3]) / "*_areawater.shp"))]).to_crs(ft)
+    tiger = tiger[tiger.intersects(ext)]
+    named = tiger[tiger.FULLNAME.isin(SHORE_WATER)]
+    joined = tiger[tiger.FULLNAME.isna() & tiger.intersects(named.union_all().buffer(20))]
+    nj_land = gpd.read_file(sys.argv[4]).to_crs(ft)
+    nj_land = nj_land[nj_land.intersects(ext)].make_valid().union_all()
+    nj = towns[(towns.STATEFP == "34") & towns.intersects(ext)].union_all().intersection(ext)
+    water = pd.concat([named, joined]).union_all().union(nj.difference(nj_land)).intersection(ext)
+    print(f"Essex land: {essex.union_all().difference(water).area / 27878400:.2f} sq mi (Census ALAND {essex.ALAND.sum() / 2589988.11:.2f})")
     gpd.GeoSeries([water], crs=ft).to_crs(4326).to_file(WATER, driver="GeoJSON", COORDINATE_PRECISION=6)
 
 water = unary_union([shape(f["geometry"]) for f in json.load(open(WATER, encoding="utf8"))["features"]])

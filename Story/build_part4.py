@@ -269,7 +269,7 @@ w(f"""  # Taxable property per resident (same colours as the Translucent borders
     type: fill
     source:
       type: geojson
-      url: "data/essex-fiscal-towns.geojson?v=20261221t"
+      url: "data/essex-fiscal-towns.geojson?v=20261221u"
     paint:
       fill-color:
         - step
@@ -289,7 +289,7 @@ w(f"""  # Taxable property per resident (same colours as the Translucent borders
     type: line
     source:
       type: geojson
-      url: "data/essex-municipalities-land.geojson?v=20261221t"
+      url: "data/essex-municipalities-land.geojson?v=20261221u"
     paint:
       line-color: "#6f6f6f"
       line-width: 0.9
