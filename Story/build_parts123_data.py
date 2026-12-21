@@ -83,6 +83,65 @@ lab["geometry"] = lab.to_crs(FT).representative_point().to_crs(4326)
 lab["label"] = lab.town + "\n" + lab.year.astype(str)
 lab[["town", "year", "label", "geometry"]].to_file(D / "part1-founded-labels.geojson", driver="GeoJSON")
 
+# --- How Newark Township split, year by year (drawn on today's town lines) ------------------------
+# Each municipality and the one it was formed from (same Wikipedia sources). Clinton Township
+# (1834, from Orange) held today's Irvington and Maplewood; its remainder went to Newark in 1902.
+# Millburn was part of Springfield Township until 1857.
+PARENT = {"Fairfield": "Newark", "Orange": "Newark", "Bloomfield": "Newark", "Livingston": "Fairfield",
+          "Clinton Township": "Orange", "Belleville": "Bloomfield", "Millburn": "Springfield Township",
+          "Maplewood": "Clinton Township", "East Orange": "Orange", "West Orange": "Orange",
+          "Montclair": "Bloomfield", "South Orange": "Maplewood", "Irvington": "Clinton Township",
+          "Nutley": "Belleville", "Caldwell": "Fairfield", "Cedar Grove": "Fairfield", "Glen Ridge": "Bloomfield",
+          "North Caldwell": "Fairfield", "Essex Fells": "Fairfield", "West Caldwell": "Fairfield",
+          "Verona": "Cedar Grove", "Roseland": "Livingston"}
+BORN = {t: FOUNDED[t][0] for t in FOUNDED} | {"Clinton Township": 1834, "Springfield Township": 0}
+BORN["Newark"] = 0
+FAMILY = {"Newark": "Newark", "Springfield Township": "Springfield", "Millburn": "Springfield"}
+for t in ["Orange", "Clinton Township", "Maplewood", "East Orange", "West Orange", "South Orange", "Irvington"]:
+    FAMILY[t] = "Orange"
+for t in ["Bloomfield", "Belleville", "Montclair", "Nutley", "Glen Ridge"]:
+    FAMILY[t] = "Bloomfield"
+for t in ["Fairfield", "Livingston", "Caldwell", "Cedar Grove", "North Caldwell", "Essex Fells", "West Caldwell",
+          "Verona", "Roseland"]:
+    FAMILY[t] = "Caldwell"
+
+
+def held_by(entity, y):
+    """The municipality that held this place in year y."""
+    while BORN[entity] > y:
+        entity = PARENT[entity]
+    return entity
+
+
+def name_then(entity, y):
+    return {"Fairfield": "Caldwell Township", "Maplewood": "South Orange Township", "Nutley": "Franklin Township",
+            "Cedar Grove": "Verona Township" if y < 1908 else "Cedar Grove", "Newark": "Newark Township" if y < 1836 else "Newark",
+            "Irvington": "Irvington (village)" if y < 1898 else "Irvington"}.get(entity, entity)
+
+
+SNAPS = [1797, 1813, 1840, 1869, 1908]
+lin = []
+for y in SNAPS:
+    for t, geom in zip(f.town, f.geometry):
+        start = "Clinton Township" if t in ("Irvington", "Maplewood") and y < BORN[t] else t
+        e = held_by(start, y)
+        prev = SNAPS[SNAPS.index(y) - 1] if y != SNAPS[0] else -1
+        lin.append(dict(snap=y, entity=e, family=FAMILY[e], label=name_then(e, y),
+                        new=int(prev < BORN.get(e, 0) <= y), born=BORN.get(e, 0), geometry=geom))
+L = gpd.GeoDataFrame(lin, crs=4326).to_crs(FT)
+L = L.dissolve(["snap", "entity"], aggfunc="first").reset_index()
+L["geometry"] = L.geometry.buffer(0)
+pts = L.copy()
+from shapely.ops import polylabel
+pts["geometry"] = [polylabel(max(g.geoms, key=lambda a: a.area) if g.geom_type == "MultiPolygon" else g, 20) for g in L.geometry]
+from shapely.affinity import translate
+pts["geometry"] = [translate(g, -1800, 600) if e == "Orange" else g for g, e in zip(pts.geometry, pts.entity)]
+pts["text"] = [f"{lab}\n{b}" if n and b > 0 else lab for lab, n, b in zip(L.label, L.new, L.born)]
+L.to_crs(4326)[["snap", "entity", "family", "label", "new", "geometry"]].to_file(D / "part1-lineage.geojson", driver="GeoJSON")
+pts.to_crs(4326)[["snap", "entity", "text", "new", "geometry"]].to_file(D / "part1-lineage-labels.geojson", driver="GeoJSON")
+for y in SNAPS:
+    print(y, sorted(L[L["snap"] == y].label))
+
 # --- Tracts summed by town -------------------------------------------------------------------
 towns_ft = muni.to_crs(FT).set_index("town").geometry
 

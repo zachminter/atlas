@@ -16,7 +16,7 @@ import pandas as pd
 
 SITE = Path(sys.argv[1])
 D = SITE / "data"
-V = "20261220a"
+V = "20261221b"
 FT = 3424
 FOCUS = ["Newark", "Irvington", "East Orange", "Orange", "Maplewood", "South Orange"]
 INNER, OUTER = FOCUS[:4], FOCUS[4:]
@@ -336,6 +336,65 @@ L = {
 
 """,
 }
+SNAPS = [1797, 1813, 1840, 1869, 1908]
+FAM = {"Newark": "#1f4e9c", "Orange": "#f47230", "Bloomfield": "#008a17", "Caldwell": "#f2a600", "Springfield": "#b8b8b8"}
+
+
+def _tint(h, w=0.5):
+    r, g, b = (int(h[i:i + 2], 16) for i in (1, 3, 5))
+    return "#%02x%02x%02x" % tuple(round(c + (255 - c) * w) for c in (r, g, b))
+
+
+def _match(cols):
+    return '["match", ["get", "family"], ' + ", ".join(f'"{k}", "{c}"' for k, c in cols.items()) + ', "#dddddd"]'
+
+
+MATCH_FULL = _match(FAM)
+MATCH_TINT = _match({k: _tint(c) for k, c in FAM.items()})
+for y in SNAPS:
+    L[f"lin-{y}"] = fill(f"lin-{y}", f"data/part1-lineage.geojson?v={V}", f"""      fill-color: ["case", ["==", ["get", "new"], 1], {MATCH_FULL}, {MATCH_TINT}]
+      fill-opacity: 0.92
+""", filt=f'["==", ["get", "snap"], {y}]')
+    L[f"lin-line-{y}"] = f"""  - id: lin-line-{y}
+    type: line
+    source:
+      type: geojson
+      url: "data/part1-lineage.geojson?v={V}"
+    filter: ["==", ["get", "snap"], {y}]
+    layout:
+      visibility: none
+    paint:
+      line-color: "#ffffff"
+      line-width: 2.2
+
+"""
+    L[f"lin-lab-{y}"] = f"""  - id: lin-lab-{y}
+    type: symbol
+    source:
+      type: geojson
+      url: "data/part1-lineage-labels.geojson?v={V}"
+    filter: ["==", ["get", "snap"], {y}]
+    layout:
+      visibility: none
+      text-field: ["get", "text"]
+      text-font: ["Noto Sans Bold"]
+      text-size: 12
+      text-allow-overlap: true
+    paint:
+      text-color: "#111111"
+      text-halo-color: "rgba(255,255,255,0.95)"
+      text-halo-width: 2
+
+"""
+LIN_LAYERS = [f"{k}-{y}" for y in SNAPS for k in ("lin",)] + [f"lin-line-{y}" for y in SNAPS]
+LIN_LABELS = [f"lin-lab-{y}" for y in SNAPS]
+LIN_NOTE = '<p class="story-note">Drawn on today\'s town lines; the old lines differed in places. Darker shade: formed since the last map.</p>'
+
+
+def lin(y):
+    return [f"lin-{y}", f"lin-line-{y}", f"lin-lab-{y}"]
+
+
 FOCUS_NAMES = [("NEWARK", -74.195, 40.742), ("IRVINGTON", -74.235, 40.726), ("EAST ORANGE", -74.211, 40.766),
                ("ORANGE", -74.236, 40.771), ("MAPLEWOOD", -74.274, 40.733), ("SOUTH ORANGE", -74.262, 40.749)]
 L["focus-names"] = """  - id: focus-names
@@ -378,6 +437,8 @@ LG_HOLC = legend([("#4a7c45", "A &ldquo;Best&rdquo;"), ("#7ab3c1", "B &ldquo;Sti
                   ("#ffff80", "C &ldquo;Declining&rdquo;"), ("#d4666a", "D &ldquo;Hazardous&rdquo;")])
 LG_MAJ = legend([("#54278f", "by 1970"), ("#756bb1", "1980"), ("#9e9ac8", "1990"), ("#bcbddc", "2000"),
                  ("#dadaeb", "2010"), ("#efedf5", "2020"), ("#f6efd6", "still majority white")])
+LG_FAM = legend([("#1f4e9c", "Newark"), ("#f47230", "from Orange"), ("#008a17", "from Bloomfield"),
+                 ("#f2a600", "from Caldwell Township"), ("#b8b8b8", "Springfield Township (now Union County)")], one=True)
 
 
 # ---- Writer -------------------------------------------------------------------------------------
@@ -439,6 +500,30 @@ part1 = [
         "The towns sit side by side, joined by the same streets, rail lines and highways. Yet over the twentieth century some of them became mostly Black and lower-income, and others stayed mostly white and higher-income. This part follows that split across the county: how the towns were drawn, how the region grew, and the decades when they came apart.",
         '<p class="story-note">Scroll down. Each part ends with a link to the next.</p>'),
          show=[]),
+    dict(id="lineage-1797", title="Before 1798: one Newark", text=p(
+        "Newark was settled in 1666. Until 1798 Newark Township covered nearly all of what is now Essex County: the Oranges, Irvington, Maplewood, South Orange, Bloomfield, Montclair, Belleville, Nutley and the hills to the west. Only Millburn, then part of Springfield Township, lay outside it.",
+        "Scroll on to watch it split.",
+        LG_FAM, LIN_NOTE),
+         show=lin(1797)),
+    dict(id="lineage-1813", title="1798–1813: the first splits", text=p(
+        "Caldwell Township (today's Fairfield) formed in 1798 from the western hills. Orange left Newark Township in 1806 and Bloomfield in 1812. Livingston came out of Caldwell Township in 1813.",
+        "Each colour is a branch: the towns that later split from Orange, from Bloomfield and from Caldwell Township.",
+        LG_FAM, LIN_NOTE),
+         show=lin(1813)),
+    dict(id="lineage-1840", title="1834–1840: Clinton Township and Belleville", text=p(
+        "In 1834 Orange's southern part became Clinton Township: the land that is now Irvington and Maplewood. Belleville left Bloomfield in 1839. Newark became a city in 1836.",
+        LG_FAM, LIN_NOTE),
+         show=lin(1840)),
+    dict(id="lineage-1869", title="1857–1869: Orange breaks up", text=p(
+        "Millburn formed from Springfield Township in 1857. In 1861 South Orange Township (today's Maplewood) formed from Clinton Township and Orange. East Orange and West Orange left Orange in 1863. Montclair left Bloomfield in 1868, and South Orange became a village inside South Orange Township in 1869.",
+        "The Oranges split over local disputes about the cost of paid police, fire and street departments.",
+        LG_FAM, LIN_NOTE),
+         show=lin(1869)),
+    dict(id="lineage-1908", title="1874–1908: the last towns", text=p(
+        "Irvington became a village in 1874, Nutley (as Franklin Township) the same year. The Caldwell branch split into Caldwell, Verona Township (now Cedar Grove), North Caldwell, Essex Fells, West Caldwell and Verona; Glen Ridge left Bloomfield in 1895, and Roseland left Livingston in 1908. The rest of Clinton Township went to Newark in 1902.",
+        "By 1908 the county had the 22 municipalities it has today. South Orange Township was renamed Maplewood in 1922.",
+        LG_FAM, LIN_NOTE),
+         show=lin(1908)),
     dict(id="split", title="One township, then many", text=p(
         "Newark was settled in 1666. Its land took in what are now the Oranges, Bloomfield, Montclair, Belleville and Nutley. Over the next 250 years that land was divided again and again.",
         "Orange left Newark Township in 1806, Bloomfield in 1812. In the 1860s Orange itself split into Orange, East Orange, West Orange and South Orange Township (now Maplewood), after local disputes over the cost of paid police, fire and street departments. South Orange broke off as a village in 1869. Glen Ridge left Bloomfield in 1895: residents on the hill complained of unpaved roads, no water or sewers, and schools miles away. Roseland, in 1908, was the last.",
@@ -489,8 +574,9 @@ part1 = [
          show=["income-2020", "focus-lines"]),
 ]
 story("part1-history.yaml", "part1-history", "Part 1 of the story: how Essex County came apart (county-wide).",
-      ["founded", "redlining", "race-1960", "race-1970", "majority", "income-2020", "water", "town-lines",
-       "hw-1977", "glow-gsp", "glow-280", "glow-78", "founded-labels"],
+      ["founded", *[f"lin-{y}" for y in SNAPS], "redlining", "race-1960", "race-1970", "majority", "income-2020", "water",
+       "town-lines", *[f"lin-line-{y}" for y in SNAPS], "hw-1977", "glow-gsp", "glow-280", "glow-78", "founded-labels",
+       *LIN_LABELS],
       COUNTY_C, COUNTY_Z, part1, """  <p>Data: US Census 1930&ndash;2020 (NHGIS tracts from 1960; town totals for every year).
   HOLC grades: the 1930s HOLC maps of Newark and Essex County (Mapping Inequality). Highways: the
   atlas's selection from the NJ Road Centerline, dated from the <i>New York Times</i>, AARoads and
